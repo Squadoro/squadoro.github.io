@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Daily Thunderstruck Challenge 7 (1 Large Gold Pack), today's Black Friday Flash SBCs, Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: rest of Thunderstruck Team 2 by 4 December according to leaks (Nico Williams, Alaba, Kerolin, Lemar, Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives)."
+      "note": "Live but not included for lack of reliable requirements: Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: rest of Thunderstruck Team 2 (Alaba, Kerolin, Lemar, Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Daily Thunderstruck Challenge 7 (1 Large Gold Pack), los SBC Black Friday Flash de hoy, set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 antes del 4 de diciembre según las filtraciones (Nico Williams, Alaba, Kerolin, Lemar, Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 (Alaba, Kerolin, Lemar, Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Daily Thunderstruck Challenge 7 (1 Large Gold Pack), de Black Friday Flash-SBC's van vandaag, Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck Team 2 tegen 4 december volgens leaks (Nico Williams, Alaba, Kerolin, Lemar, Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck Team 2 (Alaba, Kerolin, Lemar, Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Daily Thunderstruck Challenge 7 (1 Large Gold Pack), DCE Black Friday Flash du jour, set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : suite de Thunderstruck équipe 2 d'ici le 4 décembre selon les fuites (Nico Williams, Alaba, Kerolin, Lemar, Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : reste de Thunderstruck équipe 2 (Alaba, Kerolin, Lemar, Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -1309,48 +1309,6 @@
       "verify": true
     },
     {
-      "category": "ICÔNES",
-      "cid": "fc27-max88-base-icon-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-11-28",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Max 88 Base Icon Upgrade",
-          "note": "new round, repeatable; estimated cost ~223 000 coins",
-          "reward": "Pack with 1 Base Icon up to 88 (untradeable)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Mejora de icono base máx. 88",
-          "note": "nueva ronda, repetible; coste estimado ~223 000 monedas",
-          "reward": "Sobre con 1 icono base hasta 88 (intransferible)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Max 88 basis-icoon Upgrade",
-          "note": "nieuwe ronde, herhaalbaar; geschatte kosten ~223 000 munten",
-          "reward": "Pakket met 1 basis-icoon tot 88 (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration ICÔNE de base Max 88",
-      "note": "nouvelle série, répétable ; coût estimé ~223 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 1 ICÔNE de base jusqu'à 88 (non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 75,
-      "rewardTradeable": false,
-      "target": 200000,
-      "type": "score",
-      "verify": false
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-davies-thunderstruck",
       "communityVerdict": "selon",
@@ -1561,47 +1519,6 @@
       "rewardMin": 88,
       "rewardTradeable": false,
       "target": 375000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-van-bergen-heritage",
-      "communityVerdict": "selon",
-      "expires": "2026-11-28",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Mitchell van Bergen (FC Heritage)",
-          "note": "released today; estimated cost ~23 150 coins",
-          "reward": "Mitchell van Bergen FC Heritage card (86, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Mitchell van Bergen (FC Heritage)",
-          "note": "salió hoy; coste estimado ~23 150 monedas",
-          "reward": "Carta FC Heritage de Mitchell van Bergen (86, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Mitchell van Bergen (FC Heritage)",
-          "note": "vandaag uitgekomen; geschatte kosten ~23 150 munten",
-          "reward": "FC Heritage-kaart van Mitchell van Bergen (86, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Mitchell van Bergen (FC Heritage)",
-      "note": "sorti aujourd'hui ; coût estimé ~23 150 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte FC Heritage de Mitchell van Bergen (86, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 25000,
       "type": "score",
       "verify": false
     },
@@ -2519,40 +2436,174 @@
       "verify": true
     },
     {
-      "announced": true,
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck",
-      "expectedBy": "2026-12-04",
-      "expires": null,
+      "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Icons",
-          "name": "Philipp Lahm (Thunderstruck Icon)",
-          "note": "Thunderstruck Team 2 leak (SBC or objective, from 27 November); rating and required score unknown",
-          "reward": "Philipp Lahm Thunderstruck Icon card (untradeable)"
+          "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 1",
+          "note": "challenge 1 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "reward": "Pack (contents not specified)",
+          "set": "Philipp Lahm (Thunderstruck Icon)"
         },
         "es": {
           "category": "Iconos",
-          "name": "Philipp Lahm (Icono Thunderstruck)",
-          "note": "filtración Thunderstruck equipo 2 (SBC u objetivo, desde el 27 de noviembre); media y puntuación requerida desconocidas",
-          "reward": "Carta Icono Thunderstruck de Philipp Lahm (intransferible)"
+          "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 1",
+          "note": "desafío 1 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "reward": "Sobre (contenido no especificado)",
+          "set": "Philipp Lahm (Icono Thunderstruck)"
         },
         "nl": {
           "category": "Iconen",
-          "name": "Philipp Lahm (Thunderstruck-icoon)",
-          "note": "Thunderstruck Team 2-lek (SBC of doel, vanaf 27 november); rating en vereiste score onbekend",
-          "reward": "Thunderstruck-icoonkaart van Philipp Lahm (niet verhandelbaar)"
+          "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 1",
+          "note": "uitdaging 1 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "reward": "Pakket (inhoud niet vermeld)",
+          "set": "Philipp Lahm (Thunderstruck-icoon)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "Philipp Lahm (ICÔNE Thunderstruck)",
-      "note": "fuite Thunderstruck équipe 2 (DCE ou objectif, à partir du 27 novembre) ; note et score requis inconnus",
+      "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 1",
+      "note": "défi 1 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte ICÔNE Thunderstruck de Philipp Lahm (non éch.)",
-      "rewardTradeable": false,
+      "reward": "Pack (contenu non précisé)",
+      "set": "Philipp Lahm (ICÔNE Thunderstruck)",
+      "setRewardCount": 1,
+      "setRewardMax": 90,
+      "setRewardMin": 90,
+      "target": 100000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "ICÔNES",
+      "cid": "fc27-lahm-icon-thunderstruck-2",
+      "expires": "2026-12-20",
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 2",
+          "note": "challenge 2 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "reward": "Pack (contents not specified)",
+          "set": "Philipp Lahm (Thunderstruck Icon)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 2",
+          "note": "desafío 2 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "reward": "Sobre (contenido no especificado)",
+          "set": "Philipp Lahm (Icono Thunderstruck)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 2",
+          "note": "uitdaging 2 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "reward": "Pakket (inhoud niet vermeld)",
+          "set": "Philipp Lahm (Thunderstruck-icoon)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 2",
+      "note": "défi 2 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack (contenu non précisé)",
+      "set": "Philipp Lahm (ICÔNE Thunderstruck)",
+      "setRewardCount": 1,
+      "setRewardMax": 90,
+      "setRewardMin": 90,
+      "target": 100000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "ICÔNES",
+      "cid": "fc27-lahm-icon-thunderstruck-3",
+      "expires": "2026-12-20",
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 3",
+          "note": "challenge 3 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "reward": "Pack (contents not specified)",
+          "set": "Philipp Lahm (Thunderstruck Icon)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 3",
+          "note": "desafío 3 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "reward": "Sobre (contenido no especificado)",
+          "set": "Philipp Lahm (Icono Thunderstruck)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 3",
+          "note": "uitdaging 3 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "reward": "Pakket (inhoud niet vermeld)",
+          "set": "Philipp Lahm (Thunderstruck-icoon)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 3",
+      "note": "défi 3 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack (contenu non précisé)",
+      "set": "Philipp Lahm (ICÔNE Thunderstruck)",
+      "setRewardCount": 1,
+      "setRewardMax": 90,
+      "setRewardMin": 90,
+      "target": 100000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "ICÔNES",
+      "cid": "fc27-lahm-icon-thunderstruck-4",
+      "expires": "2026-12-20",
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 4",
+          "note": "challenge 4 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "reward": "Pack (contents not specified)",
+          "set": "Philipp Lahm (Thunderstruck Icon)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 4",
+          "note": "desafío 4 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "reward": "Sobre (contenido no especificado)",
+          "set": "Philipp Lahm (Icono Thunderstruck)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 4",
+          "note": "uitdaging 4 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "reward": "Pakket (inhoud niet vermeld)",
+          "set": "Philipp Lahm (Thunderstruck-icoon)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 4",
+      "note": "défi 4 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack (contenu non précisé)",
+      "set": "Philipp Lahm (ICÔNE Thunderstruck)",
+      "setRewardCount": 1,
+      "setRewardMax": 90,
+      "setRewardMin": 90,
+      "target": 46000,
       "type": "score",
       "verify": true
     },
@@ -3025,7 +3076,122 @@
       "target": 55000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-nico-williams-thunderstruck",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Nico Williams (Thunderstruck)",
+          "note": "released 29 November, not repeatable; estimated cost ~72 000 to 92 000 coins",
+          "reward": "Nico Williams Thunderstruck card (87)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Nico Williams (Thunderstruck)",
+          "note": "publicado el 29 de noviembre, no repetible; coste estimado ~72 000 a 92 000 monedas",
+          "reward": "Carta Thunderstruck de Nico Williams (87)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Nico Williams (Thunderstruck)",
+          "note": "uitgekomen op 29 november, niet herhaalbaar; geschatte kosten ~72 000 tot 92 000 munten",
+          "reward": "Thunderstruck-kaart van Nico Williams (87)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Nico Williams (Thunderstruck)",
+      "note": "sorti le 29 novembre, non répétable ; coût estimé ~72 000 à 92 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Nico Williams (87)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "target": 85000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-base-hero-upgrade",
+      "expires": "2026-12-04",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Base Hero Upgrade",
+          "note": "released 29 November; repeatable without limit; Hero rating cap not specified",
+          "reward": "Pack of 1 Base Hero player"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora Héroe base",
+          "note": "publicada el 29 de noviembre; repetible sin límite; tope de media del Héroe no especificado",
+          "reward": "Sobre de 1 jugador Héroe base"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Basis-Hero-upgrade",
+          "note": "uitgekomen op 29 november; onbeperkt herhaalbaar; maximale rating van de Hero niet vermeld",
+          "reward": "Pakket met 1 basis-Hero-speler"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration HÉROS de base",
+      "note": "sortie le 29 novembre ; répétable sans limite ; plafond de note du HÉROS non précisé",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 1 joueur HÉROS de base",
+      "target": 60000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-arda-guler-star-performer",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Arda Güler (Star Performer)",
+          "note": "released 29 November; score taken from fut.gg, end date not confirmed",
+          "reward": "Arda Güler Star Performer card (85)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Arda Güler (Star Performer)",
+          "note": "publicado el 29 de noviembre; puntuación tomada de fut.gg, fecha de fin no confirmada",
+          "reward": "Carta Star Performer de Arda Güler (85)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Arda Güler (Star Performer)",
+          "note": "uitgekomen op 29 november; score overgenomen van fut.gg, einddatum niet bevestigd",
+          "reward": "Star Performer-kaart van Arda Güler (85)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Arda Güler (Star Performer)",
+      "note": "sorti le 29 novembre ; score repris de fut.gg, date de fin non confirmée",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Star Performer d'Arda Güler (85)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "target": 35000,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-11-28T18:50:00Z"
+  "updatedAt": "2026-11-29T18:50:00Z"
 }
