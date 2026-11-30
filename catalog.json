@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: rest of Thunderstruck Team 2 (Alaba, Kerolin, Lemar, Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives)."
+      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (released 30 November, cost ~40 000 coins, refreshes every 3 days), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: rest of Thunderstruck Team 2 (Kerolin, Lemar, Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 (Alaba, Kerolin, Lemar, Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (publicada el 30 de noviembre, coste ~40 000 monedas, se renueva cada 3 días), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 (Kerolin, Lemar, Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck Team 2 (Alaba, Kerolin, Lemar, Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (uitgekomen op 30 november, kosten ~40 000 munten, ververst elke 3 dagen), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck Team 2 (Kerolin, Lemar, Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Daily Thunderstruck Challenge 8 (1 Small Mixed Electrum Players Pack), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : reste de Thunderstruck équipe 2 (Alaba, Kerolin, Lemar, Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (sortie le 30 novembre, coût ~40 000 crédits, renouvelée tous les 3 jours), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : reste de Thunderstruck équipe 2 (Kerolin, Lemar, Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -1401,88 +1401,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-zechiel-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-11-29",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Gjivai Zechiël (Showdown)",
-          "note": "released today (Feyenoord v Ajax), not repeatable; estimated cost ~13 500 coins; futmind gives a score of 11 800, fut.gg and futwiz 10 000",
-          "reward": "Gjivai Zechiël Showdown card (84, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Gjivai Zechiël (Showdown)",
-          "note": "salió hoy (Feyenoord v Ajax), no repetible; coste estimado ~13 500 monedas; futmind da una puntuación de 11 800, fut.gg y futwiz 10 000",
-          "reward": "Carta Showdown de Gjivai Zechiël (84, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Gjivai Zechiël (Showdown)",
-          "note": "vandaag uitgekomen (Feyenoord v Ajax), niet herhaalbaar; geschatte kosten ~13 500 munten; futmind geeft een score van 11 800, fut.gg en futwiz 10 000",
-          "reward": "Showdown-kaart van Gjivai Zechiël (84, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Gjivai Zechiël (Showdown)",
-      "note": "sorti aujourd'hui (Feyenoord v Ajax), non répétable ; coût estimé ~13 500 crédits ; futmind donne un score de 11 800, fut.gg et futwiz 10 000",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Showdown de Gjivai Zechiël (84, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 84,
-      "rewardMin": 84,
-      "rewardTradeable": false,
-      "target": 10000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-kehrer-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-11-29",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Thilo Kehrer (Showdown)",
-          "note": "released today (Feyenoord v Ajax), not repeatable; estimated cost ~12 700 coins",
-          "reward": "Thilo Kehrer Showdown card (84, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Thilo Kehrer (Showdown)",
-          "note": "salió hoy (Feyenoord v Ajax), no repetible; coste estimado ~12 700 monedas",
-          "reward": "Carta Showdown de Thilo Kehrer (84, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Thilo Kehrer (Showdown)",
-          "note": "vandaag uitgekomen (Feyenoord v Ajax), niet herhaalbaar; geschatte kosten ~12 700 munten",
-          "reward": "Showdown-kaart van Thilo Kehrer (84, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Thilo Kehrer (Showdown)",
-      "note": "sorti aujourd'hui (Feyenoord v Ajax), non répétable ; coût estimé ~12 700 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Showdown de Thilo Kehrer (84, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 84,
-      "rewardMin": 84,
-      "rewardTradeable": false,
-      "target": 10000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-dybala-flashback",
       "communityVerdict": "selon",
       "expires": "2026-12-11",
@@ -1526,24 +1444,24 @@
       "category": "Mises à niveau",
       "cid": "fc27-year-in-review-pick",
       "communityVerdict": "selon",
-      "expires": null,
+      "expires": "2026-12-04",
       "i18n": {
         "en": {
           "category": "Upgrades",
           "name": "Year in Review Player Pick (1 of 3)",
-          "note": "released today; repeatable once per day; end date not confirmed; estimated cost ~21 000 coins",
+          "note": "can be redone once a day; end date per futfc.gg; estimated cost ~21 000 to 25 000 coins",
           "reward": "1 player of your choice out of 3, from SBCs released up to 4 November (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Elección de jugador Year in Review (1 de 3)",
-          "note": "salió hoy; repetible una vez al día; fecha de fin no confirmada; coste estimado ~21 000 monedas",
+          "note": "se puede repetir una vez al día; fecha de fin según futfc.gg; coste estimado ~21 000 a 25 000 monedas",
           "reward": "1 jugador a elegir entre 3, de SBC publicados hasta el 4 de noviembre (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Year in Review-spelerkeuze (1 uit 3)",
-          "note": "vandaag uitgekomen; één keer per dag herhaalbaar; einddatum niet bevestigd; geschatte kosten ~21 000 munten",
+          "note": "1 keer per dag opnieuw te doen; einddatum volgens futfc.gg; geschatte kosten ~21 000 tot 25 000 munten",
           "reward": "1 speler naar keuze uit 3, uit SBC's verschenen tot 4 november (niet verhandelbaar)"
         }
       },
@@ -1551,7 +1469,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Choix de joueur Year in Review (1 parmi 3)",
-      "note": "sorti aujourd'hui ; refaisable une fois par jour ; date de fin non confirmée ; coût estimé ~21 000 crédits",
+      "note": "refaisable une fois par jour ; fin selon futfc.gg ; coût estimé ~21 000 à 25 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "1 joueur au choix parmi 3, issus des DCE sortis jusqu'au 4 novembre (non éch.)",
@@ -1734,6 +1652,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-pepe-desailly-icon-pick",
+      "communityVerdict": "selon",
       "expires": "2026-12-13",
       "i18n": {
         "en": {
@@ -1775,6 +1694,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-pepe-desailly-icon-pick-2",
+      "communityVerdict": "selon",
       "expires": "2026-12-13",
       "i18n": {
         "en": {
@@ -1816,6 +1736,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-pepe-desailly-icon-pick-3",
+      "communityVerdict": "selon",
       "expires": "2026-12-13",
       "i18n": {
         "en": {
@@ -1857,6 +1778,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-pepe-desailly-icon-pick-4",
+      "communityVerdict": "selon",
       "expires": "2026-12-13",
       "i18n": {
         "en": {
@@ -1898,6 +1820,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-pepe-desailly-icon-pick-5",
+      "communityVerdict": "selon",
       "expires": "2026-12-13",
       "i18n": {
         "en": {
@@ -1939,7 +1862,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-araujo-thunderstruck",
-      "communityVerdict": "oui",
+      "communityVerdict": "selon",
       "expires": "2026-11-30",
       "i18n": {
         "en": {
@@ -2230,7 +2153,7 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-rttk-upgrade",
-      "communityVerdict": "oui",
+      "communityVerdict": "selon",
       "expires": "2026-11-30",
       "i18n": {
         "en": {
@@ -2309,6 +2232,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-baggio-icon-thunderstruck",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -2352,6 +2276,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-baggio-icon-thunderstruck-2",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -2395,6 +2320,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-baggio-icon-thunderstruck-3",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -2438,6 +2364,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck",
+      "communityVerdict": "selon",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
@@ -2481,6 +2408,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck-2",
+      "communityVerdict": "selon",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
@@ -2524,6 +2452,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck-3",
+      "communityVerdict": "selon",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
@@ -2567,6 +2496,7 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck-4",
+      "communityVerdict": "selon",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
@@ -2651,6 +2581,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-julian-alvarez-thunderstruck",
+      "communityVerdict": "oui",
       "expires": "2026-12-11",
       "i18n": {
         "en": {
@@ -2731,6 +2662,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-campaign-mix-pick",
+      "communityVerdict": "selon",
       "expires": "2026-12-04",
       "i18n": {
         "en": {
@@ -2767,6 +2699,7 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-82-totw-1-11-upgrade",
+      "communityVerdict": "non",
       "expires": "2026-12-04",
       "i18n": {
         "en": {
@@ -2806,24 +2739,25 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-3x84-upgrade",
-      "expires": null,
+      "communityVerdict": "oui",
+      "expires": "2026-12-01",
       "i18n": {
         "en": {
           "category": "Upgrades",
           "name": "3x 84+ Upgrade",
-          "note": "released 27 November; 3 times, refreshes every 12 h; score taken from fut.gg, end date unknown",
+          "note": "released 27 November; 3 times, refreshes every 12 h; score taken from fut.gg, end date per futfc.gg",
           "reward": "Pack of 3 Gold 84+ players"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 3x 84+",
-          "note": "publicada el 27 de noviembre; 3 veces, se renueva cada 12 h; puntuación tomada de fut.gg, fecha de fin desconocida",
+          "note": "publicada el 27 de noviembre; 3 veces, se renueva cada 12 h; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
           "reward": "Sobre de 3 jugadores oro 84+"
         },
         "nl": {
           "category": "Upgrades",
           "name": "3x 84+ Upgrade",
-          "note": "uitgekomen op 27 november; 3 keer, ververst elke 12 u; score overgenomen van fut.gg, einddatum onbekend",
+          "note": "uitgekomen op 27 november; 3 keer, ververst elke 12 u; score overgenomen van fut.gg, einddatum volgens futfc.gg",
           "reward": "Pakket met 3 gouden spelers 84+"
         }
       },
@@ -2831,7 +2765,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration 3x 84+",
-      "note": "sortie le 27 novembre ; 3 fois, renouvelée toutes les 12 h ; score repris de fut.gg, date de fin inconnue",
+      "note": "sortie le 27 novembre ; 3 fois, renouvelée toutes les 12 h ; score repris de fut.gg, fin selon futfc.gg",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack 3 joueurs Or 84+",
@@ -2844,24 +2778,25 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-85-upgrade",
-      "expires": null,
+      "communityVerdict": "selon",
+      "expires": "2026-12-01",
       "i18n": {
         "en": {
           "category": "Upgrades",
           "name": "85+ Upgrade",
-          "note": "released 27 November; once a day; score taken from fut.gg, end date unknown",
+          "note": "released 27 November; once a day; score taken from fut.gg, end date per futfc.gg",
           "reward": "Pack of 1 Gold 85+ player"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 85+",
-          "note": "publicada el 27 de noviembre; 1 vez al día; puntuación tomada de fut.gg, fecha de fin desconocida",
+          "note": "publicada el 27 de noviembre; 1 vez al día; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
           "reward": "Sobre de 1 jugador oro 85+"
         },
         "nl": {
           "category": "Upgrades",
           "name": "85+ Upgrade",
-          "note": "uitgekomen op 27 november; 1 keer per dag; score overgenomen van fut.gg, einddatum onbekend",
+          "note": "uitgekomen op 27 november; 1 keer per dag; score overgenomen van fut.gg, einddatum volgens futfc.gg",
           "reward": "Pakket met 1 gouden speler 85+"
         }
       },
@@ -2869,7 +2804,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration 85+",
-      "note": "sortie le 27 novembre ; 1 fois par jour ; score repris de fut.gg, date de fin inconnue",
+      "note": "sortie le 27 novembre ; 1 fois par jour ; score repris de fut.gg, fin selon futfc.gg",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack 1 joueur Or 85+",
@@ -2882,6 +2817,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-cherki-thunderstruck",
+      "communityVerdict": "oui",
       "expires": "2026-12-05",
       "i18n": {
         "en": {
@@ -2922,6 +2858,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-irankunda-thunderstruck",
+      "communityVerdict": "selon",
       "expires": "2026-12-05",
       "i18n": {
         "en": {
@@ -3003,24 +2940,25 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-max90-base-icon-upgrade",
-      "expires": null,
+      "communityVerdict": "selon",
+      "expires": "2026-12-04",
       "i18n": {
         "en": {
           "category": "Icons",
           "name": "Max 90 Base Icon Upgrade",
-          "note": "new; refreshes every 3 days; end date unknown; estimated cost ~226 000 to 248 000 coins",
+          "note": "refreshes every 3 days; end date per futfc.gg; estimated cost ~226 000 to 248 000 coins",
           "reward": "Pack with 1 Base Icon up to 90 (untradeable)"
         },
         "es": {
           "category": "Iconos",
           "name": "Mejora de icono base máx. 90",
-          "note": "nuevo; se renueva cada 3 días; fecha de fin desconocida; coste estimado ~226 000 a 248 000 monedas",
+          "note": "se renueva cada 3 días; fecha de fin según futfc.gg; coste estimado ~226 000 a 248 000 monedas",
           "reward": "Sobre con 1 icono base hasta 90 (intransferible)"
         },
         "nl": {
           "category": "Iconen",
           "name": "Max 90 basis-icoon Upgrade",
-          "note": "nieuw; vernieuwt elke 3 dagen; einddatum onbekend; geschatte kosten ~226 000 tot 248 000 munten",
+          "note": "ververst elke 3 dagen; einddatum volgens futfc.gg; geschatte kosten ~226 000 tot 248 000 munten",
           "reward": "Pakket met 1 basis-icoon tot 90 (niet verhandelbaar)"
         }
       },
@@ -3028,7 +2966,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration ICÔNE de base Max 90",
-      "note": "nouveau ; se renouvelle tous les 3 jours ; date de fin inconnue ; coût estimé ~226 000 à 248 000 crédits",
+      "note": "se renouvelle tous les 3 jours ; fin selon futfc.gg ; coût estimé ~226 000 à 248 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack 1 ICÔNE de base jusqu'à 90 (non éch.)",
@@ -3043,24 +2981,24 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-hof-unleashed-upgrade",
-      "expires": null,
+      "expires": "2026-12-04",
       "i18n": {
         "en": {
           "category": "Upgrades",
           "name": "Hall of FUT Unleashed Upgrade",
-          "note": "new; can be done 2 times, refreshes every 3 days; end date unknown; estimated cost ~52 000 to 57 000 coins",
+          "note": "can be done 2 times, refreshes every 3 days; end date per futfc.gg; estimated cost ~52 000 to 57 000 coins",
           "reward": "Pack with 1 Hall of FUT Unleashed player (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora Hall of FUT Unleashed",
-          "note": "nuevo; se puede hacer 2 veces, se renueva cada 3 días; fecha de fin desconocida; coste estimado ~52 000 a 57 000 monedas",
+          "note": "se puede hacer 2 veces, se renueva cada 3 días; fecha de fin según futfc.gg; coste estimado ~52 000 a 57 000 monedas",
           "reward": "Sobre con 1 jugador Hall of FUT Unleashed (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Hall of FUT Unleashed Upgrade",
-          "note": "nieuw; 2 keer te doen, vernieuwt elke 3 dagen; einddatum onbekend; geschatte kosten ~52 000 tot 57 000 munten",
+          "note": "2 keer te doen, ververst elke 3 dagen; einddatum volgens futfc.gg; geschatte kosten ~52 000 tot 57 000 munten",
           "reward": "Pakket met 1 Hall of FUT Unleashed-speler (niet verhandelbaar)"
         }
       },
@@ -3068,7 +3006,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration Hall of FUT Unleashed",
-      "note": "nouveau ; faisable 2 fois, se renouvelle tous les 3 jours ; date de fin inconnue ; coût estimé ~52 000 à 57 000 crédits",
+      "note": "faisable 2 fois, se renouvelle tous les 3 jours ; fin selon futfc.gg ; coût estimé ~52 000 à 57 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack 1 joueur Hall of FUT Unleashed (non éch.)",
@@ -3080,6 +3018,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-nico-williams-thunderstruck",
+      "communityVerdict": "oui",
       "expires": "2026-12-06",
       "i18n": {
         "en": {
@@ -3156,24 +3095,25 @@
     {
       "category": "Joueurs",
       "cid": "fc27-arda-guler-star-performer",
-      "expires": null,
+      "communityVerdict": "oui",
+      "expires": "2026-12-06",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Arda Güler (Star Performer)",
-          "note": "released 29 November; score taken from fut.gg, end date not confirmed",
+          "note": "released 29 November; score taken from fut.gg, end date per futfc.gg",
           "reward": "Arda Güler Star Performer card (85)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Arda Güler (Star Performer)",
-          "note": "publicado el 29 de noviembre; puntuación tomada de fut.gg, fecha de fin no confirmada",
+          "note": "publicado el 29 de noviembre; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
           "reward": "Carta Star Performer de Arda Güler (85)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Arda Güler (Star Performer)",
-          "note": "uitgekomen op 29 november; score overgenomen van fut.gg, einddatum niet bevestigd",
+          "note": "uitgekomen op 29 november; score overgenomen van fut.gg, einddatum volgens futfc.gg",
           "reward": "Star Performer-kaart van Arda Güler (85)"
         }
       },
@@ -3181,7 +3121,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Arda Güler (Star Performer)",
-      "note": "sorti le 29 novembre ; score repris de fut.gg, date de fin non confirmée",
+      "note": "sorti le 29 novembre ; score repris de fut.gg, fin selon futfc.gg",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Star Performer d'Arda Güler (85)",
@@ -3191,7 +3131,46 @@
       "target": 35000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-alaba-thunderstruck",
+      "expires": "2026-12-07",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "David Alaba (Thunderstruck)",
+          "note": "released 30 November, not repeatable; score deduced from published solutions; estimated cost ~13 000 to 17 000 coins",
+          "reward": "David Alaba Thunderstruck card (87)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "David Alaba (Thunderstruck)",
+          "note": "publicado el 30 de noviembre, no repetible; puntuación deducida de las soluciones publicadas; coste estimado ~13 000 a 17 000 monedas",
+          "reward": "Carta Thunderstruck de David Alaba (87)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "David Alaba (Thunderstruck)",
+          "note": "uitgekomen op 30 november, niet herhaalbaar; score afgeleid uit gepubliceerde oplossingen; geschatte kosten ~13 000 tot 17 000 munten",
+          "reward": "Thunderstruck-kaart van David Alaba (87)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "David Alaba (Thunderstruck)",
+      "note": "sorti le 30 novembre, non répétable ; score déduit des solutions publiées ; coût estimé ~13 000 à 17 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de David Alaba (87)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "target": 14000,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-11-29T18:50:00Z"
+  "updatedAt": "2026-11-30T18:55:00Z"
 }
