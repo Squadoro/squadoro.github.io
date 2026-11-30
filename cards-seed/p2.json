@@ -1548,6 +1548,62 @@
    "club": "Frankfurt",
    "promo": "Thunderstruck",
    "added": "2026-11-29"
+  },
+  {
+   "name": "Alexander Isak",
+   "ovr": 89,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Suède",
+   "iso": "se",
+   "league": "Premier League",
+   "club": "Liverpool",
+   "promo": "Star Performer",
+   "added": "2026-11-30"
+  },
+  {
+   "name": "Anthony Gordon",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "LaLiga",
+   "club": "FC Barcelona",
+   "promo": "Star Performer",
+   "added": "2026-11-30"
+  },
+  {
+   "name": "Arda Güler",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "RM",
+   "alt": [],
+   "nation": "Turquie",
+   "iso": "tr",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "promo": "Star Performer",
+   "added": "2026-11-30"
+  },
+  {
+   "name": "Cucho Hernández",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Colombie",
+   "iso": "co",
+   "league": "LaLiga",
+   "club": "Real Betis",
+   "promo": "Star Performer",
+   "added": "2026-11-30"
   }
  ]
 }
