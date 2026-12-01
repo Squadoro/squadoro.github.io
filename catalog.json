@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (released 30 November, cost ~40 000 coins, refreshes every 3 days), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: rest of Thunderstruck Team 2 (Kerolin, Lemar, Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives)."
+      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: end of Thunderstruck Team 2 (Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives, expected before 4 December) and November POTM (dates unknown)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (publicada el 30 de noviembre, coste ~40 000 monedas, se renueva cada 3 días), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 (Kerolin, Lemar, Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 (Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos, esperados antes del 4 de diciembre) y POTM de noviembre (fechas desconocidas)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (uitgekomen op 30 november, kosten ~40 000 munten, ververst elke 3 dagen), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck Team 2 (Kerolin, Lemar, Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck team 2 (Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen, verwacht vóór 4 december) en POTM van november (data onbekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (sortie le 30 novembre, coût ~40 000 crédits, renouvelée tous les 3 jours), Daily Thunderstruck Challenge 9 (1 Small Electrum Pack), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : reste de Thunderstruck équipe 2 (Kerolin, Lemar, Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : fin de Thunderstruck équipe 2 (Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs, attendus avant le 4 décembre) et POTM de novembre (dates inconnues).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -1860,47 +1860,6 @@
       "verify": true
     },
     {
-      "category": "Joueurs",
-      "cid": "fc27-araujo-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-11-30",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Ronald Araujo (Thunderstruck)",
-          "note": "Not repeatable; estimated cost ~92 000 to 97 000 coins",
-          "reward": "Ronald Araujo Thunderstruck card (86, CB, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Ronald Araujo (Thunderstruck)",
-          "note": "No repetible; coste estimado ~92 000 a 97 000 monedas",
-          "reward": "Carta Thunderstruck de Ronald Araujo (86, DFC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Ronald Araujo (Thunderstruck)",
-          "note": "Niet herhaalbaar; geschatte kosten ~92 000 tot 97 000 munten",
-          "reward": "Thunderstruck-kaart van Ronald Araujo (86, CV, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Ronald Araujo (Thunderstruck)",
-      "note": "Non répétable ; coût estimé ~92 000 à 97 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Ronald Araujo (86, DC, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 80000,
-      "type": "score",
-      "verify": false
-    },
-    {
       "category": "Mises à niveau",
       "cid": "fc27-1of3-80-pick",
       "communityVerdict": "oui",
@@ -1911,7 +1870,7 @@
           "t": "quality"
         }
       ],
-      "expires": null,
+      "expires": "2026-12-07",
       "formation": "any",
       "i18n": {
         "en": {
@@ -2147,44 +2106,6 @@
       "rewardMin": 85,
       "rewardTradeable": false,
       "target": 15000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-rttk-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-11-30",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "UEFA Road to the Knockouts Upgrade",
-          "note": "released today, can be done once every 2 days; estimated cost ~35 000 coins",
-          "reward": "1 UEFA RTTK player (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora UEFA Road to the Knockouts",
-          "note": "salió hoy, se puede hacer 1 vez cada 2 días; coste estimado ~35 000 monedas",
-          "reward": "1 jugador UEFA RTTK (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "UEFA Road to the Knockouts Upgrade",
-          "note": "vandaag uitgekomen, 1 keer per 2 dagen te doen; geschatte kosten ~35 000 munten",
-          "reward": "1 UEFA RTTK-speler (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration UEFA Road to the Knockouts",
-      "note": "sorti aujourd'hui, faisable 1 fois tous les 2 jours ; coût estimé ~35 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "1 joueur UEFA RTTK (non éch.)",
-      "rewardTradeable": false,
-      "target": 30000,
       "type": "score",
       "verify": false
     },
@@ -3135,6 +3056,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-alaba-thunderstruck",
+      "communityVerdict": "oui",
       "expires": "2026-12-07",
       "i18n": {
         "en": {
@@ -3170,7 +3092,87 @@
       "target": 14000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-kerolin-thunderstruck",
+      "expires": "2026-12-08",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Kerolin Nicoli (Thunderstruck)",
+          "note": "released 1 December, not repeatable; estimated cost ~32 000 to 43 000 coins; single source",
+          "reward": "Kerolin Nicoli Thunderstruck card (exact rating not confirmed, 85 to 88 based on comparable SBCs)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Kerolin Nicoli (Thunderstruck)",
+          "note": "publicado el 1 de diciembre, no repetible; coste estimado ~32 000 a 43 000 monedas; una sola fuente",
+          "reward": "Carta Thunderstruck de Kerolin Nicoli (valoración exacta no confirmada, 85 a 88 según SBC comparables)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Kerolin Nicoli (Thunderstruck)",
+          "note": "uitgekomen op 1 december, niet herhaalbaar; geschatte kosten ~32 000 tot 43 000 munten; één bron",
+          "reward": "Thunderstruck-kaart van Kerolin Nicoli (exacte rating niet bevestigd, 85 tot 88 op basis van vergelijkbare SBC's)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Kerolin Nicoli (Thunderstruck)",
+      "note": "sorti le 1er décembre, non répétable ; coût estimé ~32 000 à 43 000 crédits ; une seule source",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Kerolin Nicoli (note exacte non confirmée, 85 à 88 d'après les DCE comparables)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 35000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-lemar-thunderstruck",
+      "expires": "2026-12-08",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Thomas Lemar (Thunderstruck)",
+          "note": "released 1 December; estimated cost ~16 000 to 21 000 coins; single source",
+          "reward": "Thomas Lemar Thunderstruck card (exact rating not confirmed, 85 to 88 based on comparable SBCs)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Thomas Lemar (Thunderstruck)",
+          "note": "publicado el 1 de diciembre; coste estimado ~16 000 a 21 000 monedas; una sola fuente",
+          "reward": "Carta Thunderstruck de Thomas Lemar (valoración exacta no confirmada, 85 a 88 según SBC comparables)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Thomas Lemar (Thunderstruck)",
+          "note": "uitgekomen op 1 december; geschatte kosten ~16 000 tot 21 000 munten; één bron",
+          "reward": "Thunderstruck-kaart van Thomas Lemar (exacte rating niet bevestigd, 85 tot 88 op basis van vergelijkbare SBC's)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Thomas Lemar (Thunderstruck)",
+      "note": "sorti le 1er décembre ; coût estimé ~16 000 à 21 000 crédits ; une seule source",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Thomas Lemar (note exacte non confirmée, 85 à 88 d'après les DCE comparables)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 17000,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-11-30T18:55:00Z"
+  "updatedAt": "2026-12-01T18:55:00Z"
 }
