@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: end of Thunderstruck Team 2 (Noa Lang, and Seko Fofana FC Heritage; SBCs or objectives, expected before 4 December) and November POTM (dates unknown)."
+      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: Noa Lang (Thunderstruck Team 2; SBC or objective, expected before 4 December) and November POTM (dates unknown)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: resto de Thunderstruck equipo 2 (Noa Lang, y Seko Fofana FC Heritage; SBC u objetivos, esperados antes del 4 de diciembre) y POTM de noviembre (fechas desconocidas)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: Noa Lang (Thunderstruck equipo 2; SBC u objetivo, esperado antes del 4 de diciembre) y POTM de noviembre (fechas desconocidas)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: rest van Thunderstruck team 2 (Noa Lang, en Seko Fofana FC Heritage; SBC's of doelen, verwacht vóór 4 december) en POTM van november (data onbekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: Noa Lang (Thunderstruck team 2; SBC of doel, verwacht vóór 4 december) en POTM van november (data onbekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : fin de Thunderstruck équipe 2 (Noa Lang, et Seko Fofana FC Heritage ; DCE ou objectifs, attendus avant le 4 décembre) et POTM de novembre (dates inconnues).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : Noa Lang (Thunderstruck équipe 2 ; DCE ou objectif, attendu avant le 4 décembre) et POTM de novembre (dates inconnues).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -1228,47 +1228,6 @@
     },
     {
       "category": "ICÔNES",
-      "cid": "fc27-base-icon-matchday-pick",
-      "communityVerdict": "selon",
-      "expires": "2026-12-01",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Base Icon Matchday Player Pick (1 of 3)",
-          "note": "choice between Schmeichel (89), Barnes (88) and Petit (88), ratings per fut.gg and leaks; estimated cost ~307 000 coins",
-          "reward": "1 Base Icon of your choice out of 3: Schmeichel, Barnes or Petit (untradeable)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Elección de Icono base Matchday (1 de 3)",
-          "note": "elección entre Schmeichel (89), Barnes (88) y Petit (88), valoraciones según fut.gg y filtraciones; coste estimado ~307 000 monedas",
-          "reward": "1 Icono base a elegir entre 3: Schmeichel, Barnes o Petit (intransferible)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Base Icon Matchday Player Pick (1 uit 3)",
-          "note": "keuze tussen Schmeichel (89), Barnes (88) en Petit (88), ratings volgens fut.gg en lekken; geschatte kosten ~307 000 munten",
-          "reward": "1 basis-Icoon naar keuze uit 3: Schmeichel, Barnes of Petit (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix d'ICÔNE de base Matchday (1 parmi 3)",
-      "note": "choix entre Schmeichel (89), Barnes (88) et Petit (88), notes selon fut.gg et les fuites ; coût estimé ~307 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "1 ICÔNE de base au choix parmi 3 : Schmeichel, Barnes ou Petit (non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 89,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 300000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
       "cid": "fc27-dunga-icon",
       "communityVerdict": "non",
       "expires": "2026-12-11",
@@ -1904,47 +1863,6 @@
       "rewardTradeable": false,
       "type": "classic",
       "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-isco-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-01",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Isco (Thunderstruck)",
-          "note": "Not repeatable; estimated cost ~106 000 to 116 000 coins",
-          "reward": "Isco Thunderstruck card (87, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Isco (Thunderstruck)",
-          "note": "No repetible; coste estimado ~106 000 a 116 000 monedas",
-          "reward": "Carta Thunderstruck de Isco (87, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Isco (Thunderstruck)",
-          "note": "Niet herhaalbaar; geschatte kosten ~106 000 tot 116 000 munten",
-          "reward": "Thunderstruck-kaart van Isco (87, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Isco (Thunderstruck)",
-      "note": "Non répétable ; coût estimé ~106 000 à 116 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck d'Isco (87, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 80000,
-      "type": "score",
-      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -2658,84 +2576,6 @@
       "verify": false
     },
     {
-      "category": "Mises à niveau",
-      "cid": "fc27-3x84-upgrade",
-      "communityVerdict": "oui",
-      "expires": "2026-12-01",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "3x 84+ Upgrade",
-          "note": "released 27 November; 3 times, refreshes every 12 h; score taken from fut.gg, end date per futfc.gg",
-          "reward": "Pack of 3 Gold 84+ players"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 3x 84+",
-          "note": "publicada el 27 de noviembre; 3 veces, se renueva cada 12 h; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
-          "reward": "Sobre de 3 jugadores oro 84+"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "3x 84+ Upgrade",
-          "note": "uitgekomen op 27 november; 3 keer, ververst elke 12 u; score overgenomen van fut.gg, einddatum volgens futfc.gg",
-          "reward": "Pakket met 3 gouden spelers 84+"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 3x 84+",
-      "note": "sortie le 27 novembre ; 3 fois, renouvelée toutes les 12 h ; score repris de fut.gg, fin selon futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 3 joueurs Or 84+",
-      "rewardCount": 3,
-      "rewardMin": 84,
-      "target": 6000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-85-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-01",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "85+ Upgrade",
-          "note": "released 27 November; once a day; score taken from fut.gg, end date per futfc.gg",
-          "reward": "Pack of 1 Gold 85+ player"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 85+",
-          "note": "publicada el 27 de noviembre; 1 vez al día; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
-          "reward": "Sobre de 1 jugador oro 85+"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "85+ Upgrade",
-          "note": "uitgekomen op 27 november; 1 keer per dag; score overgenomen van fut.gg, einddatum volgens futfc.gg",
-          "reward": "Pakket met 1 gouden speler 85+"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 85+",
-      "note": "sortie le 27 novembre ; 1 fois par jour ; score repris de fut.gg, fin selon futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 1 joueur Or 85+",
-      "rewardCount": 1,
-      "rewardMin": 85,
-      "target": 5000,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-cherki-thunderstruck",
       "communityVerdict": "oui",
@@ -3096,83 +2936,125 @@
     {
       "category": "Joueurs",
       "cid": "fc27-kerolin-thunderstruck",
+      "communityVerdict": "selon",
       "expires": "2026-12-08",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "released 1 December, not repeatable; estimated cost ~32 000 to 43 000 coins; single source",
-          "reward": "Kerolin Nicoli Thunderstruck card (exact rating not confirmed, 85 to 88 based on comparable SBCs)"
+          "note": "released 1 December, not repeatable; estimated cost ~44 000 coins; rating confirmed by two sources",
+          "reward": "Kerolin Nicoli Thunderstruck card 87 (CAM)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "publicado el 1 de diciembre, no repetible; coste estimado ~32 000 a 43 000 monedas; una sola fuente",
-          "reward": "Carta Thunderstruck de Kerolin Nicoli (valoración exacta no confirmada, 85 a 88 según SBC comparables)"
+          "note": "publicado el 1 de diciembre, no repetible; coste estimado ~44 000 monedas; valoración confirmada por dos fuentes",
+          "reward": "Carta Thunderstruck de Kerolin Nicoli 87 (MCO)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "uitgekomen op 1 december, niet herhaalbaar; geschatte kosten ~32 000 tot 43 000 munten; één bron",
-          "reward": "Thunderstruck-kaart van Kerolin Nicoli (exacte rating niet bevestigd, 85 tot 88 op basis van vergelijkbare SBC's)"
+          "note": "uitgekomen op 1 december, niet herhaalbaar; geschatte kosten ~44 000 munten; rating bevestigd door twee bronnen",
+          "reward": "Thunderstruck-kaart van Kerolin Nicoli 87 (CAM)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Kerolin Nicoli (Thunderstruck)",
-      "note": "sorti le 1er décembre, non répétable ; coût estimé ~32 000 à 43 000 crédits ; une seule source",
+      "note": "sorti le 1er décembre, non répétable ; coût estimé ~44 000 crédits ; note confirmée par deux sources",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Thunderstruck de Kerolin Nicoli (note exacte non confirmée, 85 à 88 d'après les DCE comparables)",
+      "reward": "Carte Thunderstruck de Kerolin Nicoli 87 (MOC)",
       "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 85,
+      "rewardMax": 87,
+      "rewardMin": 87,
       "rewardTradeable": false,
       "target": 35000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Joueurs",
       "cid": "fc27-lemar-thunderstruck",
+      "communityVerdict": "oui",
       "expires": "2026-12-08",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Thomas Lemar (Thunderstruck)",
-          "note": "released 1 December; estimated cost ~16 000 to 21 000 coins; single source",
-          "reward": "Thomas Lemar Thunderstruck card (exact rating not confirmed, 85 to 88 based on comparable SBCs)"
+          "note": "released 1 December; estimated cost ~21 000 coins; rating confirmed by two sources",
+          "reward": "Thomas Lemar Thunderstruck card 87 (CM)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Thomas Lemar (Thunderstruck)",
-          "note": "publicado el 1 de diciembre; coste estimado ~16 000 a 21 000 monedas; una sola fuente",
-          "reward": "Carta Thunderstruck de Thomas Lemar (valoración exacta no confirmada, 85 a 88 según SBC comparables)"
+          "note": "publicado el 1 de diciembre; coste estimado ~21 000 monedas; valoración confirmada por dos fuentes",
+          "reward": "Carta Thunderstruck de Thomas Lemar 87 (MC)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Thomas Lemar (Thunderstruck)",
-          "note": "uitgekomen op 1 december; geschatte kosten ~16 000 tot 21 000 munten; één bron",
-          "reward": "Thunderstruck-kaart van Thomas Lemar (exacte rating niet bevestigd, 85 tot 88 op basis van vergelijkbare SBC's)"
+          "note": "uitgekomen op 1 december; geschatte kosten ~21 000 munten; rating bevestigd door twee bronnen",
+          "reward": "Thunderstruck-kaart van Thomas Lemar 87 (CM)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Thomas Lemar (Thunderstruck)",
-      "note": "sorti le 1er décembre ; coût estimé ~16 000 à 21 000 crédits ; une seule source",
+      "note": "sorti le 1er décembre ; coût estimé ~21 000 crédits ; note confirmée par deux sources",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Thunderstruck de Thomas Lemar (note exacte non confirmée, 85 à 88 d'après les DCE comparables)",
+      "reward": "Carte Thunderstruck de Thomas Lemar 87 (MC)",
       "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 85,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "target": 17000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-seko-fofana-heritage",
+      "expires": "2026-12-09",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Seko Fofana (FC Heritage)",
+          "note": "released 2 December; estimated cost ~17 000 to 26 000 coins; card rating differs between sources (86 CM or 90 CDM)",
+          "reward": "Seko Fofana FC Heritage card (86 according to one source, 90 according to another)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Seko Fofana (FC Heritage)",
+          "note": "publicado el 2 de diciembre; coste estimado ~17 000 a 26 000 monedas; la valoración de la carta difiere según las fuentes (86 MC o 90 MCD)",
+          "reward": "Carta FC Heritage de Seko Fofana (86 según una fuente, 90 según otra)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Seko Fofana (FC Heritage)",
+          "note": "uitgekomen op 2 december; geschatte kosten ~17 000 tot 26 000 munten; rating van de kaart verschilt per bron (86 CM of 90 CDM)",
+          "reward": "FC Heritage-kaart van Seko Fofana (86 volgens één bron, 90 volgens een andere)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Seko Fofana (FC Heritage)",
+      "note": "sorti le 2 décembre ; coût estimé ~17 000 à 26 000 crédits ; note de la carte différente selon les sources (86 MC ou 90 MDC)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte FC Heritage de Seko Fofana (86 d'après une source, 90 d'après une autre)",
+      "rewardCount": 1,
+      "rewardMax": 90,
+      "rewardMin": 86,
       "rewardTradeable": false,
       "target": 17000,
       "type": "score",
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-01T18:55:00Z"
+  "updatedAt": "2026-12-02T18:45:00Z"
 }
