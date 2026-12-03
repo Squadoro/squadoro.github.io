@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-02T19:37:39Z",
+ "updatedAt": "2026-12-03T19:24:30Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -37,7 +37,8 @@
   "Star Performer (7 novembre)",
   "Star Performer (compléments 17 octobre et 3 novembre)",
   "Hall of FUT Unleashed équipe 1",
-  "TOTW 12"
+  "TOTW 12",
+  "Thunderstruck boutique de jetons (joueurs)"
  ],
  "cards": [
   {
@@ -8045,6 +8046,100 @@
    "sm": 4,
    "promo": "Hall of FUT Unleashed",
    "added": "2026-12-02"
+  },
+  {
+   "name": "David Alaba",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Autriche",
+   "iso": "at",
+   "league": "Serie A",
+   "club": "Udinese",
+   "stats": [
+    81,
+    75,
+    86,
+    83,
+    88,
+    84
+   ],
+   "wf": 4,
+   "sm": 3,
+   "promo": "Thunderstruck",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Noa Lang",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Serie A",
+   "club": "SSC Napoli",
+   "promo": "Thunderstruck",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Manuel Neuer",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Bundesliga",
+   "club": "FC Bayern München",
+   "promo": "Thunderstruck",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Kevin Schade",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Premier League",
+   "club": "Brentford",
+   "promo": "Thunderstruck",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Georginio Rutter",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Premier League",
+   "club": "Brighton",
+   "promo": "Thunderstruck",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Isaak Touré",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "FC Lorient",
+   "promo": "Thunderstruck",
+   "added": "2026-12-03"
   }
  ]
 }
