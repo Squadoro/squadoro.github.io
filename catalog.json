@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), Marquee Matchups set (4 challenges, until 3 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: Noa Lang (Thunderstruck Team 2; SBC or objective, expected before 4 December) and November POTM (dates unknown)."
+      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), this week's new Marquee Matchups set (4 challenges, formations not published), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: BarclaysMen promo (expected 4 December at 19:00, no SBC identified) and November POTM (winners not yet known)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), set Marquee Matchups (4 desafíos, hasta el 3 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: Noa Lang (Thunderstruck equipo 2; SBC u objetivo, esperado antes del 4 de diciembre) y POTM de noviembre (fechas desconocidas)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), el nuevo set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: promo BarclaysMen (esperada el 4 de diciembre a las 19:00, ningún SBC identificado) y POTM de noviembre (ganadores aún desconocidos)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), Marquee Matchups-set (4 uitdagingen, tot 3 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: Noa Lang (Thunderstruck team 2; SBC of doel, verwacht vóór 4 december) en POTM van november (data onbekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), de nieuwe Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: BarclaysMen-promo (verwacht op 4 december om 19:00, geen SBC bekend) en POTM van november (winnaars nog niet bekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), set Marquee Matchups (4 défis, jusqu'au 3 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : Noa Lang (Thunderstruck équipe 2 ; DCE ou objectif, attendu avant le 4 décembre) et POTM de novembre (dates inconnues).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), nouveau set Marquee Matchups de la semaine (4 défis, formations non publiées), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : promo BarclaysMen (attendue le 4 décembre à 19:00, aucun DCE identifié) et POTM de novembre (gagnants pas encore connus).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -1947,88 +1947,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-bahoya-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-02",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Jean-Mattéo Bahoya (Thunderstruck)",
-          "note": "released today, not repeatable; estimated cost ~35 000 to 49 000 coins",
-          "reward": "Bahoya Thunderstruck card (86, LM, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Jean-Mattéo Bahoya (Thunderstruck)",
-          "note": "salió hoy, no repetible; coste estimado ~35 000 a 49 000 monedas",
-          "reward": "Carta Thunderstruck de Bahoya (86, MI, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Jean-Mattéo Bahoya (Thunderstruck)",
-          "note": "vandaag uitgekomen, niet herhaalbaar; geschatte kosten ~35 000 tot 49 000 munten",
-          "reward": "Thunderstruck-kaart van Bahoya (86, LM, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Jean-Mattéo Bahoya (Thunderstruck)",
-      "note": "sorti aujourd'hui, non répétable ; coût estimé ~35 000 à 49 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Bahoya (86, AG, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 30000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-villalibre-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-02",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Asier Villalibre (Thunderstruck)",
-          "note": "released today, not repeatable; estimated cost ~17 700 to 22 000 coins",
-          "reward": "Villalibre Thunderstruck card (85, ST, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Asier Villalibre (Thunderstruck)",
-          "note": "salió hoy, no repetible; coste estimado ~17 700 a 22 000 monedas",
-          "reward": "Carta Thunderstruck de Villalibre (85, DC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Asier Villalibre (Thunderstruck)",
-          "note": "vandaag uitgekomen, niet herhaalbaar; geschatte kosten ~17 700 tot 22 000 munten",
-          "reward": "Thunderstruck-kaart van Villalibre (85, ST, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Asier Villalibre (Thunderstruck)",
-      "note": "sorti aujourd'hui, non répétable ; coût estimé ~17 700 à 22 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Villalibre (85, BU, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 15000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-khephren-thuram-thunderstruck",
       "communityVerdict": "selon",
       "expires": "2026-12-03",
@@ -3054,7 +2972,118 @@
       "target": 17000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-noa-lang-thunderstruck",
+      "expires": "2026-12-10",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Noa Lang (Thunderstruck)",
+          "note": "released 3 December; estimated cost ~13 000 to 16 000 coins",
+          "reward": "Noa Lang Thunderstruck card 86 (LM, SSC Napoli)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Noa Lang (Thunderstruck)",
+          "note": "publicado el 3 de diciembre; coste estimado ~13 000 a 16 000 monedas",
+          "reward": "Carta Thunderstruck de Noa Lang 86 (MI, SSC Napoli)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Noa Lang (Thunderstruck)",
+          "note": "uitgekomen op 3 december; geschatte kosten ~13 000 tot 16 000 munten",
+          "reward": "Thunderstruck-kaart van Noa Lang 86 (LM, SSC Napoli)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Noa Lang (Thunderstruck)",
+      "note": "sorti le 3 décembre ; coût estimé ~13 000 à 16 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Noa Lang 86 (MG, SSC Napoli)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 13000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-daily-thunderstruck-challenge-12",
+      "conds": [
+        {
+          "field": "nation",
+          "n": 4,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 2,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "n": 6,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 28,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-04",
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Daily Thunderstruck Challenge 12",
+          "note": "released 3 December; one source shows a squad rating of 74 without listing it as a requirement; estimated cost ~16 000 coins",
+          "reward": "Giant Mixed Electrum Players Pack (untradeable) + 300 Thunderstruck tokens"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío diario Thunderstruck 12",
+          "note": "publicado el 3 de diciembre; una fuente muestra una valoración de equipo de 74 sin incluirla en los requisitos; coste estimado ~16 000 monedas",
+          "reward": "Sobre gigante de jugadores Electrum mixtos (intransferible) + 300 fichas Thunderstruck"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Dagelijkse Thunderstruck-uitdaging 12",
+          "note": "uitgekomen op 3 december; één bron toont een teamrating van 74 zonder die als eis te vermelden; geschatte kosten ~16 000 munten",
+          "reward": "Gigantisch gemengd Electrum-spelerspakket (niet verhandelbaar) + 300 Thunderstruck-tokens"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Défi quotidien Thunderstruck 12",
+      "note": "sorti le 3 décembre ; une source indique une note d'équipe de 74 sans la lister dans les conditions ; coût estimé ~16 000 crédits",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack géant de joueurs Electrum mixtes (non éch.) + 300 jetons Thunderstruck",
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-12-02T18:45:00Z"
+  "updatedAt": "2026-12-03T18:45:00Z"
 }
