@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), this week's new Marquee Matchups set (4 challenges, formations not published), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: BarclaysMen promo (expected 4 December at 19:00, no SBC identified) and November POTM (winners not yet known)."
+      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), this week's Marquee Matchups set (4 challenges, formations not published, until 10 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: other SBCs of the BarclaysMen promo (no confirmed names) and November POTM for Premier League, Bundesliga, Serie A and Ligue 1 (winners not yet known)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), el nuevo set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: promo BarclaysMen (esperada el 4 de diciembre a las 19:00, ningún SBC identificado) y POTM de noviembre (ganadores aún desconocidos)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: otros SBC de la promo BarclaysMen (ningún nombre confirmado) y POTM de noviembre de Premier League, Bundesliga, Serie A y Ligue 1 (ganadores aún desconocidos)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), de nieuwe Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: BarclaysMen-promo (verwacht op 4 december om 19:00, geen SBC bekend) en POTM van november (winnaars nog niet bekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: andere SBC's van de BarclaysMen-promo (geen bevestigde namen) en POTM van november voor Premier League, Bundesliga, Serie A en Ligue 1 (winnaars nog niet bekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), nouveau set Marquee Matchups de la semaine (4 défis, formations non publiées), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : promo BarclaysMen (attendue le 4 décembre à 19:00, aucun DCE identifié) et POTM de novembre (gagnants pas encore connus).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : autres DCE de la promo BarclaysMen (aucun nom confirmé) et POTM de novembre de Premier League, Bundesliga, Serie A et Ligue 1 (gagnants pas encore connus).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -1946,47 +1946,6 @@
       "verify": false
     },
     {
-      "category": "Joueurs",
-      "cid": "fc27-khephren-thuram-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-03",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Khéphren Thuram (Thunderstruck)",
-          "note": "released 26 November; estimated cost ~120 000 to 165 000 coins depending on the site",
-          "reward": "Khéphren Thuram Thunderstruck card (87, CM, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Khéphren Thuram (Thunderstruck)",
-          "note": "publicado el 26 de noviembre; coste estimado ~120 000 a 165 000 monedas según la web",
-          "reward": "Carta Thunderstruck de Khéphren Thuram (87, MC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Khéphren Thuram (Thunderstruck)",
-          "note": "uitgekomen op 26 november; geschatte kosten ~120 000 tot 165 000 munten afhankelijk van de site",
-          "reward": "Thunderstruck-kaart van Khéphren Thuram (87, CM, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Khéphren Thuram (Thunderstruck)",
-      "note": "sorti le 26 novembre ; coût estimé ~120 000 à 165 000 crédits selon les sites",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Khéphren Thuram (87, MC, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 100000,
-      "type": "score",
-      "verify": false
-    },
-    {
       "category": "ICÔNES",
       "cid": "fc27-baggio-icon-thunderstruck",
       "communityVerdict": "selon",
@@ -2452,46 +2411,6 @@
       "target": 50000,
       "type": "score",
       "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-82-totw-1-11-upgrade",
-      "communityVerdict": "non",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "82+ TOTW 1-11 Upgrade",
-          "note": "released 27 November, replaces the 82+ TOTW 1-10; estimated cost ~12 000 coins",
-          "reward": "Pack of 1 TOTW 82+ player (TOTW 1 to 11)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 82+ TOTW 1-11",
-          "note": "publicada el 27 de noviembre, sustituye a la 82+ TOTW 1-10; coste estimado ~12 000 monedas",
-          "reward": "Sobre de 1 jugador TOTW 82+ (TOTW 1 a 11)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "82+ TOTW 1-11 Upgrade",
-          "note": "uitgekomen op 27 november, vervangt de 82+ TOTW 1-10; geschatte kosten ~12 000 munten",
-          "reward": "Pakket met 1 TOTW-speler 82+ (TOTW 1 tot 11)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 82+ TOTW 1-11",
-      "note": "sortie le 27 novembre, remplace la 82+ TOTW 1-10 ; coût estimé ~12 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 1 joueur TOTW 82+ (TOTW 1 à 11)",
-      "rewardCount": 1,
-      "rewardMin": 82,
-      "target": 15000,
-      "type": "score",
-      "verify": false
     },
     {
       "category": "Joueurs",
@@ -3083,7 +3002,292 @@
       "rewardTradeable": false,
       "type": "classic",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-kolo-toure-barclaysmen",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Kolo Touré (PL Barclaysmen Hero): Yaya Touré",
+          "note": "challenge 1 of 3 (220 000 in total), released 4 December; Kolo Touré rated 88 per fodder.gg (futmind shows 88.9); estimated cost ~187 000 to 236 000 coins for the set",
+          "reward": "Yaya Touré PL Barclaysmen Icon loan (7 matches)",
+          "set": "Kolo Touré (PL Barclaysmen Hero)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Kolo Touré (Héroe PL Barclaysmen): Yaya Touré",
+          "note": "desafío 1 de 3 (220 000 en total), publicado el 4 de diciembre; Kolo Touré con media 88 según fodder.gg (futmind muestra 88,9); coste estimado ~187 000 a 236 000 monedas por el set",
+          "reward": "Cesión de Yaya Touré Icono PL Barclaysmen (7 partidos)",
+          "set": "Kolo Touré (Héroe PL Barclaysmen)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Kolo Touré (PL Barclaysmen-Hero): Yaya Touré",
+          "note": "uitdaging 1 van 3 (220 000 in totaal), uitgekomen op 4 december; Kolo Touré rating 88 volgens fodder.gg (futmind toont 88,9); geschatte kosten ~187 000 tot 236 000 munten voor de set",
+          "reward": "Huurkaart Yaya Touré PL Barclaysmen-Icoon (7 wedstrijden)",
+          "set": "Kolo Touré (PL Barclaysmen-Hero)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Kolo Touré (HÉROS PL Barclaysmen) : Yaya Touré",
+      "note": "défi 1 sur 3 (220 000 au total), sorti le 4 décembre ; note de Kolo Touré 88 d'après fodder.gg (futmind affiche 88,9) ; coût estimé ~187 000 à 236 000 crédits pour le set",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Prêt de Yaya Touré ICÔNE PL Barclaysmen (7 matchs)",
+      "set": "Kolo Touré (HÉROS PL Barclaysmen)",
+      "setRewardCount": 1,
+      "setRewardMax": 89,
+      "setRewardMin": 88,
+      "target": 20000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-kolo-toure-barclaysmen-2",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Kolo Touré (PL Barclaysmen Hero): 45 OVR Challenge 1",
+          "note": "challenge 2 of 3 (220 000 in total); Full set: Kolo Touré PL Barclaysmen Hero (CB, 88 per fodder.gg, 88.9 per futmind)",
+          "reward": "Large Gold Pack",
+          "set": "Kolo Touré (PL Barclaysmen Hero)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Kolo Touré (Héroe PL Barclaysmen): Desafío 45 OVR 1",
+          "note": "desafío 2 de 3 (220 000 en total); Set completo: Kolo Touré Héroe PL Barclaysmen (DFC, 88 según fodder.gg, 88,9 según futmind)",
+          "reward": "Sobre oro grande",
+          "set": "Kolo Touré (Héroe PL Barclaysmen)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Kolo Touré (PL Barclaysmen-Hero): 45 OVR-uitdaging 1",
+          "note": "uitdaging 2 van 3 (220 000 in totaal); Volledige set: Kolo Touré PL Barclaysmen-Hero (CB, 88 volgens fodder.gg, 88,9 volgens futmind)",
+          "reward": "Groot goud pakket",
+          "set": "Kolo Touré (PL Barclaysmen-Hero)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Kolo Touré (HÉROS PL Barclaysmen) : Défi 45 OVR 1",
+      "note": "défi 2 sur 3 (220 000 au total) ; Set complet : Kolo Touré HÉROS PL Barclaysmen (DC, 88 d'après fodder.gg, 88,9 d'après futmind)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or",
+      "set": "Kolo Touré (HÉROS PL Barclaysmen)",
+      "setRewardCount": 1,
+      "setRewardMax": 89,
+      "setRewardMin": 88,
+      "target": 100000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-kolo-toure-barclaysmen-3",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Kolo Touré (PL Barclaysmen Hero): 45 OVR Challenge 2",
+          "note": "challenge 3 of 3 (220 000 in total); Full set: Kolo Touré PL Barclaysmen Hero (CB, 88 per fodder.gg, 88.9 per futmind)",
+          "reward": "Large Gold Pack",
+          "set": "Kolo Touré (PL Barclaysmen Hero)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Kolo Touré (Héroe PL Barclaysmen): Desafío 45 OVR 2",
+          "note": "desafío 3 de 3 (220 000 en total); Set completo: Kolo Touré Héroe PL Barclaysmen (DFC, 88 según fodder.gg, 88,9 según futmind)",
+          "reward": "Sobre oro grande",
+          "set": "Kolo Touré (Héroe PL Barclaysmen)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Kolo Touré (PL Barclaysmen-Hero): 45 OVR-uitdaging 2",
+          "note": "uitdaging 3 van 3 (220 000 in totaal); Volledige set: Kolo Touré PL Barclaysmen-Hero (CB, 88 volgens fodder.gg, 88,9 volgens futmind)",
+          "reward": "Groot goud pakket",
+          "set": "Kolo Touré (PL Barclaysmen-Hero)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Kolo Touré (HÉROS PL Barclaysmen) : Défi 45 OVR 2",
+      "note": "défi 3 sur 3 (220 000 au total) ; Set complet : Kolo Touré HÉROS PL Barclaysmen (DC, 88 d'après fodder.gg, 88,9 d'après futmind)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or",
+      "set": "Kolo Touré (HÉROS PL Barclaysmen)",
+      "setRewardCount": 1,
+      "setRewardMax": 89,
+      "setRewardMin": 88,
+      "target": 100000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-82-totw-1-12-upgrade",
+      "expires": "2026-12-11",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "82+ TOTW 1-12 Upgrade",
+          "note": "released 4 December, replaces the 82+ TOTW 1-11; repeatable without limit; score taken from the previous version (futmind shows ~13 900 to 14 100); estimated cost ~13 000 to 15 000 coins",
+          "reward": "Pack of 1 TOTW 82+ player (TOTW 1 to 12)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 82+ TOTW 1-12",
+          "note": "publicada el 4 de diciembre, sustituye a la 82+ TOTW 1-11; repetible sin límite; puntuación tomada de la versión anterior (futmind indica ~13 900 a 14 100); coste estimado ~13 000 a 15 000 monedas",
+          "reward": "Sobre de 1 jugador TOTW 82+ (TOTW 1 a 12)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "82+ TOTW 1-12 Upgrade",
+          "note": "uitgekomen op 4 december, vervangt de 82+ TOTW 1-11; onbeperkt herhaalbaar; score overgenomen van de vorige versie (futmind toont ~13 900 tot 14 100); geschatte kosten ~13 000 tot 15 000 munten",
+          "reward": "Pakket met 1 TOTW-speler 82+ (TOTW 1 tot 12)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 82+ TOTW 1-12",
+      "note": "sortie le 4 décembre, remplace la 82+ TOTW 1-11 ; refaisable sans limite ; score repris de la version précédente (futmind indique ~13 900 à 14 100) ; coût estimé ~13 000 à 15 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 1 joueur TOTW 82+ (TOTW 1 à 12)",
+      "rewardCount": 1,
+      "rewardMin": 82,
+      "target": 15000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-pl-barclaysmen-challenge-1",
+      "conds": [
+        {
+          "field": "club",
+          "n": 4,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 3,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 16,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-07",
+      "formation": "4-3-1-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "PL Barclaysmen Challenge 1",
+          "note": "released 4 December, not repeatable; formation inferred from the positions of a published solution; estimated cost ~2 200 coins",
+          "reward": "Gold Pack (untradeable)"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío PL Barclaysmen 1",
+          "note": "publicado el 4 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada; coste estimado ~2 200 monedas",
+          "reward": "Sobre oro (intransferible)"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "PL Barclaysmen-uitdaging 1",
+          "note": "uitgekomen op 4 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing; geschatte kosten ~2 200 munten",
+          "reward": "Goudpakket (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Défi PL Barclaysmen 1",
+      "note": "sorti le 4 décembre, non répétable ; formation déduite des postes d'une solution publiée ; coût estimé ~2 200 crédits",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack Or (non éch.)",
+      "rewardTradeable": false,
+      "slots": [
+        "GK",
+        "LB",
+        "CB",
+        "CB",
+        "RB",
+        "CM",
+        "CM",
+        "CM",
+        "CAM",
+        "ST",
+        "ST"
+      ],
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-potm-laliga-nov",
+      "expires": "2027-01-01",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "LALIGA POTM (November): Zabiri",
+          "note": "released 4 December, not repeatable; estimated cost ~21 000 to 25 000 coins",
+          "reward": "Yassir Zabiri LALIGA POTM card (86, ST, R. Racing Club)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM LALIGA (noviembre): Zabiri",
+          "note": "publicado el 4 de diciembre, no repetible; coste estimado ~21 000 a 25 000 monedas",
+          "reward": "Carta JDM LALIGA de Yassir Zabiri (86, DC, R. Racing Club)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "LALIGA POTM (november): Zabiri",
+          "note": "uitgekomen op 4 december, niet herhaalbaar; geschatte kosten ~21 000 tot 25 000 munten",
+          "reward": "LALIGA POTM-kaart van Yassir Zabiri (86, SP, R. Racing Club)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM LALIGA (novembre) : Zabiri",
+      "note": "sorti le 4 décembre, non répétable ; coût estimé ~21 000 à 25 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM LALIGA de Yassir Zabiri (86, BU, R. Racing Club)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "target": 24000,
+      "type": "score",
+      "verify": false
     }
   ],
-  "updatedAt": "2026-12-03T18:45:00Z"
+  "updatedAt": "2026-12-04T18:55:00Z"
 }
