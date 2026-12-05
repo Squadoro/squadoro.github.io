@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Star Performer Upgrade (cost ~40 000 coins, until 4 December), this week's Marquee Matchups set (4 challenges, formations not published, until 10 December), Daily Login Upgrade (3x 79+, until 4 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: other SBCs of the BarclaysMen promo (no confirmed names) and November POTM for Premier League, Bundesliga, Serie A and Ligue 1 (winners not yet known)."
+      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees and date unknown) and other SBCs of the PL Barclaysmen promo (no confirmed names)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Mejora Star Performer (coste ~40 000 monedas, hasta el 4 de diciembre), el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre), Mejora de inicio de sesión diario (3x 79+, hasta el 4 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: otros SBC de la promo BarclaysMen (ningún nombre confirmado) y POTM de noviembre de Premier League, Bundesliga, Serie A y Ligue 1 (ganadores aún desconocidos)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados y fecha desconocidos) y otros SBC de la promo PL Barclaysmen (ningún nombre confirmado)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Star Performer-upgrade (kosten ~40 000 munten, tot 4 december), de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december), Dagelijkse login-upgrade (3x 79+, tot 4 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: andere SBC's van de BarclaysMen-promo (geen bevestigde namen) en POTM van november voor Premier League, Bundesliga, Serie A en Ligue 1 (winnaars nog niet bekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden en datum onbekend) en andere SBC's van de PL Barclaysmen-promo (geen bevestigde namen)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Amélioration Star Performer (coût ~40 000 crédits, jusqu'au 4 décembre), set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre), Amélioration connexion quotidienne (3x 79+, jusqu'au 4 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : autres DCE de la promo BarclaysMen (aucun nom confirmé) et POTM de novembre de Premier League, Bundesliga, Serie A et Ligue 1 (gagnants pas encore connus).",
+  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés et date inconnus) et autres DCE de la promo PL Barclaysmen (aucun nom confirmé).",
   "sbcs": [
     {
       "category": "Ligues",
@@ -165,6 +165,346 @@
       "setRewardMax": 85,
       "setRewardMin": 75,
       "target": 4500,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-sarsl-sa",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "Serie A & ROSHN Saudi League : Serie A",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "Serie A & ROSHN Saudi League"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "Serie A & ROSHN Saudi League : Serie A",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "Serie A & ROSHN Saudi League"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "Serie A & ROSHN Saudi League : Serie A",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "Serie A & ROSHN Saudi League"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Serie A & ROSHN Saudi League : Serie A",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "Serie A & ROSHN Saudi League",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 1500,
+      "type": "score"
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-sarsl-rsl",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "Serie A & ROSHN Saudi League"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "Serie A & ROSHN Saudi League"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "Serie A & ROSHN Saudi League"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "Serie A & ROSHN Saudi League",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 1500,
+      "type": "score"
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-mlsnwsl-mls",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "MLS & NWSL : MLS",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "MLS & NWSL"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "MLS & NWSL : MLS",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "MLS & NWSL"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "MLS & NWSL : MLS",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "MLS & NWSL"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "MLS & NWSL : MLS",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "MLS & NWSL",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 1500,
+      "type": "score"
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-mlsnwsl-nwsl",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "MLS & NWSL : NWSL",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "MLS & NWSL"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "MLS & NWSL : NWSL",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "MLS & NWSL"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "MLS & NWSL : NWSL",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "MLS & NWSL"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "MLS & NWSL : NWSL",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "MLS & NWSL",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 1500,
+      "type": "score"
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-blfbl-bl",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "Bundesliga & Google Pixel Frauen-Bundesliga",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 2500,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-blfbl-fbl",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "Bundesliga & Google Pixel Frauen-Bundesliga",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 2500,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-l1apl-l1",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "Ligue 1 & Arkema Première Ligue"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "Ligue 1 & Arkema Première Ligue"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "Ligue 1 & Arkema Première Ligue"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "Ligue 1 & Arkema Première Ligue",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 2500,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Ligues",
+      "cid": "fc27-l1apl-apl",
+      "communityVerdict": "selon",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Leagues",
+          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
+          "note": "repeatable",
+          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
+          "set": "Ligue 1 & Arkema Première Ligue"
+        },
+        "es": {
+          "category": "Ligas",
+          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
+          "note": "repetible",
+          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
+          "set": "Ligue 1 & Arkema Première Ligue"
+        },
+        "nl": {
+          "category": "Competities",
+          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
+          "note": "herhaalbaar",
+          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
+          "set": "Ligue 1 & Arkema Première Ligue"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
+      "note": "répétable",
+      "repeat": 1,
+      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
+      "set": "Ligue 1 & Arkema Première Ligue",
+      "setRewardCount": 2,
+      "setRewardMax": 85,
+      "setRewardMin": 75,
+      "target": 2500,
       "type": "score",
       "verify": true
     },
@@ -477,426 +817,6 @@
       "type": "classic"
     },
     {
-      "category": "Joueurs",
-      "cid": "fc27-potm-laliga-oct",
-      "communityVerdict": "non",
-      "expires": "2026-12-07",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "LALIGA POTM (October)",
-          "note": "estimated cost ~5.2 to 5.7 million coins",
-          "reward": "Kylian Mbappé LALIGA POTM (92, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "JDM LALIGA (octubre)",
-          "note": "coste estimado ~5,2 a 5,7 millones de monedas",
-          "reward": "Kylian Mbappé JDM LALIGA (92, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "LALIGA POTM (oktober)",
-          "note": "geschatte kosten ~5,2 tot 5,7 miljoen munten",
-          "reward": "Kylian Mbappé LALIGA POTM (92, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM LALIGA (octobre)",
-      "note": "coût estimé ~5,2 à 5,7 millions de crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Kylian Mbappé POTM LALIGA (92, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 92,
-      "rewardMin": 92,
-      "target": 5200000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-sarsl-sa",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Serie A & ROSHN Saudi League : Serie A",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Serie A & ROSHN Saudi League : Serie A",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Serie A & ROSHN Saudi League : Serie A",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Serie A & ROSHN Saudi League : Serie A",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Serie A & ROSHN Saudi League",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-sarsl-rsl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Serie A & ROSHN Saudi League",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-mlsnwsl-mls",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "MLS & NWSL : MLS",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "MLS & NWSL"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "MLS & NWSL : MLS",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "MLS & NWSL"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "MLS & NWSL : MLS",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "MLS & NWSL"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "MLS & NWSL : MLS",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "MLS & NWSL",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-mlsnwsl-nwsl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "MLS & NWSL : NWSL",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "MLS & NWSL"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "MLS & NWSL : NWSL",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "MLS & NWSL"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "MLS & NWSL : NWSL",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "MLS & NWSL"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "MLS & NWSL : NWSL",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "MLS & NWSL",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-potm-ligaf-oct",
-      "communityVerdict": "selon",
-      "expires": "2026-12-28",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Liga F POTM (October)",
-          "note": "estimated cost ~15 000 coins; ends 28 December at 18:00",
-          "reward": "Ainhoa Marín Liga F POTM (85, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "JDM Liga F (octubre)",
-          "note": "coste estimado ~15 000 monedas; termina el 28 de diciembre a las 18:00",
-          "reward": "Ainhoa Marín JDM Liga F (85, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Liga F POTM (oktober)",
-          "note": "geschatte kosten ~15 000 munten; eindigt op 28 december om 18:00",
-          "reward": "Ainhoa Marín Liga F POTM (85, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM Liga F (octobre)",
-      "note": "coût estimé ~15 000 crédits ; fin le 28 décembre à 18:00",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Ainhoa Marín POTM Liga F (85, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "target": 14000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-blfbl-bl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Bundesliga & Google Pixel Frauen-Bundesliga",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-blfbl-fbl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Bundesliga & Google Pixel Frauen-Bundesliga",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-l1apl-l1",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Ligue 1 & Arkema Première Ligue",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-l1apl-apl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Ligue 1 & Arkema Première Ligue",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "Permanents",
       "cid": "fc27-gold-upgrade",
       "conds": [
@@ -1025,6 +945,86 @@
     },
     {
       "category": "Joueurs",
+      "cid": "fc27-potm-laliga-oct",
+      "communityVerdict": "non",
+      "expires": "2026-12-07",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "LALIGA POTM (October)",
+          "note": "estimated cost ~5.2 to 5.7 million coins",
+          "reward": "Kylian Mbappé LALIGA POTM (92, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM LALIGA (octubre)",
+          "note": "coste estimado ~5,2 a 5,7 millones de monedas",
+          "reward": "Kylian Mbappé JDM LALIGA (92, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "LALIGA POTM (oktober)",
+          "note": "geschatte kosten ~5,2 tot 5,7 miljoen munten",
+          "reward": "Kylian Mbappé LALIGA POTM (92, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM LALIGA (octobre)",
+      "note": "coût estimé ~5,2 à 5,7 millions de crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Kylian Mbappé POTM LALIGA (92, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 92,
+      "rewardMin": 92,
+      "target": 5200000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-potm-ligaf-oct",
+      "communityVerdict": "selon",
+      "expires": "2026-12-28",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Liga F POTM (October)",
+          "note": "estimated cost ~15 000 coins; ends 28 December at 18:00",
+          "reward": "Ainhoa Marín Liga F POTM (85, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM Liga F (octubre)",
+          "note": "coste estimado ~15 000 monedas; termina el 28 de diciembre a las 18:00",
+          "reward": "Ainhoa Marín JDM Liga F (85, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Liga F POTM (oktober)",
+          "note": "geschatte kosten ~15 000 munten; eindigt op 28 december om 18:00",
+          "reward": "Ainhoa Marín Liga F POTM (85, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM Liga F (octobre)",
+      "note": "coût estimé ~15 000 crédits ; fin le 28 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Ainhoa Marín POTM Liga F (85, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "target": 14000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
       "cid": "fc27-potm-seriea-oct",
       "expires": "2026-12-10",
       "i18n": {
@@ -1146,87 +1146,6 @@
       "verify": false
     },
     {
-      "category": "Joueurs",
-      "cid": "fc27-florenzi-hof",
-      "communityVerdict": "non",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Alessandro Florenzi (Hall of FUT Unleashed)",
-          "note": "rating 87 per futwiz; RB position from a single source; ends 4 December",
-          "reward": "Alessandro Florenzi Hall of FUT Unleashed (87, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Alessandro Florenzi (Hall of FUT Unleashed)",
-          "note": "valoración 87 según futwiz; posición LD (RB) según una sola fuente; termina el 4 de diciembre",
-          "reward": "Alessandro Florenzi Hall of FUT Unleashed (87, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Alessandro Florenzi (Hall of FUT Unleashed)",
-          "note": "rating 87 volgens futwiz; positie RB volgens één bron; eindigt op 4 december",
-          "reward": "Alessandro Florenzi Hall of FUT Unleashed (87, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Alessandro Florenzi (Hall of FUT Unleashed)",
-      "note": "note 87 d'après futwiz ; poste DD (RB) d'après une seule source ; fin le 4 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Alessandro Florenzi Hall of FUT Unleashed (87, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 380000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-2x84-upgrade",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "2x 84+ Upgrade",
-          "note": "once only per futmind (futwiz lists it as repeatable); estimated cost ~9 350 coins",
-          "reward": "Pack of 2 Gold 84+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 2x 84+",
-          "note": "una sola vez según futmind (futwiz la indica repetible); coste estimado ~9 350 monedas",
-          "reward": "Sobre de 2 jugadores oro 84+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "2x 84+ Upgrade",
-          "note": "één keer volgens futmind (futwiz noemt hem herhaalbaar); geschatte kosten ~9 350 munten",
-          "reward": "Pakket met 2 gouden spelers 84+ (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 2x 84+",
-      "note": "une seule fois selon futmind (futwiz l'indique refaisable) ; coût estimé ~9 350 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 2 joueurs Or 84+ (non éch.)",
-      "rewardCount": 2,
-      "rewardMin": 84,
-      "rewardTradeable": false,
-      "rewardValue": 30287,
-      "target": 9000,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "ICÔNES",
       "cid": "fc27-dunga-icon",
       "communityVerdict": "non",
@@ -1235,19 +1154,19 @@
         "en": {
           "category": "Icons",
           "name": "Dunga (Icon)",
-          "note": "released today (Thunderstruck); rated 89 per fut.gg and futwiz (other sources: 90 or 91); estimated cost ~455 000 coins",
+          "note": "released 20 November (Thunderstruck); rated 89 per fut.gg and futwiz (other sources: 90 or 91); estimated cost ~455 000 coins",
           "reward": "Dunga Thunderstruck Icon card (89, CDM, untradeable)"
         },
         "es": {
           "category": "Iconos",
           "name": "Dunga (Icono)",
-          "note": "salió hoy (Thunderstruck); valoración 89 según fut.gg y futwiz (otras fuentes: 90 o 91); coste estimado ~455 000 monedas",
+          "note": "publicado el 20 de noviembre (Thunderstruck); valoración 89 según fut.gg y futwiz (otras fuentes: 90 o 91); coste estimado ~455 000 monedas",
           "reward": "Carta Icono Thunderstruck de Dunga (89, MCD, intransferible)"
         },
         "nl": {
           "category": "Iconen",
           "name": "Dunga (Icoon)",
-          "note": "vandaag uitgekomen (Thunderstruck); rating 89 volgens fut.gg en futwiz (andere bronnen: 90 of 91); geschatte kosten ~455 000 munten",
+          "note": "uitgekomen op 20 november (Thunderstruck); rating 89 volgens fut.gg en futwiz (andere bronnen: 90 of 91); geschatte kosten ~455 000 munten",
           "reward": "Thunderstruck-Icoonkaart van Dunga (89, CDM, niet verhandelbaar)"
         }
       },
@@ -1255,7 +1174,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Dunga (ICÔNE)",
-      "note": "sorti aujourd'hui (Thunderstruck) ; note 89 d'après fut.gg et futwiz (autres sources : 90 ou 91) ; coût estimé ~455 000 crédits",
+      "note": "sorti le 20 novembre (Thunderstruck) ; note 89 d'après fut.gg et futwiz (autres sources : 90 ou 91) ; coût estimé ~455 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte ICÔNE Thunderstruck de Dunga (89, MDC, non éch.)",
@@ -1309,56 +1228,6 @@
       "verify": false
     },
     {
-      "category": "Mises à niveau",
-      "cid": "fc27-10x82-upgrade",
-      "communityVerdict": "oui",
-      "conds": [
-        {
-          "n": 81,
-          "t": "rating"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "t": "totw"
-        }
-      ],
-      "expires": "2026-12-04",
-      "formation": "4-2-3-1",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "10x 82+ Upgrade",
-          "note": "new round, can be done 3 times per futmind; estimated cost ~21 450 coins",
-          "reward": "Pack of 10 Gold 82+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 10x 82+",
-          "note": "nueva ronda, se puede hacer 3 veces según futmind; coste estimado ~21 450 monedas",
-          "reward": "Sobre de 10 jugadores oro 82+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "10x 82+ Upgrade",
-          "note": "nieuwe ronde, 3 keer te doen volgens futmind; geschatte kosten ~21 450 munten",
-          "reward": "Pakket met 10 gouden spelers 82+ (niet verhandelbaar)"
-        }
-      },
-      "name": "Amélioration 10x 82+",
-      "note": "nouvelle série, faisable 3 fois selon futmind ; coût estimé ~21 450 crédits",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Pack 10 joueurs Or 82+ (non éch.)",
-      "rewardCount": 10,
-      "rewardMin": 82,
-      "rewardTradeable": false,
-      "rewardValue": 21990,
-      "type": "classic",
-      "verify": false
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-dybala-flashback",
       "communityVerdict": "selon",
@@ -1367,19 +1236,19 @@
         "en": {
           "category": "Players",
           "name": "Paulo Dybala (Flashback)",
-          "note": "released today (Thunderstruck, wave 1)",
+          "note": "released 20 November (Thunderstruck, wave 1)",
           "reward": "Paulo Dybala Flashback card (88, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Paulo Dybala (Flashback)",
-          "note": "salió hoy (Thunderstruck, oleada 1)",
+          "note": "publicado el 20 de noviembre (Thunderstruck, oleada 1)",
           "reward": "Carta Flashback de Paulo Dybala (88, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Paulo Dybala (Flashback)",
-          "note": "vandaag uitgekomen (Thunderstruck, golf 1)",
+          "note": "uitgekomen op 20 november (Thunderstruck, golf 1)",
           "reward": "Flashback-kaart van Paulo Dybala (88, niet verhandelbaar)"
         }
       },
@@ -1387,7 +1256,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Paulo Dybala (Flashback)",
-      "note": "sorti aujourd'hui (Thunderstruck, vague 1)",
+      "note": "sorti le 20 novembre (Thunderstruck, vague 1)",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Flashback de Paulo Dybala (88, non éch.)",
@@ -1400,84 +1269,6 @@
       "verify": false
     },
     {
-      "category": "Mises à niveau",
-      "cid": "fc27-year-in-review-pick",
-      "communityVerdict": "selon",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "Year in Review Player Pick (1 of 3)",
-          "note": "can be redone once a day; end date per futfc.gg; estimated cost ~21 000 to 25 000 coins",
-          "reward": "1 player of your choice out of 3, from SBCs released up to 4 November (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Elección de jugador Year in Review (1 de 3)",
-          "note": "se puede repetir una vez al día; fecha de fin según futfc.gg; coste estimado ~21 000 a 25 000 monedas",
-          "reward": "1 jugador a elegir entre 3, de SBC publicados hasta el 4 de noviembre (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Year in Review-spelerkeuze (1 uit 3)",
-          "note": "1 keer per dag opnieuw te doen; einddatum volgens futfc.gg; geschatte kosten ~21 000 tot 25 000 munten",
-          "reward": "1 speler naar keuze uit 3, uit SBC's verschenen tot 4 november (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix de joueur Year in Review (1 parmi 3)",
-      "note": "refaisable une fois par jour ; fin selon futfc.gg ; coût estimé ~21 000 à 25 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "1 joueur au choix parmi 3, issus des DCE sortis jusqu'au 4 novembre (non éch.)",
-      "rewardTradeable": false,
-      "target": 23000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-3of10-80-pick",
-      "communityVerdict": "oui",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "3 of 10 80+ Gold Player Pick",
-          "note": "released today; repeatable once per day (futmind says 2 times in total); estimated cost ~5 900 coins",
-          "reward": "3 Gold 80+ players of your choice out of 10 (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Elección de 3 de 10 jugadores oro 80+",
-          "note": "salió hoy; repetible una vez al día (futmind indica 2 veces en total); coste estimado ~5 900 monedas",
-          "reward": "3 jugadores oro 80+ a elegir entre 10 (intransferibles)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Keuze van 3 uit 10 gouden spelers 80+",
-          "note": "vandaag uitgekomen; één keer per dag herhaalbaar (futmind zegt 2 keer in totaal); geschatte kosten ~5 900 munten",
-          "reward": "3 gouden spelers 80+ naar keuze uit 10 (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix de 3 joueurs Or 80+ parmi 10",
-      "note": "sorti aujourd'hui ; refaisable une fois par jour (futmind indique 2 fois au total) ; coût estimé ~5 900 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "3 joueurs Or 80+ au choix parmi 10 (non éch.)",
-      "rewardCount": 3,
-      "rewardMin": 80,
-      "rewardTradeable": false,
-      "target": 6000,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-joao-felix-thunderstruck",
       "communityVerdict": "selon",
@@ -1486,19 +1277,19 @@
         "en": {
           "category": "Players",
           "name": "João Félix (Thunderstruck)",
-          "note": "released today; item score 250 000; community verdict not known yet",
+          "note": "released 22 November; item score 250 000; ends around 13 December",
           "reward": "João Félix Thunderstruck card (87, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "João Félix (Thunderstruck)",
-          "note": "salió hoy; puntuación de objetos 250 000; valoración de la comunidad aún desconocida",
+          "note": "publicado el 22 de noviembre; puntuación de objetos 250 000; termina hacia el 13 de diciembre",
           "reward": "Carta Thunderstruck de João Félix (87, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "João Félix (Thunderstruck)",
-          "note": "vandaag uitgekomen; itemscore 250 000; oordeel van de community nog onbekend",
+          "note": "uitgekomen op 22 november; itemscore 250 000; eindigt rond 13 december",
           "reward": "Thunderstruck-kaart van João Félix (87, niet verhandelbaar)"
         }
       },
@@ -1506,7 +1297,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "João Félix (Thunderstruck)",
-      "note": "sorti aujourd'hui ; score d'objet 250 000 ; avis de la communauté pas encore connu",
+      "note": "sorti le 22 novembre ; score d'objet 250 000 ; fin vers le 13 décembre",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Thunderstruck de João Félix (87, non éch.)",
@@ -1517,6 +1308,569 @@
       "target": 250000,
       "type": "score",
       "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-potm-ligue1-oct",
+      "communityVerdict": "selon",
+      "expires": "2026-12-22",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Ligue 1 POTM (October): Sinayoko",
+          "note": "released 24 November; estimated cost ~16 000 to 17 000 coins",
+          "reward": "Sinayoko Ligue 1 POTM card (86, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "POTM Ligue 1 (octubre): Sinayoko",
+          "note": "publicado el 24 de noviembre; coste estimado ~16 000 a 17 000 monedas",
+          "reward": "Carta POTM Ligue 1 de Sinayoko (86, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "POTM Ligue 1 (oktober): Sinayoko",
+          "note": "uitgekomen op 24 november; geschatte kosten ~16 000 tot 17 000 munten",
+          "reward": "POTM Ligue 1-kaart van Sinayoko (86, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM Ligue 1 (octobre) : Sinayoko",
+      "note": "sorti le 24 novembre ; coût estimé ~16 000 à 17 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM Ligue 1 de Sinayoko (86, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 12000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-julian-alvarez-thunderstruck",
+      "communityVerdict": "oui",
+      "expires": "2026-12-11",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Julián Álvarez (Thunderstruck)",
+          "note": "released 27 November; estimated cost ~150 000 coins; rated 88 according to fut.gg",
+          "reward": "Julián Álvarez Thunderstruck card (88, ST, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Julián Álvarez (Thunderstruck)",
+          "note": "publicado el 27 de noviembre; coste estimado ~150 000 monedas; media 88 según fut.gg",
+          "reward": "Carta Thunderstruck de Julián Álvarez (88, DC, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Julián Álvarez (Thunderstruck)",
+          "note": "uitgekomen op 27 november; geschatte kosten ~150 000 munten; rating 88 volgens fut.gg",
+          "reward": "Thunderstruck-kaart van Julián Álvarez (88, SP, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Julián Álvarez (Thunderstruck)",
+      "note": "sorti le 27 novembre ; coût estimé ~150 000 crédits ; note 88 selon fut.gg",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Julián Álvarez (88, BU, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "rewardTradeable": false,
+      "target": 132000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-nico-williams-thunderstruck",
+      "communityVerdict": "oui",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Nico Williams (Thunderstruck)",
+          "note": "released 29 November, not repeatable; estimated cost ~72 000 to 92 000 coins",
+          "reward": "Nico Williams Thunderstruck card (87)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Nico Williams (Thunderstruck)",
+          "note": "publicado el 29 de noviembre, no repetible; coste estimado ~72 000 a 92 000 monedas",
+          "reward": "Carta Thunderstruck de Nico Williams (87)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Nico Williams (Thunderstruck)",
+          "note": "uitgekomen op 29 november, niet herhaalbaar; geschatte kosten ~72 000 tot 92 000 munten",
+          "reward": "Thunderstruck-kaart van Nico Williams (87)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Nico Williams (Thunderstruck)",
+      "note": "sorti le 29 novembre, non répétable ; coût estimé ~72 000 à 92 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Nico Williams (87)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "target": 85000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-arda-guler-star-performer",
+      "communityVerdict": "oui",
+      "expires": "2026-12-06",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Arda Güler (Star Performer)",
+          "note": "released 29 November; score taken from fut.gg, end date per futfc.gg",
+          "reward": "Arda Güler Star Performer card (85)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Arda Güler (Star Performer)",
+          "note": "publicado el 29 de noviembre; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
+          "reward": "Carta Star Performer de Arda Güler (85)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Arda Güler (Star Performer)",
+          "note": "uitgekomen op 29 november; score overgenomen van fut.gg, einddatum volgens futfc.gg",
+          "reward": "Star Performer-kaart van Arda Güler (85)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Arda Güler (Star Performer)",
+      "note": "sorti le 29 novembre ; score repris de fut.gg, fin selon futfc.gg",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Star Performer d'Arda Güler (85)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "target": 35000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-alaba-thunderstruck",
+      "communityVerdict": "oui",
+      "expires": "2026-12-07",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "David Alaba (Thunderstruck)",
+          "note": "released 30 November, not repeatable; score 14 000 confirmed by fut.gg and futfc.gg; estimated cost ~10 000 to 17 000 coins",
+          "reward": "David Alaba Thunderstruck card (87)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "David Alaba (Thunderstruck)",
+          "note": "publicado el 30 de noviembre, no repetible; puntuación 14 000 confirmada por fut.gg y futfc.gg; coste estimado ~10 000 a 17 000 monedas",
+          "reward": "Carta Thunderstruck de David Alaba (87)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "David Alaba (Thunderstruck)",
+          "note": "uitgekomen op 30 november, niet herhaalbaar; score 14 000 bevestigd door fut.gg en futfc.gg; geschatte kosten ~10 000 tot 17 000 munten",
+          "reward": "Thunderstruck-kaart van David Alaba (87)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "David Alaba (Thunderstruck)",
+      "note": "sorti le 30 novembre, non répétable ; score 14 000 confirmé par fut.gg et futfc.gg ; coût estimé ~10 000 à 17 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de David Alaba (87)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "target": 14000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-kerolin-thunderstruck",
+      "communityVerdict": "selon",
+      "expires": "2026-12-08",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Kerolin Nicoli (Thunderstruck)",
+          "note": "released 1 December, not repeatable; estimated cost ~44 000 coins; rating confirmed by two sources",
+          "reward": "Kerolin Nicoli Thunderstruck card 87 (CAM)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Kerolin Nicoli (Thunderstruck)",
+          "note": "publicado el 1 de diciembre, no repetible; coste estimado ~44 000 monedas; valoración confirmada por dos fuentes",
+          "reward": "Carta Thunderstruck de Kerolin Nicoli 87 (MCO)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Kerolin Nicoli (Thunderstruck)",
+          "note": "uitgekomen op 1 december, niet herhaalbaar; geschatte kosten ~44 000 munten; rating bevestigd door twee bronnen",
+          "reward": "Thunderstruck-kaart van Kerolin Nicoli 87 (CAM)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Kerolin Nicoli (Thunderstruck)",
+      "note": "sorti le 1er décembre, non répétable ; coût estimé ~44 000 crédits ; note confirmée par deux sources",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Kerolin Nicoli 87 (MOC)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "target": 35000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-lemar-thunderstruck",
+      "communityVerdict": "oui",
+      "expires": "2026-12-08",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Thomas Lemar (Thunderstruck)",
+          "note": "released 1 December; estimated cost ~21 000 coins; rating confirmed by two sources",
+          "reward": "Thomas Lemar Thunderstruck card 87 (CM)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Thomas Lemar (Thunderstruck)",
+          "note": "publicado el 1 de diciembre; coste estimado ~21 000 monedas; valoración confirmada por dos fuentes",
+          "reward": "Carta Thunderstruck de Thomas Lemar 87 (MC)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Thomas Lemar (Thunderstruck)",
+          "note": "uitgekomen op 1 december; geschatte kosten ~21 000 munten; rating bevestigd door twee bronnen",
+          "reward": "Thunderstruck-kaart van Thomas Lemar 87 (CM)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Thomas Lemar (Thunderstruck)",
+      "note": "sorti le 1er décembre ; coût estimé ~21 000 crédits ; note confirmée par deux sources",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Thomas Lemar 87 (MC)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "target": 17000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-seko-fofana-heritage",
+      "communityVerdict": "selon",
+      "expires": "2026-12-09",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Seko Fofana (FC Heritage)",
+          "note": "released 2 December; estimated cost ~13 000 to 26 000 coins; rating 86 (CM) confirmed by fut.gg and futfc.gg",
+          "reward": "Seko Fofana FC Heritage card (86, CM, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Seko Fofana (FC Heritage)",
+          "note": "publicado el 2 de diciembre; coste estimado ~13 000 a 26 000 monedas; valoración 86 (MC) confirmada por fut.gg y futfc.gg",
+          "reward": "Carta FC Heritage de Seko Fofana (86, MC, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Seko Fofana (FC Heritage)",
+          "note": "uitgekomen op 2 december; geschatte kosten ~13 000 tot 26 000 munten; rating 86 (CM) bevestigd door fut.gg en futfc.gg",
+          "reward": "FC Heritage-kaart van Seko Fofana (86, CM, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Seko Fofana (FC Heritage)",
+      "note": "sorti le 2 décembre ; coût estimé ~13 000 à 26 000 crédits ; note 86 (MC) confirmée par fut.gg et futfc.gg",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte FC Heritage de Seko Fofana (86, MC, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 17000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-noa-lang-thunderstruck",
+      "communityVerdict": "oui",
+      "expires": "2026-12-10",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Noa Lang (Thunderstruck)",
+          "note": "released 3 December; estimated cost ~10 000 to 16 000 coins",
+          "reward": "Noa Lang Thunderstruck card 86 (LM, SSC Napoli)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Noa Lang (Thunderstruck)",
+          "note": "publicado el 3 de diciembre; coste estimado ~10 000 a 16 000 monedas",
+          "reward": "Carta Thunderstruck de Noa Lang 86 (MI, SSC Napoli)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Noa Lang (Thunderstruck)",
+          "note": "uitgekomen op 3 december; geschatte kosten ~10 000 tot 16 000 munten",
+          "reward": "Thunderstruck-kaart van Noa Lang 86 (LM, SSC Napoli)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Noa Lang (Thunderstruck)",
+      "note": "sorti le 3 décembre ; coût estimé ~10 000 à 16 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Thunderstruck de Noa Lang 86 (MG, SSC Napoli)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 13000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-potm-laliga-nov",
+      "communityVerdict": "oui",
+      "expires": "2027-01-01",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "LALIGA POTM (November): Zabiri",
+          "note": "released 4 December, not repeatable; estimated cost ~18 000 to 25 000 coins",
+          "reward": "Yassir Zabiri LALIGA POTM card (86, ST, R. Racing Club)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM LALIGA (noviembre): Zabiri",
+          "note": "publicado el 4 de diciembre, no repetible; coste estimado ~18 000 a 25 000 monedas",
+          "reward": "Carta JDM LALIGA de Yassir Zabiri (86, DC, R. Racing Club)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "LALIGA POTM (november): Zabiri",
+          "note": "uitgekomen op 4 december, niet herhaalbaar; geschatte kosten ~18 000 tot 25 000 munten",
+          "reward": "LALIGA POTM-kaart van Yassir Zabiri (86, SP, R. Racing Club)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM LALIGA (novembre) : Zabiri",
+      "note": "sorti le 4 décembre, non répétable ; coût estimé ~18 000 à 25 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM LALIGA de Yassir Zabiri (86, BU, R. Racing Club)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "target": 24000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-al-buraikan-showdown",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Firas Al-Buraikan (Showdown)",
+          "note": "released today (5 December); tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ahli's result; rated 84 per fut.gg (85 per another source); end date not published, usually before kick-off",
+          "reward": "Firas Al-Buraikan Showdown card (84, Al Ahli, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Firas Al-Buraikan (Showdown)",
+          "note": "publicado hoy (5 de diciembre); ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ahli; media 84 según fut.gg (85 según otra fuente); fecha de fin no publicada, normalmente antes del inicio del partido",
+          "reward": "Carta Showdown de Firas Al-Buraikan (84, Al Ahli, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Firas Al-Buraikan (Showdown)",
+          "note": "vandaag uitgekomen (5 december); gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ahli; rating 84 volgens fut.gg (85 volgens een andere bron); einddatum niet gepubliceerd, meestal vóór de aftrap",
+          "reward": "Showdown-kaart van Firas Al-Buraikan (84, Al Ahli, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Firas Al-Buraikan (Showdown)",
+      "note": "sorti aujourd'hui (5 décembre) ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ahli ; note 84 selon fut.gg (85 selon une autre source) ; fin non publiée, en général avant le coup d'envoi",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Showdown de Firas Al-Buraikan (84, Al Ahli, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "target": 10000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-bergwijn-showdown",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Steven Bergwijn (Showdown)",
+          "note": "released today (5 December); tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ittihad's result; rated 84 per fut.gg (85 per another source); end date not published, usually before kick-off",
+          "reward": "Steven Bergwijn Showdown card (84, Al Ittihad, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Steven Bergwijn (Showdown)",
+          "note": "publicado hoy (5 de diciembre); ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ittihad; media 84 según fut.gg (85 según otra fuente); fecha de fin no publicada, normalmente antes del inicio del partido",
+          "reward": "Carta Showdown de Steven Bergwijn (84, Al Ittihad, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Steven Bergwijn (Showdown)",
+          "note": "vandaag uitgekomen (5 december); gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ittihad; rating 84 volgens fut.gg (85 volgens een andere bron); einddatum niet gepubliceerd, meestal vóór de aftrap",
+          "reward": "Showdown-kaart van Steven Bergwijn (84, Al Ittihad, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Steven Bergwijn (Showdown)",
+      "note": "sorti aujourd'hui (5 décembre) ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ittihad ; note 84 selon fut.gg (85 selon une autre source) ; fin non publiée, en général avant le coup d'envoi",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Showdown de Steven Bergwijn (84, Al Ittihad, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "target": 10000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-campaign-mix-pick",
+      "communityVerdict": "selon",
+      "expires": "2026-12-07",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Campaign Mix Player Pick (1 of 3)",
+          "note": "back on 5 December; refreshes every 2 days (end estimated 7 December); minimum rating and tradeability not specified",
+          "reward": "1 player of your choice out of 3 (Destined for Glory, Future Stars, Ultimate Scream or UEFA RTTK)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Elección de jugador Campaign Mix (1 de 3)",
+          "note": "de vuelta el 5 de diciembre; se renueva cada 2 días (fin estimado el 7 de diciembre); media mínima y transferibilidad no especificadas",
+          "reward": "1 jugador a elegir entre 3 (Destined for Glory, Future Stars, Ultimate Scream o UEFA RTTK)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Campaign Mix-spelerkeuze (1 uit 3)",
+          "note": "terug op 5 december; ververst elke 2 dagen (einde geschat op 7 december); minimale rating en verhandelbaarheid niet vermeld",
+          "reward": "1 speler naar keuze uit 3 (Destined for Glory, Future Stars, Ultimate Scream of UEFA RTTK)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Choix de joueur Campaign Mix (1 parmi 3)",
+      "note": "de retour le 5 décembre ; se renouvelle tous les 2 jours (fin estimée au 7 décembre) ; note minimale et échangeabilité non précisées",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream ou UEFA RTTK)",
+      "target": 50000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-2x84-upgrade",
+      "expires": "2026-12-08",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "2x 84+ Upgrade",
+          "note": "once only per futmind (futwiz lists it as repeatable); estimated cost ~6 300 to 9 350 coins",
+          "reward": "Pack of 2 Gold 84+ players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 2x 84+",
+          "note": "una sola vez según futmind (futwiz la indica repetible); coste estimado ~6 300 a 9 350 monedas",
+          "reward": "Sobre de 2 jugadores oro 84+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "2x 84+ Upgrade",
+          "note": "één keer volgens futmind (futwiz noemt hem herhaalbaar); geschatte kosten ~6 300 tot 9 350 munten",
+          "reward": "Pakket met 2 gouden spelers 84+ (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 2x 84+",
+      "note": "une seule fois selon futmind (futwiz l'indique refaisable) ; coût estimé ~6 300 à 9 350 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 2 joueurs Or 84+ (non éch.)",
+      "rewardCount": 2,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "rewardValue": 30287,
+      "target": 9000,
+      "type": "score",
+      "verify": true
     },
     {
       "category": "Mises à niveau",
@@ -1565,7 +1919,8 @@
     },
     {
       "category": "Mises à niveau",
-      "cid": "fc27-2x81-upgrade",
+      "cid": "fc27-1of3-80-pick",
+      "communityVerdict": "oui",
       "conds": [
         {
           "n": 2,
@@ -1573,39 +1928,120 @@
           "t": "quality"
         }
       ],
-      "expires": "2026-12-04",
-      "formation": "4-4-2",
+      "expires": "2026-12-07",
+      "formation": "any",
       "i18n": {
         "en": {
           "category": "Upgrades",
-          "name": "2x 81+ Upgrade",
-          "note": "repeatable without limit; 6 Gold players minimum; estimated cost ~3 900 coins",
-          "reward": "Pack of 2 Gold 81+ players (untradeable)"
+          "name": "1 of 3 80+ Gold Player Pick",
+          "note": "repeatable without limit; 5 Gold players minimum required, formation not published; ends 7 December per futfc.gg",
+          "reward": "1 Gold 80+ player of your choice out of 3 (untradeable)"
         },
         "es": {
           "category": "Mejoras",
-          "name": "Mejora 2x 81+",
-          "note": "repetible sin límite; mínimo 6 jugadores oro; coste estimado ~3 900 monedas",
-          "reward": "Sobre de 2 jugadores oro 81+ (intransferible)"
+          "name": "Elección de 1 de 3 jugadores oro 80+",
+          "note": "repetible sin límite; mínimo 5 jugadores oro, formación no publicada; termina el 7 de diciembre según futfc.gg",
+          "reward": "1 jugador oro 80+ a elegir entre 3 (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
-          "name": "2x 81+ Upgrade",
-          "note": "onbeperkt herhaalbaar; minimaal 6 gouden spelers; geschatte kosten ~3 900 munten",
-          "reward": "Pakket met 2 gouden spelers 81+ (niet verhandelbaar)"
+          "name": "Keuze van 1 uit 3 gouden spelers 80+",
+          "note": "onbeperkt herhaalbaar; 5 gouden spelers minimaal vereist, formatie niet gepubliceerd; eindigt op 7 december volgens futfc.gg",
+          "reward": "1 gouden speler 80+ naar keuze uit 3 (niet verhandelbaar)"
         }
       },
-      "name": "Amélioration 2x 81+",
-      "note": "refaisable sans limite ; 6 joueurs Or minimum ; coût estimé ~3 900 crédits",
+      "layoutVerify": true,
+      "name": "Choix d'un joueur Or 80+ parmi 3",
+      "note": "refaisable sans limite ; 5 joueurs Or minimum demandés, formation non publiée ; fin le 7 décembre selon futfc.gg",
       "permanent": false,
-      "players": 6,
+      "players": 5,
       "repeat": 1,
       "repeatable": true,
-      "reward": "Pack 2 joueurs Or 81+ (non éch.)",
-      "rewardCount": 2,
-      "rewardMin": 81,
+      "reward": "1 joueur Or 80+ au choix parmi 3 (non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 80,
       "rewardTradeable": false,
       "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-5x81-upgrade",
+      "communityVerdict": "selon",
+      "expires": "2026-12-08",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "5x 81+ Upgrade",
+          "note": "Can be done 2 times; estimated cost ~5 100 to 9 400 coins",
+          "reward": "Pack of 5 Gold 81+ players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 5x 81+",
+          "note": "Se puede hacer 2 veces; coste estimado ~5 100 a 9 400 monedas",
+          "reward": "Sobre de 5 jugadores oro 81+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "5x 81+ Upgrade",
+          "note": "2 keer te doen; geschatte kosten ~5 100 tot 9 400 munten",
+          "reward": "Pakket met 5 gouden spelers 81+ (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 5x 81+",
+      "note": "Faisable 2 fois ; coût estimé ~5 100 à 9 400 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 5 joueurs Or 81+ (non éch.)",
+      "rewardCount": 5,
+      "rewardMin": 81,
+      "rewardTradeable": false,
+      "target": 6500,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-82-totw-1-12-upgrade",
+      "communityVerdict": "non",
+      "expires": "2026-12-11",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "82+ TOTW 1-12 Upgrade",
+          "note": "released 4 December; repeatable without limit; score 15 000 confirmed by fut.gg and futfc.gg; estimated cost ~11 600 to 15 000 coins",
+          "reward": "Pack of 1 TOTW 82+ player (TOTW 1 to 12)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 82+ TOTW 1-12",
+          "note": "publicada el 4 de diciembre; repetible sin límite; puntuación 15 000 confirmada por fut.gg y futfc.gg; coste estimado ~11 600 a 15 000 monedas",
+          "reward": "Sobre de 1 jugador TOTW 82+ (TOTW 1 a 12)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "82+ TOTW 1-12 Upgrade",
+          "note": "uitgekomen op 4 december; onbeperkt herhaalbaar; score 15 000 bevestigd door fut.gg en futfc.gg; geschatte kosten ~11 600 tot 15 000 munten",
+          "reward": "Pakket met 1 TOTW-speler 82+ (TOTW 1 tot 12)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 82+ TOTW 1-12",
+      "note": "sortie le 4 décembre ; refaisable sans limite ; score 15 000 confirmé par fut.gg et futfc.gg ; coût estimé ~11 600 à 15 000 crédits",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 1 joueur TOTW 82+ (TOTW 1 à 12)",
+      "rewardCount": 1,
+      "rewardMin": 82,
+      "target": 15000,
+      "type": "score",
       "verify": false
     },
     {
@@ -1819,133 +2255,6 @@
       "verify": true
     },
     {
-      "category": "Mises à niveau",
-      "cid": "fc27-1of3-80-pick",
-      "communityVerdict": "oui",
-      "conds": [
-        {
-          "n": 2,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-07",
-      "formation": "any",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "1 of 3 80+ Gold Player Pick",
-          "note": "marked new today; 5 Gold players minimum required, formation and end date not published",
-          "reward": "1 Gold 80+ player of your choice out of 3 (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Elección de 1 de 3 jugadores oro 80+",
-          "note": "marcado como nuevo hoy; mínimo 5 jugadores oro, formación y fecha de fin no publicadas",
-          "reward": "1 jugador oro 80+ a elegir entre 3 (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Keuze van 1 uit 3 gouden spelers 80+",
-          "note": "vandaag als nieuw gemarkeerd; 5 gouden spelers minimaal vereist, formatie en einddatum niet gepubliceerd",
-          "reward": "1 gouden speler 80+ naar keuze uit 3 (niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Choix d'un joueur Or 80+ parmi 3",
-      "note": "marqué nouveau aujourd'hui ; 5 joueurs Or minimum demandés, formation et date de fin non publiées",
-      "permanent": false,
-      "players": 5,
-      "repeat": 1,
-      "reward": "1 joueur Or 80+ au choix parmi 3 (non éch.)",
-      "rewardCount": 1,
-      "rewardMin": 80,
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-5x81-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "5x 81+ Upgrade",
-          "note": "Can be done 2 times; estimated cost ~8 800 to 9 400 coins",
-          "reward": "Pack of 5 Gold 81+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 5x 81+",
-          "note": "Se puede hacer 2 veces; coste estimado ~8 800 a 9 400 monedas",
-          "reward": "Sobre de 5 jugadores oro 81+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "5x 81+ Upgrade",
-          "note": "2 keer te doen; geschatte kosten ~8 800 tot 9 400 munten",
-          "reward": "Pakket met 5 gouden spelers 81+ (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 5x 81+",
-      "note": "Faisable 2 fois ; coût estimé ~8 800 à 9 400 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 5 joueurs Or 81+ (non éch.)",
-      "rewardCount": 5,
-      "rewardMin": 81,
-      "rewardTradeable": false,
-      "target": 6500,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-potm-ligue1-oct",
-      "communityVerdict": "selon",
-      "expires": "2026-12-22",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Ligue 1 POTM (October): Sinayoko",
-          "note": "released today; estimated cost ~16 000 to 17 000 coins",
-          "reward": "Sinayoko Ligue 1 POTM card (86, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "POTM Ligue 1 (octubre): Sinayoko",
-          "note": "salió hoy; coste estimado ~16 000 a 17 000 monedas",
-          "reward": "Carta POTM Ligue 1 de Sinayoko (86, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "POTM Ligue 1 (oktober): Sinayoko",
-          "note": "vandaag uitgekomen; geschatte kosten ~16 000 tot 17 000 munten",
-          "reward": "POTM Ligue 1-kaart van Sinayoko (86, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM Ligue 1 (octobre) : Sinayoko",
-      "note": "sorti aujourd'hui ; coût estimé ~16 000 à 17 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte POTM Ligue 1 de Sinayoko (86, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 12000,
-      "type": "score",
-      "verify": false
-    },
-    {
       "category": "ICÔNES",
       "cid": "fc27-baggio-icon-thunderstruck",
       "communityVerdict": "selon",
@@ -2080,27 +2389,27 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck",
-      "communityVerdict": "selon",
+      "communityVerdict": "non",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Icons",
           "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 1",
-          "note": "challenge 1 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "note": "challenge 1 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~248 000 to 375 000 coins",
           "reward": "Pack (contents not specified)",
           "set": "Philipp Lahm (Thunderstruck Icon)"
         },
         "es": {
           "category": "Iconos",
           "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 1",
-          "note": "desafío 1 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "note": "desafío 1 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~248 000 a 375 000 monedas",
           "reward": "Sobre (contenido no especificado)",
           "set": "Philipp Lahm (Icono Thunderstruck)"
         },
         "nl": {
           "category": "Iconen",
           "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 1",
-          "note": "uitdaging 1 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "note": "uitdaging 1 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~248 000 tot 375 000 munten",
           "reward": "Pakket (inhoud niet vermeld)",
           "set": "Philipp Lahm (Thunderstruck-icoon)"
         }
@@ -2109,7 +2418,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 1",
-      "note": "défi 1 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "note": "défi 1 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~248 000 à 375 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack (contenu non précisé)",
@@ -2124,27 +2433,27 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck-2",
-      "communityVerdict": "selon",
+      "communityVerdict": "non",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Icons",
           "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 2",
-          "note": "challenge 2 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "note": "challenge 2 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~248 000 to 375 000 coins",
           "reward": "Pack (contents not specified)",
           "set": "Philipp Lahm (Thunderstruck Icon)"
         },
         "es": {
           "category": "Iconos",
           "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 2",
-          "note": "desafío 2 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "note": "desafío 2 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~248 000 a 375 000 monedas",
           "reward": "Sobre (contenido no especificado)",
           "set": "Philipp Lahm (Icono Thunderstruck)"
         },
         "nl": {
           "category": "Iconen",
           "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 2",
-          "note": "uitdaging 2 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "note": "uitdaging 2 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~248 000 tot 375 000 munten",
           "reward": "Pakket (inhoud niet vermeld)",
           "set": "Philipp Lahm (Thunderstruck-icoon)"
         }
@@ -2153,7 +2462,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 2",
-      "note": "défi 2 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "note": "défi 2 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~248 000 à 375 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack (contenu non précisé)",
@@ -2168,27 +2477,27 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck-3",
-      "communityVerdict": "selon",
+      "communityVerdict": "non",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Icons",
           "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 3",
-          "note": "challenge 3 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "note": "challenge 3 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~248 000 to 375 000 coins",
           "reward": "Pack (contents not specified)",
           "set": "Philipp Lahm (Thunderstruck Icon)"
         },
         "es": {
           "category": "Iconos",
           "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 3",
-          "note": "desafío 3 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "note": "desafío 3 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~248 000 a 375 000 monedas",
           "reward": "Sobre (contenido no especificado)",
           "set": "Philipp Lahm (Icono Thunderstruck)"
         },
         "nl": {
           "category": "Iconen",
           "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 3",
-          "note": "uitdaging 3 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "note": "uitdaging 3 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~248 000 tot 375 000 munten",
           "reward": "Pakket (inhoud niet vermeld)",
           "set": "Philipp Lahm (Thunderstruck-icoon)"
         }
@@ -2197,7 +2506,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 3",
-      "note": "défi 3 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "note": "défi 3 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~248 000 à 375 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack (contenu non précisé)",
@@ -2212,27 +2521,27 @@
     {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck-4",
-      "communityVerdict": "selon",
+      "communityVerdict": "non",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Icons",
           "name": "Philipp Lahm (Thunderstruck Icon): 45 OVR Challenge 4",
-          "note": "challenge 4 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~375 000 coins",
+          "note": "challenge 4 of 4 (346 000 in total), released 29 November; per-challenge score inferred from the published solution; rated 90 according to fut.gg; estimated cost ~248 000 to 375 000 coins",
           "reward": "Pack (contents not specified)",
           "set": "Philipp Lahm (Thunderstruck Icon)"
         },
         "es": {
           "category": "Iconos",
           "name": "Philipp Lahm (Icono Thunderstruck): Desafío 45 OVR 4",
-          "note": "desafío 4 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~375 000 monedas",
+          "note": "desafío 4 de 4 (346 000 en total), publicado el 29 de noviembre; puntuación por desafío deducida de la solución publicada; media 90 según fut.gg; coste estimado ~248 000 a 375 000 monedas",
           "reward": "Sobre (contenido no especificado)",
           "set": "Philipp Lahm (Icono Thunderstruck)"
         },
         "nl": {
           "category": "Iconen",
           "name": "Philipp Lahm (Thunderstruck-icoon): 45 OVR-uitdaging 4",
-          "note": "uitdaging 4 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~375 000 munten",
+          "note": "uitdaging 4 van 4 (346 000 in totaal), uitgekomen op 29 november; score per uitdaging afgeleid uit de gepubliceerde oplossing; rating 90 volgens fut.gg; geschatte kosten ~248 000 tot 375 000 munten",
           "reward": "Pakket (inhoud niet vermeld)",
           "set": "Philipp Lahm (Thunderstruck-icoon)"
         }
@@ -2241,7 +2550,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Philipp Lahm (ICÔNE Thunderstruck) : Défi 45 OVR 4",
-      "note": "défi 4 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~375 000 crédits",
+      "note": "défi 4 sur 4 (346 000 au total), sorti le 29 novembre ; score par défi déduit de la solution publiée ; note 90 selon fut.gg ; coût estimé ~248 000 à 375 000 crédits",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack (contenu non précisé)",
@@ -2254,778 +2563,29 @@
       "verify": true
     },
     {
-      "category": "ICÔNES",
-      "cid": "fc27-max89-base-icon-upgrade",
-      "communityVerdict": "non",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Max 89 Base Icon Upgrade",
-          "note": "can be done 2 times; score 220 000 (one FAQ says 22 000, to check); estimated cost ~265 000 coins",
-          "reward": "Pack with 1 Base Icon up to 89 (untradeable)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Mejora de icono base máx. 89",
-          "note": "se puede hacer 2 veces; puntuación 220 000 (una FAQ indica 22 000, por verificar); coste estimado ~265 000 monedas",
-          "reward": "Sobre con 1 icono base hasta 89 (intransferible)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Max 89 basis-icoon Upgrade",
-          "note": "2 keer te doen; score 220 000 (een FAQ zegt 22 000, na te kijken); geschatte kosten ~265 000 munten",
-          "reward": "Pakket met 1 basis-icoon tot 89 (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration ICÔNE de base Max 89",
-      "note": "faisable 2 fois ; score 220 000 (une FAQ indique 22 000, à vérifier) ; coût estimé ~265 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 1 ICÔNE de base jusqu'à 89 (non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 89,
-      "rewardMin": 75,
-      "rewardTradeable": false,
-      "target": 220000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-julian-alvarez-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Julián Álvarez (Thunderstruck)",
-          "note": "released 27 November; estimated cost ~150 000 coins; rated 88 according to fut.gg",
-          "reward": "Julián Álvarez Thunderstruck card (88, ST, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Julián Álvarez (Thunderstruck)",
-          "note": "publicado el 27 de noviembre; coste estimado ~150 000 monedas; media 88 según fut.gg",
-          "reward": "Carta Thunderstruck de Julián Álvarez (88, DC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Julián Álvarez (Thunderstruck)",
-          "note": "uitgekomen op 27 november; geschatte kosten ~150 000 munten; rating 88 volgens fut.gg",
-          "reward": "Thunderstruck-kaart van Julián Álvarez (88, SP, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Julián Álvarez (Thunderstruck)",
-      "note": "sorti le 27 novembre ; coût estimé ~150 000 crédits ; note 88 selon fut.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Julián Álvarez (88, BU, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 132000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-chloe-kelly-flashback",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Chloe Kelly (Flashback)",
-          "note": "released 27 November (Euro 22); estimated cost ~41 000 coins; rated 88 according to fut.gg",
-          "reward": "Chloe Kelly Flashback card (88, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Chloe Kelly (Flashback)",
-          "note": "publicada el 27 de noviembre (Euro 22); coste estimado ~41 000 monedas; media 88 según fut.gg",
-          "reward": "Carta Flashback de Chloe Kelly (88, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Chloe Kelly (Flashback)",
-          "note": "uitgekomen op 27 november (Euro 22); geschatte kosten ~41 000 munten; rating 88 volgens fut.gg",
-          "reward": "Flashback-kaart van Chloe Kelly (88, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Chloe Kelly (Flashback)",
-      "note": "sortie le 27 novembre (Euro 22) ; coût estimé ~41 000 crédits ; note 88 selon fut.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Flashback de Chloe Kelly (88, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 50000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-campaign-mix-pick",
-      "communityVerdict": "selon",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Campaign Mix Player Pick (1 of 3)",
-          "note": "released 27 November; minimum rating and tradeability not specified",
-          "reward": "1 player of your choice out of 3 (Destined for Glory, Future Stars, Ultimate Scream or UEFA RTTK)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Elección de jugador Campaign Mix (1 de 3)",
-          "note": "publicado el 27 de noviembre; media mínima y transferibilidad no especificadas",
-          "reward": "1 jugador a elegir entre 3 (Destined for Glory, Future Stars, Ultimate Scream o UEFA RTTK)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Campaign Mix-spelerkeuze (1 uit 3)",
-          "note": "uitgekomen op 27 november; minimale rating en verhandelbaarheid niet vermeld",
-          "reward": "1 speler naar keuze uit 3 (Destined for Glory, Future Stars, Ultimate Scream of UEFA RTTK)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix de joueur Campaign Mix (1 parmi 3)",
-      "note": "sorti le 27 novembre ; note minimale et échangeabilité non précisées",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream ou UEFA RTTK)",
-      "target": 50000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-cherki-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-05",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Rayan Cherki (Thunderstruck)",
-          "note": "released 28 November, not repeatable; estimated cost ~77 000 to 88 000 coins",
-          "reward": "Rayan Cherki Thunderstruck card (88, CAM, Manchester City, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Rayan Cherki (Thunderstruck)",
-          "note": "publicado el 28 de noviembre, no repetible; coste estimado ~77 000 a 88 000 monedas",
-          "reward": "Carta Thunderstruck de Rayan Cherki (88, MCO, Manchester City, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Rayan Cherki (Thunderstruck)",
-          "note": "uitgekomen op 28 november, niet herhaalbaar; geschatte kosten ~77 000 tot 88 000 munten",
-          "reward": "Thunderstruck-kaart van Rayan Cherki (88, CAM, Manchester City, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Rayan Cherki (Thunderstruck)",
-      "note": "sorti le 28 novembre, non répétable ; coût estimé ~77 000 à 88 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Rayan Cherki (88, MOC, Manchester City, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 85000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-irankunda-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-05",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Nestory Irankunda (Thunderstruck)",
-          "note": "released 28 November; estimated cost ~25 000 to 32 000 coins; position and end date from a single source",
-          "reward": "Nestory Irankunda Thunderstruck card (86, RM, Sporting CP, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Nestory Irankunda (Thunderstruck)",
-          "note": "publicado el 28 de noviembre; coste estimado ~25 000 a 32 000 monedas; posición y fecha de fin según una sola fuente",
-          "reward": "Carta Thunderstruck de Nestory Irankunda (86, MD, Sporting CP, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Nestory Irankunda (Thunderstruck)",
-          "note": "uitgekomen op 28 november; geschatte kosten ~25 000 tot 32 000 munten; positie en einddatum volgens één bron",
-          "reward": "Thunderstruck-kaart van Nestory Irankunda (86, RM, Sporting CP, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Nestory Irankunda (Thunderstruck)",
-      "note": "sorti le 28 novembre ; coût estimé ~25 000 à 32 000 crédits ; poste et date de fin d'après une seule source",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Nestory Irankunda (86, MD, Sporting CP, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 26000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-reece-james-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Reece James (Thunderstruck)",
-          "note": "released 27 November; estimated cost ~72 000 to 87 000 coins",
-          "reward": "Reece James Thunderstruck card (87, RB, Chelsea, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Reece James (Thunderstruck)",
-          "note": "publicado el 27 de noviembre; coste estimado ~72 000 a 87 000 monedas",
-          "reward": "Carta Thunderstruck de Reece James (87, LD, Chelsea, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Reece James (Thunderstruck)",
-          "note": "uitgekomen op 27 november; geschatte kosten ~72 000 tot 87 000 munten",
-          "reward": "Thunderstruck-kaart van Reece James (87, RB, Chelsea, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Reece James (Thunderstruck)",
-      "note": "sorti le 27 novembre ; coût estimé ~72 000 à 87 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Reece James (87, DD, Chelsea, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 75000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-max90-base-icon-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Max 90 Base Icon Upgrade",
-          "note": "refreshes every 3 days; end date per futfc.gg; estimated cost ~226 000 to 248 000 coins",
-          "reward": "Pack with 1 Base Icon up to 90 (untradeable)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Mejora de icono base máx. 90",
-          "note": "se renueva cada 3 días; fecha de fin según futfc.gg; coste estimado ~226 000 a 248 000 monedas",
-          "reward": "Sobre con 1 icono base hasta 90 (intransferible)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Max 90 basis-icoon Upgrade",
-          "note": "ververst elke 3 dagen; einddatum volgens futfc.gg; geschatte kosten ~226 000 tot 248 000 munten",
-          "reward": "Pakket met 1 basis-icoon tot 90 (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration ICÔNE de base Max 90",
-      "note": "se renouvelle tous les 3 jours ; fin selon futfc.gg ; coût estimé ~226 000 à 248 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 1 ICÔNE de base jusqu'à 90 (non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 90,
-      "rewardMin": 75,
-      "rewardTradeable": false,
-      "target": 240000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-hof-unleashed-upgrade",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "Hall of FUT Unleashed Upgrade",
-          "note": "can be done 2 times, refreshes every 3 days; end date per futfc.gg; estimated cost ~52 000 to 57 000 coins",
-          "reward": "Pack with 1 Hall of FUT Unleashed player (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora Hall of FUT Unleashed",
-          "note": "se puede hacer 2 veces, se renueva cada 3 días; fecha de fin según futfc.gg; coste estimado ~52 000 a 57 000 monedas",
-          "reward": "Sobre con 1 jugador Hall of FUT Unleashed (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Hall of FUT Unleashed Upgrade",
-          "note": "2 keer te doen, ververst elke 3 dagen; einddatum volgens futfc.gg; geschatte kosten ~52 000 tot 57 000 munten",
-          "reward": "Pakket met 1 Hall of FUT Unleashed-speler (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration Hall of FUT Unleashed",
-      "note": "faisable 2 fois, se renouvelle tous les 3 jours ; fin selon futfc.gg ; coût estimé ~52 000 à 57 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 1 joueur Hall of FUT Unleashed (non éch.)",
-      "rewardTradeable": false,
-      "target": 55000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-nico-williams-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Nico Williams (Thunderstruck)",
-          "note": "released 29 November, not repeatable; estimated cost ~72 000 to 92 000 coins",
-          "reward": "Nico Williams Thunderstruck card (87)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Nico Williams (Thunderstruck)",
-          "note": "publicado el 29 de noviembre, no repetible; coste estimado ~72 000 a 92 000 monedas",
-          "reward": "Carta Thunderstruck de Nico Williams (87)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Nico Williams (Thunderstruck)",
-          "note": "uitgekomen op 29 november, niet herhaalbaar; geschatte kosten ~72 000 tot 92 000 munten",
-          "reward": "Thunderstruck-kaart van Nico Williams (87)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Nico Williams (Thunderstruck)",
-      "note": "sorti le 29 novembre, non répétable ; coût estimé ~72 000 à 92 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Nico Williams (87)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "target": 85000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-base-hero-upgrade",
-      "expires": "2026-12-04",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "Base Hero Upgrade",
-          "note": "released 29 November; repeatable without limit; Hero rating cap not specified",
-          "reward": "Pack of 1 Base Hero player"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora Héroe base",
-          "note": "publicada el 29 de noviembre; repetible sin límite; tope de media del Héroe no especificado",
-          "reward": "Sobre de 1 jugador Héroe base"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Basis-Hero-upgrade",
-          "note": "uitgekomen op 29 november; onbeperkt herhaalbaar; maximale rating van de Hero niet vermeld",
-          "reward": "Pakket met 1 basis-Hero-speler"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration HÉROS de base",
-      "note": "sortie le 29 novembre ; répétable sans limite ; plafond de note du HÉROS non précisé",
-      "permanent": false,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 1 joueur HÉROS de base",
-      "target": 60000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-arda-guler-star-performer",
-      "communityVerdict": "oui",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Arda Güler (Star Performer)",
-          "note": "released 29 November; score taken from fut.gg, end date per futfc.gg",
-          "reward": "Arda Güler Star Performer card (85)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Arda Güler (Star Performer)",
-          "note": "publicado el 29 de noviembre; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
-          "reward": "Carta Star Performer de Arda Güler (85)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Arda Güler (Star Performer)",
-          "note": "uitgekomen op 29 november; score overgenomen van fut.gg, einddatum volgens futfc.gg",
-          "reward": "Star Performer-kaart van Arda Güler (85)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Arda Güler (Star Performer)",
-      "note": "sorti le 29 novembre ; score repris de fut.gg, fin selon futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Star Performer d'Arda Güler (85)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "target": 35000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-alaba-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-07",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "David Alaba (Thunderstruck)",
-          "note": "released 30 November, not repeatable; score deduced from published solutions; estimated cost ~13 000 to 17 000 coins",
-          "reward": "David Alaba Thunderstruck card (87)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "David Alaba (Thunderstruck)",
-          "note": "publicado el 30 de noviembre, no repetible; puntuación deducida de las soluciones publicadas; coste estimado ~13 000 a 17 000 monedas",
-          "reward": "Carta Thunderstruck de David Alaba (87)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "David Alaba (Thunderstruck)",
-          "note": "uitgekomen op 30 november, niet herhaalbaar; score afgeleid uit gepubliceerde oplossingen; geschatte kosten ~13 000 tot 17 000 munten",
-          "reward": "Thunderstruck-kaart van David Alaba (87)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "David Alaba (Thunderstruck)",
-      "note": "sorti le 30 novembre, non répétable ; score déduit des solutions publiées ; coût estimé ~13 000 à 17 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de David Alaba (87)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "target": 14000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-kerolin-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "released 1 December, not repeatable; estimated cost ~44 000 coins; rating confirmed by two sources",
-          "reward": "Kerolin Nicoli Thunderstruck card 87 (CAM)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "publicado el 1 de diciembre, no repetible; coste estimado ~44 000 monedas; valoración confirmada por dos fuentes",
-          "reward": "Carta Thunderstruck de Kerolin Nicoli 87 (MCO)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "uitgekomen op 1 december, niet herhaalbaar; geschatte kosten ~44 000 munten; rating bevestigd door twee bronnen",
-          "reward": "Thunderstruck-kaart van Kerolin Nicoli 87 (CAM)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Kerolin Nicoli (Thunderstruck)",
-      "note": "sorti le 1er décembre, non répétable ; coût estimé ~44 000 crédits ; note confirmée par deux sources",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Kerolin Nicoli 87 (MOC)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 35000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-lemar-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Thomas Lemar (Thunderstruck)",
-          "note": "released 1 December; estimated cost ~21 000 coins; rating confirmed by two sources",
-          "reward": "Thomas Lemar Thunderstruck card 87 (CM)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Thomas Lemar (Thunderstruck)",
-          "note": "publicado el 1 de diciembre; coste estimado ~21 000 monedas; valoración confirmada por dos fuentes",
-          "reward": "Carta Thunderstruck de Thomas Lemar 87 (MC)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Thomas Lemar (Thunderstruck)",
-          "note": "uitgekomen op 1 december; geschatte kosten ~21 000 munten; rating bevestigd door twee bronnen",
-          "reward": "Thunderstruck-kaart van Thomas Lemar 87 (CM)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Thomas Lemar (Thunderstruck)",
-      "note": "sorti le 1er décembre ; coût estimé ~21 000 crédits ; note confirmée par deux sources",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Thomas Lemar 87 (MC)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 17000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-seko-fofana-heritage",
-      "expires": "2026-12-09",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Seko Fofana (FC Heritage)",
-          "note": "released 2 December; estimated cost ~17 000 to 26 000 coins; card rating differs between sources (86 CM or 90 CDM)",
-          "reward": "Seko Fofana FC Heritage card (86 according to one source, 90 according to another)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Seko Fofana (FC Heritage)",
-          "note": "publicado el 2 de diciembre; coste estimado ~17 000 a 26 000 monedas; la valoración de la carta difiere según las fuentes (86 MC o 90 MCD)",
-          "reward": "Carta FC Heritage de Seko Fofana (86 según una fuente, 90 según otra)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Seko Fofana (FC Heritage)",
-          "note": "uitgekomen op 2 december; geschatte kosten ~17 000 tot 26 000 munten; rating van de kaart verschilt per bron (86 CM of 90 CDM)",
-          "reward": "FC Heritage-kaart van Seko Fofana (86 volgens één bron, 90 volgens een andere)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Seko Fofana (FC Heritage)",
-      "note": "sorti le 2 décembre ; coût estimé ~17 000 à 26 000 crédits ; note de la carte différente selon les sources (86 MC ou 90 MDC)",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte FC Heritage de Seko Fofana (86 d'après une source, 90 d'après une autre)",
-      "rewardCount": 1,
-      "rewardMax": 90,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 17000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-noa-lang-thunderstruck",
-      "expires": "2026-12-10",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Noa Lang (Thunderstruck)",
-          "note": "released 3 December; estimated cost ~13 000 to 16 000 coins",
-          "reward": "Noa Lang Thunderstruck card 86 (LM, SSC Napoli)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Noa Lang (Thunderstruck)",
-          "note": "publicado el 3 de diciembre; coste estimado ~13 000 a 16 000 monedas",
-          "reward": "Carta Thunderstruck de Noa Lang 86 (MI, SSC Napoli)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Noa Lang (Thunderstruck)",
-          "note": "uitgekomen op 3 december; geschatte kosten ~13 000 tot 16 000 munten",
-          "reward": "Thunderstruck-kaart van Noa Lang 86 (LM, SSC Napoli)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Noa Lang (Thunderstruck)",
-      "note": "sorti le 3 décembre ; coût estimé ~13 000 à 16 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Noa Lang 86 (MG, SSC Napoli)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 13000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-daily-thunderstruck-challenge-12",
-      "conds": [
-        {
-          "field": "nation",
-          "n": 4,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 3,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "nation",
-          "n": 2,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "n": 6,
-          "op": "min",
-          "q": 2,
-          "t": "qcount"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 28,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-04",
-      "formation": "4-4-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Daily Thunderstruck Challenge 12",
-          "note": "released 3 December; one source shows a squad rating of 74 without listing it as a requirement; estimated cost ~16 000 coins",
-          "reward": "Giant Mixed Electrum Players Pack (untradeable) + 300 Thunderstruck tokens"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío diario Thunderstruck 12",
-          "note": "publicado el 3 de diciembre; una fuente muestra una valoración de equipo de 74 sin incluirla en los requisitos; coste estimado ~16 000 monedas",
-          "reward": "Sobre gigante de jugadores Electrum mixtos (intransferible) + 300 fichas Thunderstruck"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Dagelijkse Thunderstruck-uitdaging 12",
-          "note": "uitgekomen op 3 december; één bron toont een teamrating van 74 zonder die als eis te vermelden; geschatte kosten ~16 000 munten",
-          "reward": "Gigantisch gemengd Electrum-spelerspakket (niet verhandelbaar) + 300 Thunderstruck-tokens"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Défi quotidien Thunderstruck 12",
-      "note": "sorti le 3 décembre ; une source indique une note d'équipe de 74 sans la lister dans les conditions ; coût estimé ~16 000 crédits",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Pack géant de joueurs Electrum mixtes (non éch.) + 300 jetons Thunderstruck",
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": true
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-kolo-toure-barclaysmen",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Kolo Touré (PL Barclaysmen Hero): Yaya Touré",
-          "note": "challenge 1 of 3 (220 000 in total), released 4 December; Kolo Touré rated 88 per fodder.gg (futmind shows 88.9); estimated cost ~187 000 to 236 000 coins for the set",
+          "note": "challenge 1 of 3 (220 000 in total), released 4 December; Kolo Touré rated 88 per fodder.gg and fut.gg (futmind shows 88.9); estimated cost ~166 000 to 236 000 coins for the set",
           "reward": "Yaya Touré PL Barclaysmen Icon loan (7 matches)",
           "set": "Kolo Touré (PL Barclaysmen Hero)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Kolo Touré (Héroe PL Barclaysmen): Yaya Touré",
-          "note": "desafío 1 de 3 (220 000 en total), publicado el 4 de diciembre; Kolo Touré con media 88 según fodder.gg (futmind muestra 88,9); coste estimado ~187 000 a 236 000 monedas por el set",
+          "note": "desafío 1 de 3 (220 000 en total), publicado el 4 de diciembre; Kolo Touré con media 88 según fodder.gg y fut.gg (futmind muestra 88,9); coste estimado ~166 000 a 236 000 monedas por el set",
           "reward": "Cesión de Yaya Touré Icono PL Barclaysmen (7 partidos)",
           "set": "Kolo Touré (Héroe PL Barclaysmen)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Kolo Touré (PL Barclaysmen-Hero): Yaya Touré",
-          "note": "uitdaging 1 van 3 (220 000 in totaal), uitgekomen op 4 december; Kolo Touré rating 88 volgens fodder.gg (futmind toont 88,9); geschatte kosten ~187 000 tot 236 000 munten voor de set",
+          "note": "uitdaging 1 van 3 (220 000 in totaal), uitgekomen op 4 december; Kolo Touré rating 88 volgens fodder.gg en fut.gg (futmind toont 88,9); geschatte kosten ~166 000 tot 236 000 munten voor de set",
           "reward": "Huurkaart Yaya Touré PL Barclaysmen-Icoon (7 wedstrijden)",
           "set": "Kolo Touré (PL Barclaysmen-Hero)"
         }
@@ -3034,7 +2594,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Kolo Touré (HÉROS PL Barclaysmen) : Yaya Touré",
-      "note": "défi 1 sur 3 (220 000 au total), sorti le 4 décembre ; note de Kolo Touré 88 d'après fodder.gg (futmind affiche 88,9) ; coût estimé ~187 000 à 236 000 crédits pour le set",
+      "note": "défi 1 sur 3 (220 000 au total), sorti le 4 décembre ; note de Kolo Touré 88 d'après fodder.gg et fut.gg (futmind affiche 88,9) ; coût estimé ~166 000 à 236 000 crédits pour le set",
       "permanent": false,
       "repeat": 1,
       "reward": "Prêt de Yaya Touré ICÔNE PL Barclaysmen (7 matchs)",
@@ -3049,6 +2609,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-kolo-toure-barclaysmen-2",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -3092,6 +2653,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-kolo-toure-barclaysmen-3",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -3133,47 +2695,9 @@
       "verify": true
     },
     {
-      "category": "Mises à niveau",
-      "cid": "fc27-82-totw-1-12-upgrade",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "82+ TOTW 1-12 Upgrade",
-          "note": "released 4 December, replaces the 82+ TOTW 1-11; repeatable without limit; score taken from the previous version (futmind shows ~13 900 to 14 100); estimated cost ~13 000 to 15 000 coins",
-          "reward": "Pack of 1 TOTW 82+ player (TOTW 1 to 12)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 82+ TOTW 1-12",
-          "note": "publicada el 4 de diciembre, sustituye a la 82+ TOTW 1-11; repetible sin límite; puntuación tomada de la versión anterior (futmind indica ~13 900 a 14 100); coste estimado ~13 000 a 15 000 monedas",
-          "reward": "Sobre de 1 jugador TOTW 82+ (TOTW 1 a 12)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "82+ TOTW 1-12 Upgrade",
-          "note": "uitgekomen op 4 december, vervangt de 82+ TOTW 1-11; onbeperkt herhaalbaar; score overgenomen van de vorige versie (futmind toont ~13 900 tot 14 100); geschatte kosten ~13 000 tot 15 000 munten",
-          "reward": "Pakket met 1 TOTW-speler 82+ (TOTW 1 tot 12)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 82+ TOTW 1-12",
-      "note": "sortie le 4 décembre, remplace la 82+ TOTW 1-11 ; refaisable sans limite ; score repris de la version précédente (futmind indique ~13 900 à 14 100) ; coût estimé ~13 000 à 15 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 1 joueur TOTW 82+ (TOTW 1 à 12)",
-      "rewardCount": 1,
-      "rewardMin": 82,
-      "target": 15000,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "Défis",
       "cid": "fc27-pl-barclaysmen-challenge-1",
+      "communityVerdict": "selon",
       "conds": [
         {
           "field": "club",
@@ -3209,25 +2733,25 @@
         "en": {
           "category": "Challenges",
           "name": "PL Barclaysmen Challenge 1",
-          "note": "released 4 December, not repeatable; formation inferred from the positions of a published solution; estimated cost ~2 200 coins",
+          "note": "released 4 December, not repeatable; formation inferred from the positions of a published solution; estimated cost ~2 200 to 2 500 coins",
           "reward": "Gold Pack (untradeable)"
         },
         "es": {
           "category": "Desafíos",
           "name": "Desafío PL Barclaysmen 1",
-          "note": "publicado el 4 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada; coste estimado ~2 200 monedas",
+          "note": "publicado el 4 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada; coste estimado ~2 200 a 2 500 monedas",
           "reward": "Sobre oro (intransferible)"
         },
         "nl": {
           "category": "Uitdagingen",
           "name": "PL Barclaysmen-uitdaging 1",
-          "note": "uitgekomen op 4 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing; geschatte kosten ~2 200 munten",
+          "note": "uitgekomen op 4 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing; geschatte kosten ~2 200 tot 2 500 munten",
           "reward": "Goudpakket (niet verhandelbaar)"
         }
       },
       "layoutVerify": true,
       "name": "Défi PL Barclaysmen 1",
-      "note": "sorti le 4 décembre, non répétable ; formation déduite des postes d'une solution publiée ; coût estimé ~2 200 crédits",
+      "note": "sorti le 4 décembre, non répétable ; formation déduite des postes d'une solution publiée ; coût estimé ~2 200 à 2 500 crédits",
       "permanent": false,
       "players": 11,
       "repeat": 1,
@@ -3250,44 +2774,161 @@
       "verify": false
     },
     {
+      "announced": true,
       "category": "Joueurs",
-      "cid": "fc27-potm-laliga-nov",
-      "expires": "2027-01-01",
+      "cid": "fc27-potm-ligaf-nov",
+      "expectedBy": "2026-12-07",
+      "expires": null,
       "i18n": {
         "en": {
           "category": "Players",
-          "name": "LALIGA POTM (November): Zabiri",
-          "note": "released 4 December, not repeatable; estimated cost ~21 000 to 25 000 coins",
-          "reward": "Yassir Zabiri LALIGA POTM card (86, ST, R. Racing Club)"
+          "name": "Liga F POTM (November)",
+          "note": "announced: winner not known yet (nominees: Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe); expected around 7 December; score estimated from the October Liga F POTM (14 000)",
+          "reward": "Winner's POTM card (untradeable)"
         },
         "es": {
           "category": "Jugadores",
-          "name": "JDM LALIGA (noviembre): Zabiri",
-          "note": "publicado el 4 de diciembre, no repetible; coste estimado ~21 000 a 25 000 monedas",
-          "reward": "Carta JDM LALIGA de Yassir Zabiri (86, DC, R. Racing Club)"
+          "name": "JDM Liga F (noviembre)",
+          "note": "anunciado: ganador aún desconocido (nominados: Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe); previsto hacia el 7 de diciembre; puntuación estimada a partir del JDM Liga F de octubre (14 000)",
+          "reward": "Carta JDM del ganador (intransferible)"
         },
         "nl": {
           "category": "Spelers",
-          "name": "LALIGA POTM (november): Zabiri",
-          "note": "uitgekomen op 4 december, niet herhaalbaar; geschatte kosten ~21 000 tot 25 000 munten",
-          "reward": "LALIGA POTM-kaart van Yassir Zabiri (86, SP, R. Racing Club)"
+          "name": "Liga F POTM (november)",
+          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe); verwacht rond 7 december; score geschat op basis van de Liga F POTM van oktober (14 000)",
+          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "POTM LALIGA (novembre) : Zabiri",
-      "note": "sorti le 4 décembre, non répétable ; coût estimé ~21 000 à 25 000 crédits",
+      "name": "POTM Liga F (novembre)",
+      "note": "annoncé : gagnant pas encore connu (nommés : Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe) ; sortie attendue vers le 7 décembre ; score estimé d'après la POTM Liga F d'octobre (14 000)",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte POTM LALIGA de Yassir Zabiri (86, BU, R. Racing Club)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "target": 24000,
+      "reward": "Carte POTM du gagnant (non éch.)",
+      "rewardTradeable": false,
+      "target": 14000,
       "type": "score",
-      "verify": false
+      "verify": true
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-potm-bundesliga-nov",
+      "expectedBy": "2026-12-10",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Bundesliga POTM (November)",
+          "note": "announced: winner not known yet (nominees: El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder); expected around 10 December; score estimated from the October Bundesliga POTM (12 000)",
+          "reward": "Winner's POTM card (untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM Bundesliga (noviembre)",
+          "note": "anunciado: ganador aún desconocido (nominados: El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder); previsto hacia el 10 de diciembre; puntuación estimada a partir del JDM Bundesliga de octubre (12 000)",
+          "reward": "Carta JDM del ganador (intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Bundesliga POTM (november)",
+          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder); verwacht rond 10 december; score geschat op basis van de Bundesliga POTM van oktober (12 000)",
+          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM Bundesliga (novembre)",
+      "note": "annoncé : gagnant pas encore connu (nommés : El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder) ; sortie attendue vers le 10 décembre ; score estimé d'après la POTM Bundesliga d'octobre (12 000)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM du gagnant (non éch.)",
+      "rewardTradeable": false,
+      "target": 12000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-potm-seriea-nov",
+      "expectedBy": "2026-12-10",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Serie A POTM (November)",
+          "note": "announced: winner not known yet (nominees: Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram); expected around 10 December; score estimated from the October Serie A POTM (23 000)",
+          "reward": "Winner's POTM card (untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM Serie A (noviembre)",
+          "note": "anunciado: ganador aún desconocido (nominados: Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram); previsto hacia el 10 de diciembre; puntuación estimada a partir del JDM Serie A de octubre (23 000)",
+          "reward": "Carta JDM del ganador (intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Serie A POTM (november)",
+          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram); verwacht rond 10 december; score geschat op basis van de Serie A POTM van oktober (23 000)",
+          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM Serie A (novembre)",
+      "note": "annoncé : gagnant pas encore connu (nommés : Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram) ; sortie attendue vers le 10 décembre ; score estimé d'après la POTM Serie A d'octobre (23 000)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM du gagnant (non éch.)",
+      "rewardTradeable": false,
+      "target": 23000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-potm-pl-nov",
+      "expectedBy": "2026-12-11",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Premier League POTM (November)",
+          "note": "announced: winner not known yet (nominees: Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković); expected around 11 December; score estimated from the October Premier League POTM (17 000)",
+          "reward": "Winner's POTM card (untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "JDM Premier League (noviembre)",
+          "note": "anunciado: ganador aún desconocido (nominados: Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković); previsto hacia el 11 de diciembre; puntuación estimada a partir del JDM Premier League de octubre (17 000)",
+          "reward": "Carta JDM del ganador (intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Premier League POTM (november)",
+          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković); verwacht rond 11 december; score geschat op basis van de Premier League POTM van oktober (17 000)",
+          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM Premier League (novembre)",
+      "note": "annoncé : gagnant pas encore connu (nommés : Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković) ; sortie attendue vers le 11 décembre ; score estimé d'après la POTM Premier League d'octobre (17 000)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM du gagnant (non éch.)",
+      "rewardTradeable": false,
+      "target": 17000,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-12-04T18:55:00Z"
+  "updatedAt": "2026-12-05T18:45:00Z"
 }
