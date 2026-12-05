@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-04T19:28:04Z",
+ "updatedAt": "2026-12-05T19:24:12Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -38,7 +38,9 @@
   "Star Performer (compléments 17 octobre et 3 novembre)",
   "Hall of FUT Unleashed équipe 1",
   "TOTW 12",
-  "Thunderstruck boutique de jetons (joueurs)"
+  "Thunderstruck boutique de jetons (joueurs)",
+  "PL Barclaysmen équipe 1 (complément)",
+  "Héros (base)"
  ],
  "cards": [
   {
@@ -8266,6 +8268,1187 @@
    "club": "R. Racing Club",
    "promo": "POTM",
    "added": "2026-12-04"
+  },
+  {
+   "name": "Wayne Rooney",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Steven Gerrard",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "David Silva",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Didier Drogba",
+   "ovr": 90,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Côte d'Ivoire",
+   "iso": "ci",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Fernando Torres",
+   "ovr": 90,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Yaya Touré",
+   "ovr": 90,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Côte d'Ivoire",
+   "iso": "ci",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Michael Essien",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "Ghana",
+   "iso": "gh",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Claude Makélélé",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Nemanja Vidić",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Serbie",
+   "iso": "rs",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Patrick Vieira",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Edwin van der Sar",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ledley King",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ramires",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Seko Fofana",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Côte d'Ivoire",
+   "iso": "ci",
+   "league": "Ligue 1",
+   "club": "Stade Rennais FC",
+   "promo": "FC Heritage",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "David Ginola",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "CAM",
+    "ST"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jürgen Kohler",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Bundesliga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Abedi Pelé",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "LM"
+   ],
+   "nation": "Ghana",
+   "iso": "gh",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Célia Šašić",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Frauen-Bundesliga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Gianluca Vialli",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Rudi Völler",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ricardo Carvalho",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "Liga Portugal",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Antonio Di Natale",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "LW"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Diego Forlán",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "LW"
+   ],
+   "nation": "Uruguay",
+   "iso": "uy",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Enzo Francescoli",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "ST"
+   ],
+   "nation": "Uruguay",
+   "iso": "uy",
+   "league": "LPF",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Paulo Futre",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LW",
+   "alt": [
+    "RW",
+    "ST"
+   ],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Nadine Keßler",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Frauen-Bundesliga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Vincent Kompany",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Belgique",
+   "iso": "be",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Simone Laudehr",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Frauen-Bundesliga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jari Litmanen",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "Finlande",
+   "iso": "fi",
+   "league": "Eredivisie",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Bixente Lizarazu",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Rafael Márquez",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Mexique",
+   "iso": "mx",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Javier Mascherano",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Diego Milito",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jay-Jay Okocha",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "RM",
+    "ST"
+   ],
+   "nation": "Nigeria",
+   "iso": "ng",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Wesley Sneijder",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CM",
+    "LM"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Carlos Tévez",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Iván Zamorano",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Chili",
+   "iso": "cl",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Pablo Aimar",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jorge Campos",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Mexique",
+   "iso": "mx",
+   "league": "MLS",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Joe Cole",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "CAM",
+    "LW"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Iván Córdoba",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Colombie",
+   "iso": "co",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Daniele De Rossi",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Laura Georges",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Arkema Première Ligue",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Marek Hamšík",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "Slovaquie",
+   "iso": "sk",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Harry Kewell",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LW",
+   "alt": [
+    "LM",
+    "CAM"
+   ],
+   "nation": "Australie",
+   "iso": "au",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Claudio Marchisio",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM",
+    "LM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Hidetoshi Nakata",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "Japon",
+   "iso": "jp",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Louisa Nécib",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Arkema Première Ligue",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Míchel Salgado",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RB",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jaap Stam",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Zé Roberto",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "LB",
+    "CM"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Bundesliga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Steve McManaman",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RM",
+   "alt": [
+    "LM",
+    "CAM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Rui Costa",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Dimitar Berbatov",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Bulgarie",
+   "iso": "bg",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Sami Al-Jaber",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Arabie saoudite",
+   "iso": "sa",
+   "league": "ROSHN Saudi League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Sonia Bompastor",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "LM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Arkema Première Ligue",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Joan Capdevila",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jamie Carragher",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "RB",
+    "LB"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Landon Donovan",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "RM",
+    "ST"
+   ],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "MLS",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jerzy Dudek",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Pologne",
+   "iso": "pl",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ludovic Giuly",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RM",
+   "alt": [
+    "RW"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Guti",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Park Ji-sung",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "RM",
+    "CAM"
+   ],
+   "nation": "Corée du Sud",
+   "iso": "kr",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Robbie Keane",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Irlande",
+   "iso": "ie",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ledley King",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Dirk Kuyt",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CM",
+    "RW"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Freddie Ljungberg",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "RM",
+    "LW"
+   ],
+   "nation": "Suède",
+   "iso": "se",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Blaise Matuidi",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Nwankwo Kanu",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Nigeria",
+   "iso": "ng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ramires",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [
+    "RM",
+    "CM"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "John Arne Riise",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "LM"
+   ],
+   "nation": "Norvège",
+   "iso": "no",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Tomáš Rosický",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "RM",
+    "CM"
+   ],
+   "nation": "République tchèque",
+   "iso": "cz",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ole Gunnar Solskjær",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Norvège",
+   "iso": "no",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Alex Scott",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Barclays WSL",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Saeed Al-Owairan",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "CAM",
+    "ST"
+   ],
+   "nation": "Arabie saoudite",
+   "iso": "sa",
+   "league": "ROSHN Saudi League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "DaMarcus Beasley",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "LB",
+    "LW"
+   ],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "MLS",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Tim Cahill",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "CM",
+    "CAM"
+   ],
+   "nation": "Australie",
+   "iso": "au",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Peter Crouch",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Clint Dempsey",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "LW"
+   ],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "MLS",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Jill Scott",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Barclays WSL",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Ricardo Quaresma",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "RM"
+   ],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "Liga Portugal",
+   "club": "HÉROS",
+   "added": "2026-12-05"
+  },
+  {
+   "name": "Tim Howard",
+   "ovr": 85,
+   "kind": "hero",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-05"
   }
  ]
 }
