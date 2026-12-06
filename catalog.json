@@ -13,502 +13,6 @@
   "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés et date inconnus) et autres DCE de la promo PL Barclaysmen (aucun nom confirmé).",
   "sbcs": [
     {
-      "category": "Ligues",
-      "cid": "fc27-llligaf-ll",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "LALIGA & Liga F : LALIGA",
-          "note": "repeatable; target 3,000 according to futmind (4,500 in the previous version)",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "LALIGA & Liga F : LALIGA",
-          "note": "repetible; objetivo 3.000 según futmind (4.500 en la versión anterior)",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "LALIGA & Liga F : LALIGA",
-          "note": "herhaalbaar; doel 3.000 volgens futmind (4.500 in de vorige versie)",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "LALIGA & Liga F : LALIGA",
-      "note": "répétable ; objectif 3 000 selon futmind (4 500 dans la version précédente)",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 3000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-llligaf-lf",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "LALIGA & Liga F : Liga F",
-          "note": "repeatable; target 3,000 according to futmind (4,500 in the previous version)",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "LALIGA & Liga F : Liga F",
-          "note": "repetible; objetivo 3.000 según futmind (4.500 en la versión anterior)",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "LALIGA & Liga F : Liga F",
-          "note": "herhaalbaar; doel 3.000 volgens futmind (4.500 in de vorige versie)",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "LALIGA & Liga F : Liga F",
-      "note": "répétable ; objectif 3 000 selon futmind (4 500 dans la version précédente)",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 3000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-plwsl-pl",
-      "communityVerdict": "non",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Premier League & Barclays WSL : Premier League",
-          "note": "repeatable; total set target 9 000 (fut.gg, futwiz), split here as 4 500 per challenge, to check",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Premier League & Barclays WSL : Premier League",
-          "note": "repetible; objetivo total del set 9 000 (fut.gg, futwiz), repartido aquí en 4 500 por desafío, por verificar",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Premier League & Barclays WSL : Premier League",
-          "note": "herhaalbaar; totaal setdoel 9 000 (fut.gg, futwiz), hier verdeeld als 4 500 per uitdaging, te controleren",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Premier League & Barclays WSL : Premier League",
-      "note": "répétable ; objectif total du set 9 000 (fut.gg, futwiz), réparti ici 4 500 par défi, à vérifier",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 4500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-plwsl-wsl",
-      "communityVerdict": "non",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Premier League & Barclays WSL : Barclays WSL",
-          "note": "repeatable; total set target 9 000 (fut.gg, futwiz), split here as 4 500 per challenge, to check",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Premier League & Barclays WSL : Barclays WSL",
-          "note": "repetible; objetivo total del set 9 000 (fut.gg, futwiz), repartido aquí en 4 500 por desafío, por verificar",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Premier League & Barclays WSL : Barclays WSL",
-          "note": "herhaalbaar; totaal setdoel 9 000 (fut.gg, futwiz), hier verdeeld als 4 500 per uitdaging, te controleren",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Premier League & Barclays WSL : Barclays WSL",
-      "note": "répétable ; objectif total du set 9 000 (fut.gg, futwiz), réparti ici 4 500 par défi, à vérifier",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 4500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-sarsl-sa",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Serie A & ROSHN Saudi League : Serie A",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Serie A & ROSHN Saudi League : Serie A",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Serie A & ROSHN Saudi League : Serie A",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Serie A & ROSHN Saudi League : Serie A",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Serie A & ROSHN Saudi League",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-sarsl-rsl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Serie A & ROSHN Saudi League"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Serie A & ROSHN Saudi League"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Serie A & ROSHN Saudi League : ROSHN Saudi League",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Serie A & ROSHN Saudi League",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-mlsnwsl-mls",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "MLS & NWSL : MLS",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "MLS & NWSL"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "MLS & NWSL : MLS",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "MLS & NWSL"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "MLS & NWSL : MLS",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "MLS & NWSL"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "MLS & NWSL : MLS",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "MLS & NWSL",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-mlsnwsl-nwsl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "MLS & NWSL : NWSL",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "MLS & NWSL"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "MLS & NWSL : NWSL",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "MLS & NWSL"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "MLS & NWSL : NWSL",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "MLS & NWSL"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "MLS & NWSL : NWSL",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "MLS & NWSL",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 1500,
-      "type": "score"
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-blfbl-bl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Bundesliga",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Bundesliga & Google Pixel Frauen-Bundesliga",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-blfbl-fbl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Bundesliga & Google Pixel Frauen-Bundesliga"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Bundesliga & Google Pixel Frauen-Bundesliga : Google Pixel Frauen-Bundesliga",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Bundesliga & Google Pixel Frauen-Bundesliga",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-l1apl-l1",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Ligue 1 & Arkema Première Ligue : Ligue 1",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Ligue 1 & Arkema Première Ligue",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Ligues",
-      "cid": "fc27-l1apl-apl",
-      "communityVerdict": "selon",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Leagues",
-          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-          "note": "repeatable",
-          "reward": "League Bronze & Silver pack · full set: 2 Gold players pack max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "es": {
-          "category": "Ligas",
-          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-          "note": "repetible",
-          "reward": "Sobre bronce y plata de la liga · set completo: sobre de 2 jugadores oro máx. 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        },
-        "nl": {
-          "category": "Competities",
-          "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-          "note": "herhaalbaar",
-          "reward": "Brons- & zilverpakket van de competitie · volledige set: pakket met 2 gouden spelers max 85",
-          "set": "Ligue 1 & Arkema Première Ligue"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Ligue 1 & Arkema Première Ligue : Arkema Première Ligue",
-      "note": "répétable",
-      "repeat": 1,
-      "reward": "Pack Bronze & Argent de la ligue · set complet : pack 2 joueurs Or max 85",
-      "set": "Ligue 1 & Arkema Première Ligue",
-      "setRewardCount": 2,
-      "setRewardMax": 85,
-      "setRewardMin": 75,
-      "target": 2500,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "Permanents",
       "cid": "fc27-gold-reroll",
       "i18n": {
@@ -1393,86 +897,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-nico-williams-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Nico Williams (Thunderstruck)",
-          "note": "released 29 November, not repeatable; estimated cost ~72 000 to 92 000 coins",
-          "reward": "Nico Williams Thunderstruck card (87)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Nico Williams (Thunderstruck)",
-          "note": "publicado el 29 de noviembre, no repetible; coste estimado ~72 000 a 92 000 monedas",
-          "reward": "Carta Thunderstruck de Nico Williams (87)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Nico Williams (Thunderstruck)",
-          "note": "uitgekomen op 29 november, niet herhaalbaar; geschatte kosten ~72 000 tot 92 000 munten",
-          "reward": "Thunderstruck-kaart van Nico Williams (87)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Nico Williams (Thunderstruck)",
-      "note": "sorti le 29 novembre, non répétable ; coût estimé ~72 000 à 92 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Nico Williams (87)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "target": 85000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-arda-guler-star-performer",
-      "communityVerdict": "oui",
-      "expires": "2026-12-06",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Arda Güler (Star Performer)",
-          "note": "released 29 November; score taken from fut.gg, end date per futfc.gg",
-          "reward": "Arda Güler Star Performer card (85)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Arda Güler (Star Performer)",
-          "note": "publicado el 29 de noviembre; puntuación tomada de fut.gg, fecha de fin según futfc.gg",
-          "reward": "Carta Star Performer de Arda Güler (85)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Arda Güler (Star Performer)",
-          "note": "uitgekomen op 29 november; score overgenomen van fut.gg, einddatum volgens futfc.gg",
-          "reward": "Star Performer-kaart van Arda Güler (85)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Arda Güler (Star Performer)",
-      "note": "sorti le 29 novembre ; score repris de fut.gg, fin selon futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Star Performer d'Arda Güler (85)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "target": 35000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-alaba-thunderstruck",
       "communityVerdict": "oui",
       "expires": "2026-12-07",
@@ -1718,24 +1142,25 @@
     {
       "category": "Joueurs",
       "cid": "fc27-al-buraikan-showdown",
-      "expires": null,
+      "communityVerdict": "non",
+      "expires": "2026-12-11",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Firas Al-Buraikan (Showdown)",
-          "note": "released today (5 December); tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ahli's result; rated 84 per fut.gg (85 per another source); end date not published, usually before kick-off",
+          "note": "released 5 December; tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ahli's result; rated 84 per fut.gg and futfc.gg (85 per another source); ends 11 December per futfc.gg",
           "reward": "Firas Al-Buraikan Showdown card (84, Al Ahli, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Firas Al-Buraikan (Showdown)",
-          "note": "publicado hoy (5 de diciembre); ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ahli; media 84 según fut.gg (85 según otra fuente); fecha de fin no publicada, normalmente antes del inicio del partido",
+          "note": "publicado el 5 de diciembre; ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ahli; media 84 según fut.gg y futfc.gg (85 según otra fuente); termina el 11 de diciembre según futfc.gg",
           "reward": "Carta Showdown de Firas Al-Buraikan (84, Al Ahli, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Firas Al-Buraikan (Showdown)",
-          "note": "vandaag uitgekomen (5 december); gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ahli; rating 84 volgens fut.gg (85 volgens een andere bron); einddatum niet gepubliceerd, meestal vóór de aftrap",
+          "note": "uitgekomen op 5 december; gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ahli; rating 84 volgens fut.gg en futfc.gg (85 volgens een andere bron); eindigt op 11 december volgens futfc.gg",
           "reward": "Showdown-kaart van Firas Al-Buraikan (84, Al Ahli, niet verhandelbaar)"
         }
       },
@@ -1743,7 +1168,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Firas Al-Buraikan (Showdown)",
-      "note": "sorti aujourd'hui (5 décembre) ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ahli ; note 84 selon fut.gg (85 selon une autre source) ; fin non publiée, en général avant le coup d'envoi",
+      "note": "sorti le 5 décembre ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ahli ; note 84 selon fut.gg et futfc.gg (85 selon une autre source) ; fin le 11 décembre selon futfc.gg",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Showdown de Firas Al-Buraikan (84, Al Ahli, non éch.)",
@@ -1758,24 +1183,25 @@
     {
       "category": "Joueurs",
       "cid": "fc27-bergwijn-showdown",
-      "expires": null,
+      "communityVerdict": "selon",
+      "expires": "2026-12-11",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Steven Bergwijn (Showdown)",
-          "note": "released today (5 December); tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ittihad's result; rated 84 per fut.gg (85 per another source); end date not published, usually before kick-off",
+          "note": "released 5 December; tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ittihad's result; rated 84 per fut.gg and futfc.gg (85 per another source); ends 11 December per futfc.gg",
           "reward": "Steven Bergwijn Showdown card (84, Al Ittihad, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Steven Bergwijn (Showdown)",
-          "note": "publicado hoy (5 de diciembre); ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ittihad; media 84 según fut.gg (85 según otra fuente); fecha de fin no publicada, normalmente antes del inicio del partido",
+          "note": "publicado el 5 de diciembre; ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ittihad; media 84 según fut.gg y futfc.gg (85 según otra fuente); termina el 11 de diciembre según futfc.gg",
           "reward": "Carta Showdown de Steven Bergwijn (84, Al Ittihad, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Steven Bergwijn (Showdown)",
-          "note": "vandaag uitgekomen (5 december); gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ittihad; rating 84 volgens fut.gg (85 volgens een andere bron); einddatum niet gepubliceerd, meestal vóór de aftrap",
+          "note": "uitgekomen op 5 december; gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ittihad; rating 84 volgens fut.gg en futfc.gg (85 volgens een andere bron); eindigt op 11 december volgens futfc.gg",
           "reward": "Showdown-kaart van Steven Bergwijn (84, Al Ittihad, niet verhandelbaar)"
         }
       },
@@ -1783,7 +1209,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Steven Bergwijn (Showdown)",
-      "note": "sorti aujourd'hui (5 décembre) ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ittihad ; note 84 selon fut.gg (85 selon une autre source) ; fin non publiée, en général avant le coup d'envoi",
+      "note": "sorti le 5 décembre ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ittihad ; note 84 selon fut.gg et futfc.gg (85 selon une autre source) ; fin le 11 décembre selon futfc.gg",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Showdown de Steven Bergwijn (84, Al Ittihad, non éch.)",
@@ -1799,24 +1225,24 @@
       "category": "Joueurs",
       "cid": "fc27-campaign-mix-pick",
       "communityVerdict": "selon",
-      "expires": "2026-12-07",
+      "expires": "2026-12-11",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Campaign Mix Player Pick (1 of 3)",
-          "note": "back on 5 December; refreshes every 2 days (end estimated 7 December); minimum rating and tradeability not specified",
+          "note": "back on 5 December; the 3 offered cards change every 2 days; ends 11 December (futfc.gg, futmind); minimum rating and tradeability not specified",
           "reward": "1 player of your choice out of 3 (Destined for Glory, Future Stars, Ultimate Scream or UEFA RTTK)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Elección de jugador Campaign Mix (1 de 3)",
-          "note": "de vuelta el 5 de diciembre; se renueva cada 2 días (fin estimado el 7 de diciembre); media mínima y transferibilidad no especificadas",
+          "note": "de vuelta el 5 de diciembre; las 3 cartas ofrecidas cambian cada 2 días; termina el 11 de diciembre (futfc.gg, futmind); media mínima y transferibilidad no especificadas",
           "reward": "1 jugador a elegir entre 3 (Destined for Glory, Future Stars, Ultimate Scream o UEFA RTTK)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Campaign Mix-spelerkeuze (1 uit 3)",
-          "note": "terug op 5 december; ververst elke 2 dagen (einde geschat op 7 december); minimale rating en verhandelbaarheid niet vermeld",
+          "note": "terug op 5 december; de 3 aangeboden kaarten wisselen elke 2 dagen; eindigt op 11 december (futfc.gg, futmind); minimale rating en verhandelbaarheid niet vermeld",
           "reward": "1 speler naar keuze uit 3 (Destined for Glory, Future Stars, Ultimate Scream of UEFA RTTK)"
         }
       },
@@ -1824,7 +1250,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Choix de joueur Campaign Mix (1 parmi 3)",
-      "note": "de retour le 5 décembre ; se renouvelle tous les 2 jours (fin estimée au 7 décembre) ; note minimale et échangeabilité non précisées",
+      "note": "de retour le 5 décembre ; les 3 cartes proposées changent tous les 2 jours ; fin le 11 décembre (futfc.gg, futmind) ; note minimale et échangeabilité non précisées",
       "permanent": false,
       "repeat": 1,
       "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream ou UEFA RTTK)",
@@ -2774,6 +2200,109 @@
       "verify": false
     },
     {
+      "category": "Défis",
+      "cid": "fc27-pl-barclaysmen-challenge-2",
+      "conds": [
+        {
+          "field": "league",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 2,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "field": "nation",
+          "n": 6,
+          "op": "max",
+          "t": "distinct"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 16,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-09",
+      "formation": "any",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "PL Barclaysmen Challenge 2",
+          "note": "released 6 December, not repeatable; formation not published; estimated cost ~2 200 coins; ends 9 December",
+          "reward": "Small Gold Pack"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío PL Barclaysmen 2",
+          "note": "publicado el 6 de diciembre, no repetible; formación no publicada; coste estimado ~2 200 monedas; termina el 9 de diciembre",
+          "reward": "Sobre oro pequeño"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "PL Barclaysmen-uitdaging 2",
+          "note": "uitgekomen op 6 december, niet herhaalbaar; formatie niet gepubliceerd; geschatte kosten ~2 200 munten; eindigt op 9 december",
+          "reward": "Klein goudpakket"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Défi PL Barclaysmen 2",
+      "note": "sorti le 6 décembre, non répétable ; formation non publiée ; coût estimé ~2 200 crédits ; fin le 9 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack Or",
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-rosicky-barclaysmen",
+      "expires": "2026-12-13",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Tomáš Rosický (PL Barclaysmen Hero)",
+          "note": "released 6 December; single challenge, score 45 000 (futmind, fut.gg); estimated cost ~33 000 to 37 000 coins; ends 13 December",
+          "reward": "Tomáš Rosický PL Barclaysmen Hero card (89, CAM)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Tomáš Rosický (Héroe PL Barclaysmen)",
+          "note": "publicado el 6 de diciembre; un solo desafío, puntuación 45 000 (futmind, fut.gg); coste estimado ~33 000 a 37 000 monedas; termina el 13 de diciembre",
+          "reward": "Carta Héroe PL Barclaysmen de Tomáš Rosický (89, MCO)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Tomáš Rosický (PL Barclaysmen-Hero)",
+          "note": "uitgekomen op 6 december; één uitdaging, score 45 000 (futmind, fut.gg); geschatte kosten ~33 000 tot 37 000 munten; eindigt op 13 december",
+          "reward": "PL Barclaysmen-Hero-kaart van Tomáš Rosický (89, CAM)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Tomáš Rosický (HÉROS PL Barclaysmen)",
+      "note": "sorti le 6 décembre ; un seul défi, score 45 000 (futmind, fut.gg) ; coût estimé ~33 000 à 37 000 crédits ; fin le 13 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte HÉROS PL Barclaysmen de Tomáš Rosický (89, MOC)",
+      "rewardCount": 1,
+      "rewardMax": 89,
+      "rewardMin": 89,
+      "target": 45000,
+      "type": "score",
+      "verify": false
+    },
+    {
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-potm-ligaf-nov",
@@ -2930,5 +2459,5 @@
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-05T18:45:00Z"
+  "updatedAt": "2026-12-06T18:45:00Z"
 }
