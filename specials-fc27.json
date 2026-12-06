@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-05T19:24:12Z",
+ "updatedAt": "2026-12-06T19:24:08Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -40,7 +40,8 @@
   "TOTW 12",
   "Thunderstruck boutique de jetons (joueurs)",
   "PL Barclaysmen équipe 1 (complément)",
-  "Héros (base)"
+  "Héros (base)",
+  "Hall of FUT Unleashed (complément)"
  ],
  "cards": [
   {
@@ -9449,6 +9450,104 @@
    "league": "Premier League",
    "club": "HÉROS",
    "added": "2026-12-05"
+  },
+  {
+   "name": "Steven Bergwijn",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "LM",
+    "LW",
+    "CM"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "ROSHN Saudi League",
+   "club": "Al Ittihad",
+   "promo": "Showdown",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "Feras Al Brikan",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Arabie saoudite",
+   "iso": "sa",
+   "league": "ROSHN Saudi League",
+   "club": "Al Ahli",
+   "promo": "Showdown",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "Michelle Cooper",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "RM",
+   "alt": [],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "NWSL",
+   "club": "KC Current",
+   "promo": "Showdown",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "Franziska Kett",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Frauen-Bundesliga",
+   "club": "FC Bayern München",
+   "promo": "Showdown",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "Ruben Loftus-Cheek",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Serie A",
+   "club": "Milano FC",
+   "promo": "Showdown",
+   "added": "2026-12-06"
+  },
+  {
+   "name": "Aiden McGeady",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "RM",
+   "alt": [],
+   "nation": "Irlande",
+   "iso": "ie",
+   "league": "Premier League",
+   "club": "HALL OF FUT",
+   "stats": [
+    91,
+    82,
+    85,
+    88,
+    44,
+    67
+   ],
+   "wf": 4,
+   "sm": 5,
+   "promo": "Hall of FUT Unleashed",
+   "added": "2026-12-06"
   }
  ]
 }
