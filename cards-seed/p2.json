@@ -1,6 +1,20 @@
 {
  "cards": [
   {
+   "name": "Fiamma Benítez",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "Atlético de Madrid",
+   "promo": "Thunderstruck",
+   "added": "2026-11-20"
+  },
+  {
    "name": "Lamine Yamal",
    "ovr": 92,
    "kind": "special",
@@ -2219,19 +2233,6 @@
    "iso": "ba",
    "league": "Bundesliga",
    "club": "VfB Stuttgart",
-   "added": "2026-11-04"
-  },
-  {
-   "name": "Wout Weghorst",
-   "ovr": 82,
-   "kind": "totw",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Pays-Bas",
-   "iso": "nl",
-   "league": "Eredivisie",
-   "club": "FC Twente",
    "added": "2026-11-04"
   }
  ]

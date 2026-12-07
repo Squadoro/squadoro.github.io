@@ -1,6 +1,20 @@
 {
  "cards": [
   {
+   "name": "Firas Al Birekan",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Arabie saoudite",
+   "iso": "sa",
+   "league": "ROSHN Saudi League",
+   "club": "Al Ahli",
+   "promo": "Showdown",
+   "added": "2026-12-07"
+  },
+  {
    "name": "Steven Bergwijn",
    "ovr": 84,
    "kind": "special",
@@ -2096,20 +2110,6 @@
    "iso": "pt",
    "league": "Premier League",
    "club": "Man Utd",
-   "promo": "Thunderstruck",
-   "added": "2026-11-20"
-  },
-  {
-   "name": "Fiamma Benítez",
-   "ovr": 87,
-   "kind": "special",
-   "rare": true,
-   "pos": "CAM",
-   "alt": [],
-   "nation": "Espagne",
-   "iso": "es",
-   "league": "Liga F",
-   "club": "Atlético de Madrid",
    "promo": "Thunderstruck",
    "added": "2026-11-20"
   }

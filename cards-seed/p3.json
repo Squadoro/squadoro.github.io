@@ -1,6 +1,19 @@
 {
  "cards": [
   {
+   "name": "Wout Weghorst",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Eredivisie",
+   "club": "FC Twente",
+   "added": "2026-11-04"
+  },
+  {
    "name": "Diego Moreira",
    "ovr": 81,
    "kind": "totw",
