@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees and date unknown) and other SBCs of the PL Barclaysmen promo (no confirmed names)."
+      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees and date unknown), other SBCs of the PL Barclaysmen promo (no confirmed names) and the Festive Showdowns promo (11 to 18 December, no known SBC)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados y fecha desconocidos) y otros SBC de la promo PL Barclaysmen (ningún nombre confirmado)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados y fecha desconocidos), otros SBC de la promo PL Barclaysmen (ningún nombre confirmado) y la promo Festive Showdowns (11 al 18 de diciembre, ningún SBC conocido)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden en datum onbekend) en andere SBC's van de PL Barclaysmen-promo (geen bevestigde namen)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden en datum onbekend), andere SBC's van de PL Barclaysmen-promo (geen bevestigde namen) en de Festive Showdowns-promo (11 tot 18 december, geen bekende SBC)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés et date inconnus) et autres DCE de la promo PL Barclaysmen (aucun nom confirmé).",
+  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés et date inconnus), autres DCE de la promo PL Barclaysmen (aucun nom confirmé) et promo Festive Showdowns (11 au 18 décembre, aucun DCE connu).",
   "sbcs": [
     {
       "category": "Permanents",
@@ -2457,7 +2457,132 @@
       "target": 17000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-pl-hall-of-fame",
+      "expires": "2026-12-14",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Premier League Hall of Fame (loans)",
+          "note": "released 7 December; single challenge, score 3 000 (futmind); estimated cost ~2 600 to 3 400 coins; ends 14 December",
+          "reward": "7-day loans of Sol Campbell (Base Icon 88) and Cesc Fàbregas (Base Hero 88), untradeable"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Premier League Hall of Fame (cesiones)",
+          "note": "publicado el 7 de diciembre; un solo desafío, puntuación 3 000 (futmind); coste estimado ~2 600 a 3 400 monedas; termina el 14 de diciembre",
+          "reward": "Cesiones de 7 días de Sol Campbell (Icono base 88) y Cesc Fàbregas (Héroe base 88), intransferible"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Premier League Hall of Fame (huurkaarten)",
+          "note": "uitgekomen op 7 december; één uitdaging, score 3 000 (futmind); geschatte kosten ~2 600 tot 3 400 munten; eindigt op 14 december",
+          "reward": "Huurkaarten van 7 dagen van Sol Campbell (basis-Icoon 88) en Cesc Fàbregas (basis-Hero 88), niet verhandelbaar"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Premier League Hall of Fame (prêts)",
+      "note": "sorti le 7 décembre ; un seul défi, score 3 000 (futmind) ; coût estimé ~2 600 à 3 400 crédits ; fin le 14 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Prêts de 7 jours de Sol Campbell (ICÔNE de base 88) et Cesc Fàbregas (HÉROS de base 88), non éch.",
+      "rewardCount": 2,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "rewardTradeable": false,
+      "target": 3000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-3x80-upgrade",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-14",
+      "formation": "any",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "3x 80+ Upgrade",
+          "note": "released 7 December; repeatable without limit; Gold players required; formation and number of players not published; ends 14 December",
+          "reward": "Pack of 3 Gold 80+ players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 3x 80+",
+          "note": "publicada el 7 de diciembre; repetible sin límite; se exigen jugadores oro; formación y número de jugadores no publicados; termina el 14 de diciembre",
+          "reward": "Sobre de 3 jugadores oro 80+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "3x 80+ Upgrade",
+          "note": "uitgekomen op 7 december; onbeperkt herhaalbaar; gouden spelers vereist; formatie en aantal spelers niet gepubliceerd; eindigt op 14 december",
+          "reward": "Pakket met 3 gouden spelers 80+ (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Amélioration 3x 80+",
+      "note": "sortie le 7 décembre ; refaisable sans limite ; joueurs Or exigés ; formation et nombre de joueurs non publiés ; fin le 14 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 3 joueurs Or 80+ (non éch.)",
+      "rewardCount": 3,
+      "rewardMin": 80,
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-86-hero-pick",
+      "expires": "2026-12-14",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "86+ Base or Ultimate Scream Hero Pick (1 of 3)",
+          "note": "released 7 December; single challenge, score 80 000 (futmind); estimated cost ~63 000 to 67 000 coins; ends 14 December",
+          "reward": "1 Base or Ultimate Scream 86+ Hero of your choice out of 3 (untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Elección de Héroe 86+ base o Ultimate Scream (1 de 3)",
+          "note": "publicado el 7 de diciembre; un solo desafío, puntuación 80 000 (futmind); coste estimado ~63 000 a 67 000 monedas; termina el 14 de diciembre",
+          "reward": "1 Héroe 86+ base o Ultimate Scream a elegir entre 3 (intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Keuze basis- of Ultimate Scream-Hero 86+ (1 uit 3)",
+          "note": "uitgekomen op 7 december; één uitdaging, score 80 000 (futmind); geschatte kosten ~63 000 tot 67 000 munten; eindigt op 14 december",
+          "reward": "1 basis- of Ultimate Scream-Hero 86+ naar keuze uit 3 (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Choix de HÉROS 86+ de base ou Ultimate Scream (1 parmi 3)",
+      "note": "sorti le 7 décembre ; un seul défi, score 80 000 (futmind) ; coût estimé ~63 000 à 67 000 crédits ; fin le 14 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "1 HÉROS 86+ de base ou Ultimate Scream au choix parmi 3 (non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 80000,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-12-06T18:45:00Z"
+  "updatedAt": "2026-12-07T18:50:00Z"
 }
