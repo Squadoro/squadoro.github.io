@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees and date unknown), other SBCs of the PL Barclaysmen promo (no confirmed names) and the Festive Showdowns promo (11 to 18 December, no known SBC)."
+      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; release date unknown), other SBCs of the PL Barclaysmen promo (no confirmed names) and the Festive Showdowns promo (11 to 18 December, no known SBC)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados y fecha desconocidos), otros SBC de la promo PL Barclaysmen (ningún nombre confirmado) y la promo Festive Showdowns (11 al 18 de diciembre, ningún SBC conocido)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; fecha de salida desconocida), otros SBC de la promo PL Barclaysmen (ningún nombre confirmado) y la promo Festive Showdowns (11 al 18 de diciembre, ningún SBC conocido)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden en datum onbekend), andere SBC's van de PL Barclaysmen-promo (geen bevestigde namen) en de Festive Showdowns-promo (11 tot 18 december, geen bekende SBC)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; releasedatum onbekend), andere SBC's van de PL Barclaysmen-promo (geen bevestigde namen) en de Festive Showdowns-promo (11 tot 18 december, geen bekende SBC)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés et date inconnus), autres DCE de la promo PL Barclaysmen (aucun nom confirmé) et promo Festive Showdowns (11 au 18 décembre, aucun DCE connu).",
+  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; date de sortie inconnue), autres DCE de la promo PL Barclaysmen (aucun nom confirmé) et promo Festive Showdowns (11 au 18 décembre, aucun DCE connu).",
   "sbcs": [
     {
       "category": "Permanents",
@@ -449,46 +449,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-potm-laliga-oct",
-      "communityVerdict": "non",
-      "expires": "2026-12-07",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "LALIGA POTM (October)",
-          "note": "estimated cost ~5.2 to 5.7 million coins",
-          "reward": "Kylian Mbappé LALIGA POTM (92, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "JDM LALIGA (octubre)",
-          "note": "coste estimado ~5,2 a 5,7 millones de monedas",
-          "reward": "Kylian Mbappé JDM LALIGA (92, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "LALIGA POTM (oktober)",
-          "note": "geschatte kosten ~5,2 tot 5,7 miljoen munten",
-          "reward": "Kylian Mbappé LALIGA POTM (92, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM LALIGA (octobre)",
-      "note": "coût estimé ~5,2 à 5,7 millions de crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Kylian Mbappé POTM LALIGA (92, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 92,
-      "rewardMin": 92,
-      "target": 5200000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-potm-ligaf-oct",
       "communityVerdict": "selon",
       "expires": "2026-12-28",
@@ -897,46 +857,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-alaba-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-07",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "David Alaba (Thunderstruck)",
-          "note": "released 30 November, not repeatable; score 14 000 confirmed by fut.gg and futfc.gg; estimated cost ~10 000 to 17 000 coins",
-          "reward": "David Alaba Thunderstruck card (87)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "David Alaba (Thunderstruck)",
-          "note": "publicado el 30 de noviembre, no repetible; puntuación 14 000 confirmada por fut.gg y futfc.gg; coste estimado ~10 000 a 17 000 monedas",
-          "reward": "Carta Thunderstruck de David Alaba (87)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "David Alaba (Thunderstruck)",
-          "note": "uitgekomen op 30 november, niet herhaalbaar; score 14 000 bevestigd door fut.gg en futfc.gg; geschatte kosten ~10 000 tot 17 000 munten",
-          "reward": "Thunderstruck-kaart van David Alaba (87)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "David Alaba (Thunderstruck)",
-      "note": "sorti le 30 novembre, non répétable ; score 14 000 confirmé par fut.gg et futfc.gg ; coût estimé ~10 000 à 17 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de David Alaba (87)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "target": 14000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-kerolin-thunderstruck",
       "communityVerdict": "selon",
       "expires": "2026-12-08",
@@ -1020,7 +940,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-seko-fofana-heritage",
-      "communityVerdict": "selon",
+      "communityVerdict": "oui",
       "expires": "2026-12-09",
       "i18n": {
         "en": {
@@ -1102,7 +1022,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-potm-laliga-nov",
-      "communityVerdict": "oui",
+      "communityVerdict": "selon",
       "expires": "2027-01-01",
       "i18n": {
         "en": {
@@ -1261,24 +1181,24 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-2x84-upgrade",
-      "expires": "2026-12-08",
+      "expires": "2026-12-15",
       "i18n": {
         "en": {
           "category": "Upgrades",
           "name": "2x 84+ Upgrade",
-          "note": "once only per futmind (futwiz lists it as repeatable); estimated cost ~6 300 to 9 350 coins",
+          "note": "new edition released 8 December; score 5 000 (futmind, fut.gg); number of completions not specified; estimated cost ~2 700 to 4 400 coins; ends 15 December",
           "reward": "Pack of 2 Gold 84+ players (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 2x 84+",
-          "note": "una sola vez según futmind (futwiz la indica repetible); coste estimado ~6 300 a 9 350 monedas",
+          "note": "nueva edición publicada el 8 de diciembre; puntuación 5 000 (futmind, fut.gg); número de repeticiones no especificado; coste estimado ~2 700 a 4 400 monedas; termina el 15 de diciembre",
           "reward": "Sobre de 2 jugadores oro 84+ (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "2x 84+ Upgrade",
-          "note": "één keer volgens futmind (futwiz noemt hem herhaalbaar); geschatte kosten ~6 300 tot 9 350 munten",
+          "note": "nieuwe editie uitgekomen op 8 december; score 5 000 (futmind, fut.gg); aantal keren niet vermeld; geschatte kosten ~2 700 tot 4 400 munten; eindigt op 15 december",
           "reward": "Pakket met 2 gouden spelers 84+ (niet verhandelbaar)"
         }
       },
@@ -1286,7 +1206,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration 2x 84+",
-      "note": "une seule fois selon futmind (futwiz l'indique refaisable) ; coût estimé ~6 300 à 9 350 crédits",
+      "note": "nouvelle édition sortie le 8 décembre ; score 5 000 (futmind, fut.gg) ; nombre de réalisations non précisé ; coût estimé ~2 700 à 4 400 crédits ; fin le 15 décembre",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack 2 joueurs Or 84+ (non éch.)",
@@ -1294,101 +1214,9 @@
       "rewardMin": 84,
       "rewardTradeable": false,
       "rewardValue": 30287,
-      "target": 9000,
+      "target": 5000,
       "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-2x80-upgrade",
-      "conds": [
-        {
-          "n": 2,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-07",
-      "formation": "4-5-1",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "2x 80+ Upgrade",
-          "note": "repeatable without limit; 5 Gold players minimum; estimated cost ~3 300 coins",
-          "reward": "Pack of 2 Gold 80+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 2x 80+",
-          "note": "repetible sin límite; mínimo 5 jugadores oro; coste estimado ~3 300 monedas",
-          "reward": "Sobre de 2 jugadores oro 80+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "2x 80+ Upgrade",
-          "note": "onbeperkt herhaalbaar; minimaal 5 gouden spelers; geschatte kosten ~3 300 munten",
-          "reward": "Pakket met 2 gouden spelers 80+ (niet verhandelbaar)"
-        }
-      },
-      "name": "Amélioration 2x 80+",
-      "note": "refaisable sans limite ; 5 joueurs Or minimum ; coût estimé ~3 300 crédits",
-      "permanent": false,
-      "players": 5,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 2 joueurs Or 80+ (non éch.)",
-      "rewardCount": 2,
-      "rewardMin": 80,
-      "rewardTradeable": false,
-      "type": "classic",
       "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-1of3-80-pick",
-      "communityVerdict": "oui",
-      "conds": [
-        {
-          "n": 2,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-07",
-      "formation": "any",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "1 of 3 80+ Gold Player Pick",
-          "note": "repeatable without limit; 5 Gold players minimum required, formation not published; ends 7 December per futfc.gg",
-          "reward": "1 Gold 80+ player of your choice out of 3 (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Elección de 1 de 3 jugadores oro 80+",
-          "note": "repetible sin límite; mínimo 5 jugadores oro, formación no publicada; termina el 7 de diciembre según futfc.gg",
-          "reward": "1 jugador oro 80+ a elegir entre 3 (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Keuze van 1 uit 3 gouden spelers 80+",
-          "note": "onbeperkt herhaalbaar; 5 gouden spelers minimaal vereist, formatie niet gepubliceerd; eindigt op 7 december volgens futfc.gg",
-          "reward": "1 gouden speler 80+ naar keuze uit 3 (niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Choix d'un joueur Or 80+ parmi 3",
-      "note": "refaisable sans limite ; 5 joueurs Or minimum demandés, formation non publiée ; fin le 7 décembre selon futfc.gg",
-      "permanent": false,
-      "players": 5,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "1 joueur Or 80+ au choix parmi 3 (non éch.)",
-      "rewardCount": 1,
-      "rewardMin": 80,
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": true
     },
     {
       "category": "Mises à niveau",
@@ -2122,86 +1950,8 @@
     },
     {
       "category": "Défis",
-      "cid": "fc27-pl-barclaysmen-challenge-1",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "field": "club",
-          "n": 4,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 3,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "q": 1,
-          "t": "qcount"
-        },
-        {
-          "n": 0,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 16,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-07",
-      "formation": "4-3-1-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "PL Barclaysmen Challenge 1",
-          "note": "released 4 December, not repeatable; formation inferred from the positions of a published solution; estimated cost ~2 200 to 2 500 coins",
-          "reward": "Gold Pack (untradeable)"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío PL Barclaysmen 1",
-          "note": "publicado el 4 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada; coste estimado ~2 200 a 2 500 monedas",
-          "reward": "Sobre oro (intransferible)"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "PL Barclaysmen-uitdaging 1",
-          "note": "uitgekomen op 4 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing; geschatte kosten ~2 200 tot 2 500 munten",
-          "reward": "Goudpakket (niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Défi PL Barclaysmen 1",
-      "note": "sorti le 4 décembre, non répétable ; formation déduite des postes d'une solution publiée ; coût estimé ~2 200 à 2 500 crédits",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Pack Or (non éch.)",
-      "rewardTradeable": false,
-      "slots": [
-        "GK",
-        "LB",
-        "CB",
-        "CB",
-        "RB",
-        "CM",
-        "CM",
-        "CM",
-        "CAM",
-        "ST",
-        "ST"
-      ],
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
       "cid": "fc27-pl-barclaysmen-challenge-2",
+      "communityVerdict": "selon",
       "conds": [
         {
           "field": "league",
@@ -2264,8 +2014,80 @@
       "verify": true
     },
     {
+      "category": "Défis",
+      "cid": "fc27-pl-barclaysmen-challenge-3",
+      "conds": [
+        {
+          "field": "league",
+          "n": 3,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 5,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 3,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "n": 3,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 22,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-11",
+      "formation": "3-4-1-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "PL Barclaysmen Challenge 3",
+          "note": "released 8 December, not repeatable; formation inferred from the positions of a published solution (3 CB, 2 CDM, LM, RM, CAM, 2 ST); best done with club fodder; ends 11 December",
+          "reward": "Small Gold Players Pack (6 Gold players, untradeable)"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío PL Barclaysmen 3",
+          "note": "publicado el 8 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada (3 DFC, 2 MCD, MI, MD, MCO, 2 DC); mejor con jugadores del club; termina el 11 de diciembre",
+          "reward": "Sobre pequeño de jugadores oro (6 jugadores oro, intransferible)"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "PL Barclaysmen-uitdaging 3",
+          "note": "uitgekomen op 8 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing (3 CB, 2 CDM, LM, RM, CAM, 2 SP); best met spelers uit de club; eindigt op 11 december",
+          "reward": "Klein gouden spelerspakket (6 gouden spelers, niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Défi PL Barclaysmen 3",
+      "note": "sorti le 8 décembre, non répétable ; formation déduite des postes d'une solution publiée (3 DC, 2 MDC, MG, MD, MOC, 2 BU) ; à faire avec les joueurs du club ; fin le 11 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack joueurs Or (6 joueurs Or, non éch.)",
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": false
+    },
+    {
       "category": "Joueurs",
       "cid": "fc27-rosicky-barclaysmen",
+      "communityVerdict": "oui",
       "expires": "2026-12-13",
       "i18n": {
         "en": {
@@ -2303,43 +2125,44 @@
       "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-potm-ligaf-nov",
-      "expectedBy": "2026-12-07",
-      "expires": null,
+      "expires": "2027-01-05",
       "i18n": {
         "en": {
           "category": "Players",
-          "name": "Liga F POTM (November)",
-          "note": "announced: winner not known yet (nominees: Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe); expected around 7 December; score estimated from the October Liga F POTM (14 000)",
-          "reward": "Winner's POTM card (untradeable)"
+          "name": "Liga F POTM (November): Jensen",
+          "note": "released 8 December, not repeatable; score 18 000 (futmind, fut.gg, fodder.gg); estimated cost ~9 000 to 14 600 coins; ends 5 January",
+          "reward": "Synne Jensen Liga F POTM card (86, ST, Atlético de Madrid, untradeable)"
         },
         "es": {
           "category": "Jugadores",
-          "name": "JDM Liga F (noviembre)",
-          "note": "anunciado: ganador aún desconocido (nominados: Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe); previsto hacia el 7 de diciembre; puntuación estimada a partir del JDM Liga F de octubre (14 000)",
-          "reward": "Carta JDM del ganador (intransferible)"
+          "name": "JDM Liga F (noviembre): Jensen",
+          "note": "publicado el 8 de diciembre, no repetible; puntuación 18 000 (futmind, fut.gg, fodder.gg); coste estimado ~9 000 a 14 600 monedas; termina el 5 de enero",
+          "reward": "Carta JDM Liga F de Synne Jensen (86, DC, Atlético de Madrid, intransferible)"
         },
         "nl": {
           "category": "Spelers",
-          "name": "Liga F POTM (november)",
-          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe); verwacht rond 7 december; score geschat op basis van de Liga F POTM van oktober (14 000)",
-          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+          "name": "Liga F POTM (november): Jensen",
+          "note": "uitgekomen op 8 december, niet herhaalbaar; score 18 000 (futmind, fut.gg, fodder.gg); geschatte kosten ~9 000 tot 14 600 munten; eindigt op 5 januari",
+          "reward": "Liga F POTM-kaart van Synne Jensen (86, SP, Atlético de Madrid, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "POTM Liga F (novembre)",
-      "note": "annoncé : gagnant pas encore connu (nommés : Carrasco, Corte, Graham Hansen, Jensen, Keukelaar, Muñoz, Uribe) ; sortie attendue vers le 7 décembre ; score estimé d'après la POTM Liga F d'octobre (14 000)",
+      "name": "POTM Liga F (novembre) : Jensen",
+      "note": "sorti le 8 décembre, non répétable ; score 18 000 (futmind, fut.gg, fodder.gg) ; coût estimé ~9 000 à 14 600 crédits ; fin le 5 janvier",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte POTM du gagnant (non éch.)",
+      "reward": "Carte POTM Liga F de Synne Jensen (86, BU, Atlético de Madrid, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
       "rewardTradeable": false,
-      "target": 14000,
+      "target": 18000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
       "announced": true,
@@ -2584,5 +2407,5 @@
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-07T18:50:00Z"
+  "updatedAt": "2026-12-08T18:40:00Z"
 }
