@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; release date unknown), other SBCs of the PL Barclaysmen promo (no confirmed names) and the Festive Showdowns promo (11 to 18 December, no known SBC)."
+      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; date unknown) and the other 10 leaked Festive Showdowns cards (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro; dates unknown)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; fecha de salida desconocida), otros SBC de la promo PL Barclaysmen (ningún nombre confirmado) y la promo Festive Showdowns (11 al 18 de diciembre, ningún SBC conocido)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; fecha desconocida) y las otras 10 cartas Festive Showdowns filtradas (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro; fechas desconocidas)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; releasedatum onbekend), andere SBC's van de PL Barclaysmen-promo (geen bevestigde namen) en de Festive Showdowns-promo (11 tot 18 december, geen bekende SBC)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; datum onbekend) en de 10 andere gelekte Festive Showdowns-kaarten (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro; data onbekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; date de sortie inconnue), autres DCE de la promo PL Barclaysmen (aucun nom confirmé) et promo Festive Showdowns (11 au 18 décembre, aucun DCE connu).",
+  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; date inconnue) et les 10 autres cartes Festive Showdowns qui ont fuité (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro ; dates inconnues).",
   "sbcs": [
     {
       "category": "Permanents",
@@ -857,88 +857,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-kerolin-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "released 1 December, not repeatable; estimated cost ~44 000 coins; rating confirmed by two sources",
-          "reward": "Kerolin Nicoli Thunderstruck card 87 (CAM)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "publicado el 1 de diciembre, no repetible; coste estimado ~44 000 monedas; valoración confirmada por dos fuentes",
-          "reward": "Carta Thunderstruck de Kerolin Nicoli 87 (MCO)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Kerolin Nicoli (Thunderstruck)",
-          "note": "uitgekomen op 1 december, niet herhaalbaar; geschatte kosten ~44 000 munten; rating bevestigd door twee bronnen",
-          "reward": "Thunderstruck-kaart van Kerolin Nicoli 87 (CAM)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Kerolin Nicoli (Thunderstruck)",
-      "note": "sorti le 1er décembre, non répétable ; coût estimé ~44 000 crédits ; note confirmée par deux sources",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Kerolin Nicoli 87 (MOC)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 35000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-lemar-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Thomas Lemar (Thunderstruck)",
-          "note": "released 1 December; estimated cost ~21 000 coins; rating confirmed by two sources",
-          "reward": "Thomas Lemar Thunderstruck card 87 (CM)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Thomas Lemar (Thunderstruck)",
-          "note": "publicado el 1 de diciembre; coste estimado ~21 000 monedas; valoración confirmada por dos fuentes",
-          "reward": "Carta Thunderstruck de Thomas Lemar 87 (MC)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Thomas Lemar (Thunderstruck)",
-          "note": "uitgekomen op 1 december; geschatte kosten ~21 000 munten; rating bevestigd door twee bronnen",
-          "reward": "Thunderstruck-kaart van Thomas Lemar 87 (CM)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Thomas Lemar (Thunderstruck)",
-      "note": "sorti le 1er décembre ; coût estimé ~21 000 crédits ; note confirmée par deux sources",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Thomas Lemar 87 (MC)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 17000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-seko-fofana-heritage",
       "communityVerdict": "oui",
       "expires": "2026-12-09",
@@ -976,7 +894,7 @@
       "rewardTradeable": false,
       "target": 17000,
       "type": "score",
-      "verify": false
+      "verify": true
     },
     {
       "category": "Joueurs",
@@ -1215,46 +1133,6 @@
       "rewardTradeable": false,
       "rewardValue": 30287,
       "target": 5000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-5x81-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-08",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "5x 81+ Upgrade",
-          "note": "Can be done 2 times; estimated cost ~5 100 to 9 400 coins",
-          "reward": "Pack of 5 Gold 81+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 5x 81+",
-          "note": "Se puede hacer 2 veces; coste estimado ~5 100 a 9 400 monedas",
-          "reward": "Sobre de 5 jugadores oro 81+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "5x 81+ Upgrade",
-          "note": "2 keer te doen; geschatte kosten ~5 100 tot 9 400 munten",
-          "reward": "Pakket met 5 gouden spelers 81+ (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 5x 81+",
-      "note": "Faisable 2 fois ; coût estimé ~5 100 à 9 400 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 5 joueurs Or 81+ (non éch.)",
-      "rewardCount": 5,
-      "rewardMin": 81,
-      "rewardTradeable": false,
-      "target": 6500,
       "type": "score",
       "verify": false
     },
@@ -2337,27 +2215,27 @@
         "en": {
           "category": "Upgrades",
           "name": "3x 80+ Upgrade",
-          "note": "released 7 December; repeatable without limit; Gold players required; formation and number of players not published; ends 14 December",
+          "note": "released 7 December; repeatable without limit; Gold players required; 6 players according to a published solution (fodder.gg), formation not published; ends 14 December",
           "reward": "Pack of 3 Gold 80+ players (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 3x 80+",
-          "note": "publicada el 7 de diciembre; repetible sin límite; se exigen jugadores oro; formación y número de jugadores no publicados; termina el 14 de diciembre",
+          "note": "publicada el 7 de diciembre; repetible sin límite; se exigen jugadores oro; 6 jugadores según una solución publicada (fodder.gg), formación no publicada; termina el 14 de diciembre",
           "reward": "Sobre de 3 jugadores oro 80+ (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "3x 80+ Upgrade",
-          "note": "uitgekomen op 7 december; onbeperkt herhaalbaar; gouden spelers vereist; formatie en aantal spelers niet gepubliceerd; eindigt op 14 december",
+          "note": "uitgekomen op 7 december; onbeperkt herhaalbaar; gouden spelers vereist; 6 spelers volgens een gepubliceerde oplossing (fodder.gg), formatie niet gepubliceerd; eindigt op 14 december",
           "reward": "Pakket met 3 gouden spelers 80+ (niet verhandelbaar)"
         }
       },
       "layoutVerify": true,
       "name": "Amélioration 3x 80+",
-      "note": "sortie le 7 décembre ; refaisable sans limite ; joueurs Or exigés ; formation et nombre de joueurs non publiés ; fin le 14 décembre",
+      "note": "sortie le 7 décembre ; refaisable sans limite ; joueurs Or exigés ; 6 joueurs d'après une solution publiée (fodder.gg), formation non publiée ; fin le 14 décembre",
       "permanent": false,
-      "players": 11,
+      "players": 6,
       "repeat": 1,
       "repeatable": true,
       "reward": "Pack 3 joueurs Or 80+ (non éch.)",
@@ -2405,7 +2283,210 @@
       "target": 80000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-pavlovic-star-performer",
+      "communityVerdict": "selon",
+      "expires": "2026-12-16",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Aleksandar Pavlović (Star Performer)",
+          "note": "released 9 December, not repeatable; score 40 000 (futmind, fodder.gg); estimated cost ~32 000 to 40 000 coins; ends 16 December",
+          "reward": "Aleksandar Pavlović Star Performer card (86, CM, FC Bayern München, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Aleksandar Pavlović (Star Performer)",
+          "note": "publicado el 9 de diciembre, no repetible; puntuación 40 000 (futmind, fodder.gg); coste estimado ~32 000 a 40 000 monedas; termina el 16 de diciembre",
+          "reward": "Carta Star Performer de Aleksandar Pavlović (86, MC, FC Bayern München, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Aleksandar Pavlović (Star Performer)",
+          "note": "uitgekomen op 9 december, niet herhaalbaar; score 40 000 (futmind, fodder.gg); geschatte kosten ~32 000 tot 40 000 munten; eindigt op 16 december",
+          "reward": "Star Performer-kaart van Aleksandar Pavlović (86, CM, FC Bayern München, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Aleksandar Pavlović (Star Performer)",
+      "note": "sorti le 9 décembre, non répétable ; score 40 000 (futmind, fodder.gg) ; coût estimé ~32 000 à 40 000 crédits ; fin le 16 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Star Performer d'Aleksandar Pavlović (86, MC, FC Bayern München, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 40000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-lira-showdown",
+      "expires": "2026-12-13",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Erik Lira (Showdown)",
+          "note": "released 9 December, not repeatable; tied to the Liga BBVA MX final Cruz Azul – Guadalajara (10 and 13 December), card upgraded if Cruz Azul win on aggregate; estimated cost ~16 000 to 19 000 coins; ends 13 December",
+          "reward": "Erik Lira Showdown card (85, CDM, Cruz Azul, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Erik Lira (Showdown)",
+          "note": "publicado el 9 de diciembre, no repetible; ligado a la final de la Liga BBVA MX Cruz Azul – Guadalajara (10 y 13 de diciembre), carta mejorada si Cruz Azul gana en el global; coste estimado ~16 000 a 19 000 monedas; termina el 13 de diciembre",
+          "reward": "Carta Showdown de Erik Lira (85, MCD, Cruz Azul, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Erik Lira (Showdown)",
+          "note": "uitgekomen op 9 december, niet herhaalbaar; gekoppeld aan de finale van de Liga BBVA MX Cruz Azul – Guadalajara (10 en 13 december), kaart wordt geüpgraded als Cruz Azul over twee wedstrijden wint; geschatte kosten ~16 000 tot 19 000 munten; eindigt op 13 december",
+          "reward": "Showdown-kaart van Erik Lira (85, CDM, Cruz Azul, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Erik Lira (Showdown)",
+      "note": "sorti le 9 décembre, non répétable ; lié à la finale de Liga BBVA MX Cruz Azul – Guadalajara (10 et 13 décembre), carte améliorée si Cruz Azul gagne sur l'ensemble des deux matchs ; coût estimé ~16 000 à 19 000 crédits ; fin le 13 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Showdown d'Erik Lira (85, MDC, Cruz Azul, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 20000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-gutierrez-showdown",
+      "expires": "2026-12-13",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Brian Gutiérrez (Showdown)",
+          "note": "released 9 December, not repeatable; tied to the Liga BBVA MX final Cruz Azul – Guadalajara (10 and 13 December), card upgraded if Guadalajara win on aggregate; estimated cost ~16 000 to 19 000 coins; ends 13 December",
+          "reward": "Brian Gutiérrez Showdown card (85, CAM, Club Guadalajara, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Brian Gutiérrez (Showdown)",
+          "note": "publicado el 9 de diciembre, no repetible; ligado a la final de la Liga BBVA MX Cruz Azul – Guadalajara (10 y 13 de diciembre), carta mejorada si Guadalajara gana en el global; coste estimado ~16 000 a 19 000 monedas; termina el 13 de diciembre",
+          "reward": "Carta Showdown de Brian Gutiérrez (85, MCO, Club Guadalajara, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Brian Gutiérrez (Showdown)",
+          "note": "uitgekomen op 9 december, niet herhaalbaar; gekoppeld aan de finale van de Liga BBVA MX Cruz Azul – Guadalajara (10 en 13 december), kaart wordt geüpgraded als Guadalajara over twee wedstrijden wint; geschatte kosten ~16 000 tot 19 000 munten; eindigt op 13 december",
+          "reward": "Showdown-kaart van Brian Gutiérrez (85, CAM, Club Guadalajara, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Brian Gutiérrez (Showdown)",
+      "note": "sorti le 9 décembre, non répétable ; lié à la finale de Liga BBVA MX Cruz Azul – Guadalajara (10 et 13 décembre), carte améliorée si Guadalajara gagne sur l'ensemble des deux matchs ; coût estimé ~16 000 à 19 000 crédits ; fin le 13 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Showdown de Brian Gutiérrez (85, MOC, Club Guadalajara, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 20000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-havertz-festive-showdown",
+      "expectedBy": "2026-12-12",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Kai Havertz (Festive Showdown)",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns promo from 11 December at 18:00; expected rating 87; score unknown",
+          "reward": "Kai Havertz Festive Showdown card (87, ST, Arsenal, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Kai Havertz (Festive Showdown)",
+          "note": "anunciado (filtración, no confirmada por EA): promo Festive Showdowns desde el 11 de diciembre a las 18:00; media prevista 87; puntuación desconocida",
+          "reward": "Carta Festive Showdown de Kai Havertz (87, DC, Arsenal, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Kai Havertz (Festive Showdown)",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-promo vanaf 11 december om 18:00; verwachte rating 87; score onbekend",
+          "reward": "Festive Showdown-kaart van Kai Havertz (87, ST, Arsenal, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Kai Havertz (Festive Showdown)",
+      "note": "annoncé (fuite, non confirmée par EA) : promo Festive Showdowns à partir du 11 décembre à 18:00 ; note prévue 87 ; score inconnu",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Kai Havertz (87, BU, Arsenal, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-amad-festive-showdown",
+      "expectedBy": "2026-12-12",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Amad (Festive Showdown)",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns promo from 11 December at 18:00; expected rating 87; score unknown",
+          "reward": "Amad Festive Showdown card (87, RM, Manchester United, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Amad (Festive Showdown)",
+          "note": "anunciado (filtración, no confirmada por EA): promo Festive Showdowns desde el 11 de diciembre a las 18:00; media prevista 87; puntuación desconocida",
+          "reward": "Carta Festive Showdown de Amad (87, MD, Manchester United, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Amad (Festive Showdown)",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-promo vanaf 11 december om 18:00; verwachte rating 87; score onbekend",
+          "reward": "Festive Showdown-kaart van Amad (87, RM, Manchester United, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amad (Festive Showdown)",
+      "note": "annoncé (fuite, non confirmée par EA) : promo Festive Showdowns à partir du 11 décembre à 18:00 ; note prévue 87 ; score inconnu",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown d'Amad (87, MD, Manchester United, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-12-08T18:40:00Z"
+  "updatedAt": "2026-12-09T18:55:00Z"
 }
