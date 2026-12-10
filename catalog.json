@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: this week's Marquee Matchups set (4 challenges, formations not published, until 10 December) and Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; date unknown) and the other 10 leaked Festive Showdowns cards (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro; dates unknown)."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; date unknown), the other leaked Festive Showdowns cards (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso; one every other day from 11 to 18 December, exact dates unknown) and the Makaay and Pizarro Heroes (dates unknown)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: el set Marquee Matchups de la semana (4 desafíos, formaciones no publicadas, hasta el 10 de diciembre) y Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; fecha desconocida) y las otras 10 cartas Festive Showdowns filtradas (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro; fechas desconocidas)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; fecha desconocida), las otras cartas Festive Showdowns filtradas (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso; una cada dos días del 11 al 18 de diciembre, fechas exactas desconocidas) y los Héroes Makaay y Pizarro (fechas desconocidas)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: de Marquee Matchups-set van deze week (4 uitdagingen, formaties niet gepubliceerd, tot 10 december) en Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; datum onbekend) en de 10 andere gelekte Festive Showdowns-kaarten (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro; data onbekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; datum onbekend), de andere gelekte Festive Showdowns-kaarten (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso; om de twee dagen van 11 tot 18 december, precieze data onbekend) en de Heroes Makaay en Pizarro (data onbekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : set Marquee Matchups de la semaine (4 défis, formations non publiées, jusqu'au 10 décembre) et Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; date inconnue) et les 10 autres cartes Festive Showdowns qui ont fuité (Vivian, Natan, Diouf, Rovella, Makaay, Marcos Leonardo, Mayoral, Wesley, Cambiaso, Pizarro ; dates inconnues).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; date inconnue), les autres cartes Festive Showdowns qui ont fuité (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso ; une tous les deux jours du 11 au 18 décembre, dates précises inconnues) et les HÉROS Makaay et Pizarro (dates inconnues).",
   "sbcs": [
     {
       "category": "Permanents",
@@ -357,6 +357,7 @@
       "permanent": true,
       "players": 11,
       "repeat": 1,
+      "repeatable": true,
       "reward": "Pack 2 joueurs Or 78+ (non éch.)",
       "rewardCount": 2,
       "rewardMin": 78,
@@ -401,6 +402,7 @@
       "permanent": true,
       "players": 11,
       "repeat": 1,
+      "repeatable": true,
       "reward": "Pack 1 joueur Or 75+ (non éch.)",
       "rewardCount": 1,
       "rewardMin": 75,
@@ -444,6 +446,7 @@
       "permanent": true,
       "players": 11,
       "repeat": 1,
+      "repeatable": true,
       "reward": "2 packs joueurs Argent (non éch.)",
       "type": "classic"
     },
@@ -484,87 +487,6 @@
       "rewardMax": 85,
       "rewardMin": 85,
       "target": 14000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-potm-seriea-oct",
-      "expires": "2026-12-10",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Serie A POTM (October)",
-          "note": "estimated cost ~22 000 coins; ends 10 December",
-          "reward": "Giacomo Calò Serie A POTM (85, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "JDM Serie A (octubre)",
-          "note": "coste estimado ~22 000 monedas; termina el 10 de diciembre",
-          "reward": "Giacomo Calò JDM Serie A (85, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Serie A POTM (oktober)",
-          "note": "geschatte kosten ~22 000 munten; eindigt op 10 december",
-          "reward": "Giacomo Calò Serie A POTM (85, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM Serie A (octobre)",
-      "note": "coût estimé ~22 000 crédits ; fin le 10 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Giacomo Calò POTM Serie A (85, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 23000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-potm-bundesliga-oct",
-      "communityVerdict": "selon",
-      "expires": "2026-12-10",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Bundesliga POTM (October)",
-          "note": "estimated cost ~12 000 coins; ends 10 December",
-          "reward": "Niclas Füllkrug Bundesliga POTM (85, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "JDM Bundesliga (octubre)",
-          "note": "coste estimado ~12 000 monedas; termina el 10 de diciembre",
-          "reward": "Niclas Füllkrug JDM Bundesliga (85, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Bundesliga POTM (oktober)",
-          "note": "geschatte kosten ~12 000 munten; eindigt op 10 december",
-          "reward": "Niclas Füllkrug Bundesliga POTM (85, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM Bundesliga (octobre)",
-      "note": "coût estimé ~12 000 crédits ; fin le 10 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Niclas Füllkrug POTM Bundesliga (85, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 12000,
       "type": "score",
       "verify": false
     },
@@ -852,88 +774,6 @@
       "rewardMin": 88,
       "rewardTradeable": false,
       "target": 132000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-seko-fofana-heritage",
-      "communityVerdict": "oui",
-      "expires": "2026-12-09",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Seko Fofana (FC Heritage)",
-          "note": "released 2 December; estimated cost ~13 000 to 26 000 coins; rating 86 (CM) confirmed by fut.gg and futfc.gg",
-          "reward": "Seko Fofana FC Heritage card (86, CM, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Seko Fofana (FC Heritage)",
-          "note": "publicado el 2 de diciembre; coste estimado ~13 000 a 26 000 monedas; valoración 86 (MC) confirmada por fut.gg y futfc.gg",
-          "reward": "Carta FC Heritage de Seko Fofana (86, MC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Seko Fofana (FC Heritage)",
-          "note": "uitgekomen op 2 december; geschatte kosten ~13 000 tot 26 000 munten; rating 86 (CM) bevestigd door fut.gg en futfc.gg",
-          "reward": "FC Heritage-kaart van Seko Fofana (86, CM, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Seko Fofana (FC Heritage)",
-      "note": "sorti le 2 décembre ; coût estimé ~13 000 à 26 000 crédits ; note 86 (MC) confirmée par fut.gg et futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte FC Heritage de Seko Fofana (86, MC, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 17000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-noa-lang-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-10",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Noa Lang (Thunderstruck)",
-          "note": "released 3 December; estimated cost ~10 000 to 16 000 coins",
-          "reward": "Noa Lang Thunderstruck card 86 (LM, SSC Napoli)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Noa Lang (Thunderstruck)",
-          "note": "publicado el 3 de diciembre; coste estimado ~10 000 a 16 000 monedas",
-          "reward": "Carta Thunderstruck de Noa Lang 86 (MI, SSC Napoli)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Noa Lang (Thunderstruck)",
-          "note": "uitgekomen op 3 december; geschatte kosten ~10 000 tot 16 000 munten",
-          "reward": "Thunderstruck-kaart van Noa Lang 86 (LM, SSC Napoli)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Noa Lang (Thunderstruck)",
-      "note": "sorti le 3 décembre ; coût estimé ~10 000 à 16 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Noa Lang 86 (MG, SSC Napoli)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 13000,
       "type": "score",
       "verify": false
     },
@@ -1828,71 +1668,6 @@
     },
     {
       "category": "Défis",
-      "cid": "fc27-pl-barclaysmen-challenge-2",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "field": "league",
-          "n": 4,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 2,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "field": "nation",
-          "n": 6,
-          "op": "max",
-          "t": "distinct"
-        },
-        {
-          "n": 0,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 16,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-09",
-      "formation": "any",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "PL Barclaysmen Challenge 2",
-          "note": "released 6 December, not repeatable; formation not published; estimated cost ~2 200 coins; ends 9 December",
-          "reward": "Small Gold Pack"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío PL Barclaysmen 2",
-          "note": "publicado el 6 de diciembre, no repetible; formación no publicada; coste estimado ~2 200 monedas; termina el 9 de diciembre",
-          "reward": "Sobre oro pequeño"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "PL Barclaysmen-uitdaging 2",
-          "note": "uitgekomen op 6 december, niet herhaalbaar; formatie niet gepubliceerd; geschatte kosten ~2 200 munten; eindigt op 9 december",
-          "reward": "Klein goudpakket"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Défi PL Barclaysmen 2",
-      "note": "sorti le 6 décembre, non répétable ; formation non publiée ; coût estimé ~2 200 crédits ; fin le 9 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack Or",
-      "type": "classic",
-      "verify": true
-    },
-    {
-      "category": "Défis",
       "cid": "fc27-pl-barclaysmen-challenge-3",
       "conds": [
         {
@@ -2043,82 +1818,84 @@
       "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-potm-bundesliga-nov",
-      "expectedBy": "2026-12-10",
-      "expires": null,
+      "expires": "2027-01-07",
       "i18n": {
         "en": {
           "category": "Players",
-          "name": "Bundesliga POTM (November)",
-          "note": "announced: winner not known yet (nominees: El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder); expected around 10 December; score estimated from the October Bundesliga POTM (12 000)",
-          "reward": "Winner's POTM card (untradeable)"
+          "name": "Bundesliga POTM (November): Füllkrug",
+          "note": "released 10 December, not repeatable; score 15 000 (futmind, futwiz, fodder.gg); estimated cost ~11 000 to 14 000 coins; ends 7 January",
+          "reward": "Niclas Füllkrug Bundesliga POTM card (86, ST, SV Werder Bremen, untradeable)"
         },
         "es": {
           "category": "Jugadores",
-          "name": "JDM Bundesliga (noviembre)",
-          "note": "anunciado: ganador aún desconocido (nominados: El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder); previsto hacia el 10 de diciembre; puntuación estimada a partir del JDM Bundesliga de octubre (12 000)",
-          "reward": "Carta JDM del ganador (intransferible)"
+          "name": "JDM Bundesliga (noviembre): Füllkrug",
+          "note": "publicado el 10 de diciembre, no repetible; puntuación 15 000 (futmind, futwiz, fodder.gg); coste estimado ~11 000 a 14 000 monedas; termina el 7 de enero",
+          "reward": "Carta JDM Bundesliga de Niclas Füllkrug (86, DC, SV Werder Bremen, intransferible)"
         },
         "nl": {
           "category": "Spelers",
-          "name": "Bundesliga POTM (november)",
-          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder); verwacht rond 10 december; score geschat op basis van de Bundesliga POTM van oktober (12 000)",
-          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+          "name": "Bundesliga POTM (november): Füllkrug",
+          "note": "uitgekomen op 10 december, niet herhaalbaar; score 15 000 (futmind, futwiz, fodder.gg); geschatte kosten ~11 000 tot 14 000 munten; eindigt op 7 januari",
+          "reward": "Bundesliga POTM-kaart van Niclas Füllkrug (86, SP, SV Werder Bremen, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "POTM Bundesliga (novembre)",
-      "note": "annoncé : gagnant pas encore connu (nommés : El Mala, Füllkrug, Aleix García, Mittelstädt, Nmecha, Rieder) ; sortie attendue vers le 10 décembre ; score estimé d'après la POTM Bundesliga d'octobre (12 000)",
+      "name": "POTM Bundesliga (novembre) : Füllkrug",
+      "note": "sorti le 10 décembre, non répétable ; score 15 000 (futmind, futwiz, fodder.gg) ; coût estimé ~11 000 à 14 000 crédits ; fin le 7 janvier",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte POTM du gagnant (non éch.)",
+      "reward": "Carte POTM Bundesliga de Niclas Füllkrug (86, BU, SV Werder Bremen, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
       "rewardTradeable": false,
-      "target": 12000,
+      "target": 15000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-potm-seriea-nov",
-      "expectedBy": "2026-12-10",
-      "expires": null,
+      "expires": "2027-01-07",
       "i18n": {
         "en": {
           "category": "Players",
-          "name": "Serie A POTM (November)",
-          "note": "announced: winner not known yet (nominees: Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram); expected around 10 December; score estimated from the October Serie A POTM (23 000)",
-          "reward": "Winner's POTM card (untradeable)"
+          "name": "Serie A POTM (November): Malen",
+          "note": "released 10 December, not repeatable; score 47 000 (futmind, futwiz, fodder.gg); estimated cost ~32 000 to 41 500 coins; ends 7 January",
+          "reward": "Donyell Malen Serie A POTM card (87, ST, AS Roma, untradeable)"
         },
         "es": {
           "category": "Jugadores",
-          "name": "JDM Serie A (noviembre)",
-          "note": "anunciado: ganador aún desconocido (nominados: Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram); previsto hacia el 10 de diciembre; puntuación estimada a partir del JDM Serie A de octubre (23 000)",
-          "reward": "Carta JDM del ganador (intransferible)"
+          "name": "JDM Serie A (noviembre): Malen",
+          "note": "publicado el 10 de diciembre, no repetible; puntuación 47 000 (futmind, futwiz, fodder.gg); coste estimado ~32 000 a 41 500 monedas; termina el 7 de enero",
+          "reward": "Carta JDM Serie A de Donyell Malen (87, DC, AS Roma, intransferible)"
         },
         "nl": {
           "category": "Spelers",
-          "name": "Serie A POTM (november)",
-          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram); verwacht rond 10 december; score geschat op basis van de Serie A POTM van oktober (23 000)",
-          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+          "name": "Serie A POTM (november): Malen",
+          "note": "uitgekomen op 10 december, niet herhaalbaar; score 47 000 (futmind, futwiz, fodder.gg); geschatte kosten ~32 000 tot 41 500 munten; eindigt op 7 januari",
+          "reward": "Serie A POTM-kaart van Donyell Malen (87, SP, AS Roma, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "POTM Serie A (novembre)",
-      "note": "annoncé : gagnant pas encore connu (nommés : Frattesi, Malen, Noslin, Osmajić, Rabiot, Thuram) ; sortie attendue vers le 10 décembre ; score estimé d'après la POTM Serie A d'octobre (23 000)",
+      "name": "POTM Serie A (novembre) : Malen",
+      "note": "sorti le 10 décembre, non répétable ; score 47 000 (futmind, futwiz, fodder.gg) ; coût estimé ~32 000 à 41 500 crédits ; fin le 7 janvier",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte POTM du gagnant (non éch.)",
+      "reward": "Carte POTM Serie A de Donyell Malen (87, BU, AS Roma, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
       "rewardTradeable": false,
-      "target": 23000,
+      "target": 47000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
       "announced": true,
@@ -2130,19 +1907,19 @@
         "en": {
           "category": "Players",
           "name": "Premier League POTM (November)",
-          "note": "announced: winner not known yet (nominees: Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković); expected around 11 December; score estimated from the October Premier League POTM (17 000)",
+          "note": "announced: winner not known yet (sources disagree on the nominees); expected around 11 December; score estimated from the October Premier League POTM (17 000)",
           "reward": "Winner's POTM card (untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "JDM Premier League (noviembre)",
-          "note": "anunciado: ganador aún desconocido (nominados: Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković); previsto hacia el 11 de diciembre; puntuación estimada a partir del JDM Premier League de octubre (17 000)",
+          "note": "anunciado: ganador aún desconocido (las fuentes no coinciden sobre los nominados); previsto hacia el 11 de diciembre; puntuación estimada a partir del JDM Premier League de octubre (17 000)",
           "reward": "Carta JDM del ganador (intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Premier League POTM (november)",
-          "note": "aangekondigd: winnaar nog niet bekend (genomineerden: Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković); verwacht rond 11 december; score geschat op basis van de Premier League POTM van oktober (17 000)",
+          "note": "aangekondigd: winnaar nog niet bekend (bronnen zijn het oneens over de genomineerden); verwacht rond 11 december; score geschat op basis van de Premier League POTM van oktober (17 000)",
           "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
         }
       },
@@ -2150,7 +1927,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "POTM Premier League (novembre)",
-      "note": "annoncé : gagnant pas encore connu (nommés : Evanilson, Jackson, Konsa, Rice, Rudoni, van Hecke, Verbruggen, Vušković) ; sortie attendue vers le 11 décembre ; score estimé d'après la POTM Premier League d'octobre (17 000)",
+      "note": "annoncé : gagnant pas encore connu (les sources divergent sur les nommés) ; sortie attendue vers le 11 décembre ; score estimé d'après la POTM Premier League d'octobre (17 000)",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte POTM du gagnant (non éch.)",
@@ -2406,6 +2183,305 @@
       "verify": false
     },
     {
+      "category": "Défis",
+      "cid": "fc27-marquee-mancity-chelsea",
+      "conds": [
+        {
+          "n": 76,
+          "op": "min",
+          "t": "rating"
+        },
+        {
+          "n": 26,
+          "op": "min",
+          "t": "chem"
+        },
+        {
+          "field": "league",
+          "n": 2,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "field": "club",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "from",
+          "value": "Manchester City, Man City, Chelsea"
+        },
+        {
+          "field": "nation",
+          "n": 3,
+          "op": "min",
+          "t": "from",
+          "value": "Angleterre, England"
+        }
+      ],
+      "expires": "2026-12-17",
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Manchester City - Chelsea",
+          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
+          "reward": "Small Electrum Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Manchester City - Chelsea",
+          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
+          "reward": "Sobre electrum pequeño (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Manchester City - Chelsea",
+          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
+          "reward": "Klein electrum-pakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : Manchester City - Chelsea",
+      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack Électrum (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-lazio-roma",
+      "conds": [
+        {
+          "n": 75,
+          "op": "min",
+          "t": "rating"
+        },
+        {
+          "n": 22,
+          "op": "min",
+          "t": "chem"
+        },
+        {
+          "field": "league",
+          "n": 5,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "from",
+          "value": "SS Lazio, Lazio, Latium, AS Roma, Roma"
+        },
+        {
+          "field": "nation",
+          "n": 4,
+          "op": "min",
+          "t": "distinct"
+        }
+      ],
+      "expires": "2026-12-17",
+      "formation": "4-5-1",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: SS Lazio - AS Roma",
+          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
+          "reward": "Large Electrum Players Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: SS Lazio - AS Roma",
+          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
+          "reward": "Sobre grande de jugadores electrum (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: SS Lazio - AS Roma",
+          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
+          "reward": "Groot electrum-spelerspakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : SS Lazio - AS Roma",
+      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Grand pack joueurs Électrum (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-parisfc-psg",
+      "conds": [
+        {
+          "n": 18,
+          "op": "min",
+          "t": "chem"
+        },
+        {
+          "field": "league",
+          "n": 5,
+          "op": "max",
+          "t": "distinct"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 1,
+          "op": "min",
+          "t": "from",
+          "value": "Paris FC, Paris SG, PSG, Paris Saint-Germain"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-17",
+      "formation": "5-3-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Paris FC - PSG",
+          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
+          "reward": "Small Mixed Electrum Players Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Paris FC - PSG",
+          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
+          "reward": "Sobre pequeño de jugadores electrum mixtos (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Paris FC - PSG",
+          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
+          "reward": "Klein gemengd electrum-spelerspakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : Paris FC - PSG",
+      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack joueurs Électrum mixte (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-werder-leverkusen",
+      "conds": [
+        {
+          "n": 14,
+          "op": "min",
+          "t": "chem"
+        },
+        {
+          "field": "club",
+          "n": 5,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "field": "league",
+          "n": 1,
+          "op": "min",
+          "t": "from",
+          "value": "Bundesliga"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-17",
+      "formation": "5-2-1-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: SV Werder Bremen - Bayer 04 Leverkusen",
+          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
+          "reward": "Gold Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: SV Werder Bremen - Bayer 04 Leverkusen",
+          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
+          "reward": "Sobre oro (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: SV Werder Bremen - Bayer 04 Leverkusen",
+          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
+          "reward": "Goudpakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : SV Werder Bremen - Bayer 04 Leverkusen",
+      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack Or (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-havertz-festive-showdown",
@@ -2488,5 +2564,5 @@
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-09T18:55:00Z"
+  "updatedAt": "2026-12-10T18:41:00Z"
 }
