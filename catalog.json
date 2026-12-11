@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; date unknown), the other leaked Festive Showdowns cards (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso; one every other day from 11 to 18 December, exact dates unknown) and the Makaay and Pizarro Heroes (dates unknown)."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the other leaked Festive Showdowns cards (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; one pair every other day until 18 December, exact dates unknown), the Schick, Wilson and Kluivert Foundations and the Makaay and Pizarro Heroes (dates unknown)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; fecha desconocida), las otras cartas Festive Showdowns filtradas (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso; una cada dos días del 11 al 18 de diciembre, fechas exactas desconocidas) y los Héroes Makaay y Pizarro (fechas desconocidas)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), las otras cartas Festive Showdowns filtradas (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; una pareja cada dos días hasta el 18 de diciembre, fechas exactas desconocidas), los Fundamentos de Schick, Wilson y Kluivert y los Héroes Makaay y Pizarro (fechas desconocidas)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; datum onbekend), de andere gelekte Festive Showdowns-kaarten (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso; om de twee dagen van 11 tot 18 december, precieze data onbekend) en de Heroes Makaay en Pizarro (data onbekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de andere gelekte Festive Showdowns-kaarten (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; om de twee dagen een paar tot 18 december, precieze data onbekend), de Basis-kaarten van Schick, Wilson en Kluivert en de Heroes Makaay en Pizarro (data onbekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; date inconnue), les autres cartes Festive Showdowns qui ont fuité (Vivian, Natan, Diouf, Rovella, Marcos Leonardo, Mayoral, Wesley, Cambiaso ; une tous les deux jours du 11 au 18 décembre, dates précises inconnues) et les HÉROS Makaay et Pizarro (dates inconnues).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), les autres cartes Festive Showdowns qui ont fuité (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso ; une paire tous les deux jours jusqu'au 18 décembre, dates précises inconnues), les Fondations Schick, Wilson et Kluivert et les HÉROS Makaay et Pizarro (dates inconnues).",
   "sbcs": [
     {
       "category": "Permanents",
@@ -492,88 +492,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-potm-pl-oct",
-      "communityVerdict": "oui",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Premier League POTM (October)",
-          "note": "released 13 November; ends 11 December",
-          "reward": "Nicolas Jackson Premier League POTM (85, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "JDM Premier League (octubre)",
-          "note": "publicado el 13 de noviembre; termina el 11 de diciembre",
-          "reward": "Nicolas Jackson JDM Premier League (85, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Premier League POTM (oktober)",
-          "note": "uitgebracht op 13 november; eindigt op 11 december",
-          "reward": "Nicolas Jackson Premier League POTM (85, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM Premier League (octobre)",
-      "note": "sorti le 13 novembre ; fin le 11 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Nicolas Jackson POTM Premier League (85, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 17000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-dunga-icon",
-      "communityVerdict": "non",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Dunga (Icon)",
-          "note": "released 20 November (Thunderstruck); rated 89 per fut.gg and futwiz (other sources: 90 or 91); estimated cost ~455 000 coins",
-          "reward": "Dunga Thunderstruck Icon card (89, CDM, untradeable)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Dunga (Icono)",
-          "note": "publicado el 20 de noviembre (Thunderstruck); valoración 89 según fut.gg y futwiz (otras fuentes: 90 o 91); coste estimado ~455 000 monedas",
-          "reward": "Carta Icono Thunderstruck de Dunga (89, MCD, intransferible)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Dunga (Icoon)",
-          "note": "uitgekomen op 20 november (Thunderstruck); rating 89 volgens fut.gg en futwiz (andere bronnen: 90 of 91); geschatte kosten ~455 000 munten",
-          "reward": "Thunderstruck-Icoonkaart van Dunga (89, CDM, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Dunga (ICÔNE)",
-      "note": "sorti le 20 novembre (Thunderstruck) ; note 89 d'après fut.gg et futwiz (autres sources : 90 ou 91) ; coût estimé ~455 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte ICÔNE Thunderstruck de Dunga (89, MDC, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 89,
-      "rewardMin": 89,
-      "rewardTradeable": false,
-      "target": 420000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-davies-thunderstruck",
       "communityVerdict": "selon",
       "expires": "2026-12-12",
@@ -610,47 +528,6 @@
       "rewardMin": 87,
       "rewardTradeable": false,
       "target": 270000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-dybala-flashback",
-      "communityVerdict": "selon",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Paulo Dybala (Flashback)",
-          "note": "released 20 November (Thunderstruck, wave 1)",
-          "reward": "Paulo Dybala Flashback card (88, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Paulo Dybala (Flashback)",
-          "note": "publicado el 20 de noviembre (Thunderstruck, oleada 1)",
-          "reward": "Carta Flashback de Paulo Dybala (88, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Paulo Dybala (Flashback)",
-          "note": "uitgekomen op 20 november (Thunderstruck, golf 1)",
-          "reward": "Flashback-kaart van Paulo Dybala (88, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Paulo Dybala (Flashback)",
-      "note": "sorti le 20 novembre (Thunderstruck, vague 1)",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Flashback de Paulo Dybala (88, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 375000,
       "type": "score",
       "verify": false
     },
@@ -738,47 +615,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-julian-alvarez-thunderstruck",
-      "communityVerdict": "oui",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Julián Álvarez (Thunderstruck)",
-          "note": "released 27 November; estimated cost ~150 000 coins; rated 88 according to fut.gg",
-          "reward": "Julián Álvarez Thunderstruck card (88, ST, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Julián Álvarez (Thunderstruck)",
-          "note": "publicado el 27 de noviembre; coste estimado ~150 000 monedas; media 88 según fut.gg",
-          "reward": "Carta Thunderstruck de Julián Álvarez (88, DC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Julián Álvarez (Thunderstruck)",
-          "note": "uitgekomen op 27 november; geschatte kosten ~150 000 munten; rating 88 volgens fut.gg",
-          "reward": "Thunderstruck-kaart van Julián Álvarez (88, SP, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Julián Álvarez (Thunderstruck)",
-      "note": "sorti le 27 novembre ; coût estimé ~150 000 crédits ; note 88 selon fut.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de Julián Álvarez (88, BU, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 132000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-potm-laliga-nov",
       "communityVerdict": "selon",
       "expires": "2027-01-01",
@@ -819,122 +655,40 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-al-buraikan-showdown",
-      "communityVerdict": "non",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Firas Al-Buraikan (Showdown)",
-          "note": "released 5 December; tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ahli's result; rated 84 per fut.gg and futfc.gg (85 per another source); ends 11 December per futfc.gg",
-          "reward": "Firas Al-Buraikan Showdown card (84, Al Ahli, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Firas Al-Buraikan (Showdown)",
-          "note": "publicado el 5 de diciembre; ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ahli; media 84 según fut.gg y futfc.gg (85 según otra fuente); termina el 11 de diciembre según futfc.gg",
-          "reward": "Carta Showdown de Firas Al-Buraikan (84, Al Ahli, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Firas Al-Buraikan (Showdown)",
-          "note": "uitgekomen op 5 december; gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ahli; rating 84 volgens fut.gg en futfc.gg (85 volgens een andere bron); eindigt op 11 december volgens futfc.gg",
-          "reward": "Showdown-kaart van Firas Al-Buraikan (84, Al Ahli, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Firas Al-Buraikan (Showdown)",
-      "note": "sorti le 5 décembre ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ahli ; note 84 selon fut.gg et futfc.gg (85 selon une autre source) ; fin le 11 décembre selon futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Showdown de Firas Al-Buraikan (84, Al Ahli, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 84,
-      "rewardTradeable": false,
-      "target": 10000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-bergwijn-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Steven Bergwijn (Showdown)",
-          "note": "released 5 December; tied to the Al Ittihad – Al Ahli match (ROSHN Saudi League), card upgraded depending on Al Ittihad's result; rated 84 per fut.gg and futfc.gg (85 per another source); ends 11 December per futfc.gg",
-          "reward": "Steven Bergwijn Showdown card (84, Al Ittihad, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Steven Bergwijn (Showdown)",
-          "note": "publicado el 5 de diciembre; ligado al partido Al Ittihad – Al Ahli (ROSHN Saudi League), carta mejorada según el resultado de Al Ittihad; media 84 según fut.gg y futfc.gg (85 según otra fuente); termina el 11 de diciembre según futfc.gg",
-          "reward": "Carta Showdown de Steven Bergwijn (84, Al Ittihad, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Steven Bergwijn (Showdown)",
-          "note": "uitgekomen op 5 december; gekoppeld aan de wedstrijd Al Ittihad – Al Ahli (ROSHN Saudi League), kaart wordt geüpgraded afhankelijk van het resultaat van Al Ittihad; rating 84 volgens fut.gg en futfc.gg (85 volgens een andere bron); eindigt op 11 december volgens futfc.gg",
-          "reward": "Showdown-kaart van Steven Bergwijn (84, Al Ittihad, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Steven Bergwijn (Showdown)",
-      "note": "sorti le 5 décembre ; lié au match Al Ittihad – Al Ahli (ROSHN Saudi League), carte améliorée selon le résultat de Al Ittihad ; note 84 selon fut.gg et futfc.gg (85 selon une autre source) ; fin le 11 décembre selon futfc.gg",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Showdown de Steven Bergwijn (84, Al Ittihad, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 84,
-      "rewardTradeable": false,
-      "target": 10000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-campaign-mix-pick",
-      "communityVerdict": "selon",
-      "expires": "2026-12-11",
+      "expires": "2026-12-18",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Campaign Mix Player Pick (1 of 3)",
-          "note": "back on 5 December; the 3 offered cards change every 2 days; ends 11 December (futfc.gg, futmind); minimum rating and tradeability not specified",
-          "reward": "1 player of your choice out of 3 (Destined for Glory, Future Stars, Ultimate Scream or UEFA RTTK)"
+          "note": "new edition released 11 December; score 60 000 (futmind, fut.gg); up to 3 times per day (fut.gg); ends 18 December",
+          "reward": "1 player of your choice out of 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed or Thunderstruck; untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Elección de jugador Campaign Mix (1 de 3)",
-          "note": "de vuelta el 5 de diciembre; las 3 cartas ofrecidas cambian cada 2 días; termina el 11 de diciembre (futfc.gg, futmind); media mínima y transferibilidad no especificadas",
-          "reward": "1 jugador a elegir entre 3 (Destined for Glory, Future Stars, Ultimate Scream o UEFA RTTK)"
+          "note": "nueva edición publicada el 11 de diciembre; puntuación 60 000 (futmind, fut.gg); hasta 3 veces al día (fut.gg); termina el 18 de diciembre",
+          "reward": "1 jugador a elegir entre 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed o Thunderstruck; intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Campaign Mix-spelerkeuze (1 uit 3)",
-          "note": "terug op 5 december; de 3 aangeboden kaarten wisselen elke 2 dagen; eindigt op 11 december (futfc.gg, futmind); minimale rating en verhandelbaarheid niet vermeld",
-          "reward": "1 speler naar keuze uit 3 (Destined for Glory, Future Stars, Ultimate Scream of UEFA RTTK)"
+          "note": "nieuwe editie uitgekomen op 11 december; score 60 000 (futmind, fut.gg); tot 3 keer per dag (fut.gg); eindigt op 18 december",
+          "reward": "1 speler naar keuze uit 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed of Thunderstruck; niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Choix de joueur Campaign Mix (1 parmi 3)",
-      "note": "de retour le 5 décembre ; les 3 cartes proposées changent tous les 2 jours ; fin le 11 décembre (futfc.gg, futmind) ; note minimale et échangeabilité non précisées",
+      "note": "nouvelle édition sortie le 11 décembre ; score 60 000 (futmind, fut.gg) ; jusqu'à 3 fois par jour (fut.gg) ; fin le 18 décembre",
       "permanent": false,
       "repeat": 1,
-      "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream ou UEFA RTTK)",
-      "target": 50000,
+      "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed ou Thunderstruck ; non éch.)",
+      "rewardTradeable": false,
+      "target": 60000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -973,46 +727,6 @@
       "rewardTradeable": false,
       "rewardValue": 30287,
       "target": 5000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-82-totw-1-12-upgrade",
-      "communityVerdict": "non",
-      "expires": "2026-12-11",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "82+ TOTW 1-12 Upgrade",
-          "note": "released 4 December; repeatable without limit; score 15 000 confirmed by fut.gg and futfc.gg; estimated cost ~11 600 to 15 000 coins",
-          "reward": "Pack of 1 TOTW 82+ player (TOTW 1 to 12)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 82+ TOTW 1-12",
-          "note": "publicada el 4 de diciembre; repetible sin límite; puntuación 15 000 confirmada por fut.gg y futfc.gg; coste estimado ~11 600 a 15 000 monedas",
-          "reward": "Sobre de 1 jugador TOTW 82+ (TOTW 1 a 12)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "82+ TOTW 1-12 Upgrade",
-          "note": "uitgekomen op 4 december; onbeperkt herhaalbaar; score 15 000 bevestigd door fut.gg en futfc.gg; geschatte kosten ~11 600 tot 15 000 munten",
-          "reward": "Pakket met 1 TOTW-speler 82+ (TOTW 1 tot 12)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 82+ TOTW 1-12",
-      "note": "sortie le 4 décembre ; refaisable sans limite ; score 15 000 confirmé par fut.gg et futfc.gg ; coût estimé ~11 600 à 15 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 1 joueur TOTW 82+ (TOTW 1 à 12)",
-      "rewardCount": 1,
-      "rewardMin": 82,
-      "target": 15000,
       "type": "score",
       "verify": false
     },
@@ -1667,77 +1381,6 @@
       "verify": true
     },
     {
-      "category": "Défis",
-      "cid": "fc27-pl-barclaysmen-challenge-3",
-      "conds": [
-        {
-          "field": "league",
-          "n": 3,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "club",
-          "n": 5,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "nation",
-          "n": 3,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "n": 3,
-          "op": "min",
-          "q": 1,
-          "t": "qcount"
-        },
-        {
-          "n": 0,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 22,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-11",
-      "formation": "3-4-1-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "PL Barclaysmen Challenge 3",
-          "note": "released 8 December, not repeatable; formation inferred from the positions of a published solution (3 CB, 2 CDM, LM, RM, CAM, 2 ST); best done with club fodder; ends 11 December",
-          "reward": "Small Gold Players Pack (6 Gold players, untradeable)"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío PL Barclaysmen 3",
-          "note": "publicado el 8 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada (3 DFC, 2 MCD, MI, MD, MCO, 2 DC); mejor con jugadores del club; termina el 11 de diciembre",
-          "reward": "Sobre pequeño de jugadores oro (6 jugadores oro, intransferible)"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "PL Barclaysmen-uitdaging 3",
-          "note": "uitgekomen op 8 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing (3 CB, 2 CDM, LM, RM, CAM, 2 SP); best met spelers uit de club; eindigt op 11 december",
-          "reward": "Klein gouden spelerspakket (6 gouden spelers, niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Défi PL Barclaysmen 3",
-      "note": "sorti le 8 décembre, non répétable ; formation déduite des postes d'une solution publiée (3 DC, 2 MDC, MG, MD, MOC, 2 BU) ; à faire avec les joueurs du club ; fin le 11 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack joueurs Or (6 joueurs Or, non éch.)",
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": false
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-rosicky-barclaysmen",
       "communityVerdict": "oui",
@@ -1898,43 +1541,44 @@
       "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-potm-pl-nov",
-      "expectedBy": "2026-12-11",
-      "expires": null,
+      "expires": "2027-01-08",
       "i18n": {
         "en": {
           "category": "Players",
-          "name": "Premier League POTM (November)",
-          "note": "announced: winner not known yet (sources disagree on the nominees); expected around 11 December; score estimated from the October Premier League POTM (17 000)",
-          "reward": "Winner's POTM card (untradeable)"
+          "name": "Premier League POTM (November): Wirtz",
+          "note": "released 11 December, not repeatable; score 70 000 (futmind, futwiz, fodder.gg); estimated cost ~53 500 to 72 400 coins; ends 8 January",
+          "reward": "Florian Wirtz Premier League POTM card (88, CAM, Liverpool, untradeable)"
         },
         "es": {
           "category": "Jugadores",
-          "name": "JDM Premier League (noviembre)",
-          "note": "anunciado: ganador aún desconocido (las fuentes no coinciden sobre los nominados); previsto hacia el 11 de diciembre; puntuación estimada a partir del JDM Premier League de octubre (17 000)",
-          "reward": "Carta JDM del ganador (intransferible)"
+          "name": "JDM Premier League (noviembre): Wirtz",
+          "note": "publicado el 11 de diciembre, no repetible; puntuación 70 000 (futmind, futwiz, fodder.gg); coste estimado ~53 500 a 72 400 monedas; termina el 8 de enero",
+          "reward": "Carta JDM Premier League de Florian Wirtz (88, MCO, Liverpool, intransferible)"
         },
         "nl": {
           "category": "Spelers",
-          "name": "Premier League POTM (november)",
-          "note": "aangekondigd: winnaar nog niet bekend (bronnen zijn het oneens over de genomineerden); verwacht rond 11 december; score geschat op basis van de Premier League POTM van oktober (17 000)",
-          "reward": "POTM-kaart van de winnaar (niet verhandelbaar)"
+          "name": "Premier League POTM (november): Wirtz",
+          "note": "uitgekomen op 11 december, niet herhaalbaar; score 70 000 (futmind, futwiz, fodder.gg); geschatte kosten ~53 500 tot 72 400 munten; eindigt op 8 januari",
+          "reward": "Premier League POTM-kaart van Florian Wirtz (88, CAM, Liverpool, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "POTM Premier League (novembre)",
-      "note": "annoncé : gagnant pas encore connu (les sources divergent sur les nommés) ; sortie attendue vers le 11 décembre ; score estimé d'après la POTM Premier League d'octobre (17 000)",
+      "name": "POTM Premier League (novembre) : Wirtz",
+      "note": "sorti le 11 décembre, non répétable ; score 70 000 (futmind, futwiz, fodder.gg) ; coût estimé ~53 500 à 72 400 crédits ; fin le 8 janvier",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte POTM du gagnant (non éch.)",
+      "reward": "Carte POTM Premier League de Florian Wirtz (88, MOC, Liverpool, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
       "rewardTradeable": false,
-      "target": 17000,
+      "target": 70000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Joueurs",
@@ -2482,87 +2126,344 @@
       "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-havertz-festive-showdown",
-      "expectedBy": "2026-12-12",
-      "expires": null,
+      "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Kai Havertz (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns promo from 11 December at 18:00; expected rating 87; score unknown",
-          "reward": "Kai Havertz Festive Showdown card (87, ST, Arsenal, untradeable)"
+          "note": "released 11 December; rated 86 (not 87 as leaked); score 75 000 (fut.gg, fodder.gg); tied to the Arsenal – Manchester United match of 20 December, card upgraded depending on Arsenal's result; estimated cost ~75 000 to 79 000 coins; ends 20 December per fodder.gg",
+          "reward": "Kai Havertz Festive Showdown card (86, ST, Arsenal)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Kai Havertz (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): promo Festive Showdowns desde el 11 de diciembre a las 18:00; media prevista 87; puntuación desconocida",
-          "reward": "Carta Festive Showdown de Kai Havertz (87, DC, Arsenal, intransferible)"
+          "note": "publicado el 11 de diciembre; media 86 (no 87 como decía la filtración); puntuación 75 000 (fut.gg, fodder.gg); ligado al partido Arsenal – Manchester United del 20 de diciembre, carta mejorada según el resultado del Arsenal; coste estimado ~75 000 a 79 000 monedas; termina el 20 de diciembre según fodder.gg",
+          "reward": "Carta Festive Showdown de Kai Havertz (86, DC, Arsenal)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Kai Havertz (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-promo vanaf 11 december om 18:00; verwachte rating 87; score onbekend",
-          "reward": "Festive Showdown-kaart van Kai Havertz (87, ST, Arsenal, niet verhandelbaar)"
+          "note": "uitgekomen op 11 december; rating 86 (niet 87 zoals gelekt); score 75 000 (fut.gg, fodder.gg); gekoppeld aan de wedstrijd Arsenal – Manchester United van 20 december, kaart wordt geüpgraded afhankelijk van het resultaat van Arsenal; geschatte kosten ~75 000 tot 79 000 munten; eindigt op 20 december volgens fodder.gg",
+          "reward": "Festive Showdown-kaart van Kai Havertz (86, SP, Arsenal)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Kai Havertz (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : promo Festive Showdowns à partir du 11 décembre à 18:00 ; note prévue 87 ; score inconnu",
+      "note": "sorti le 11 décembre ; note 86 (et non 87 comme annoncé par la fuite) ; score 75 000 (fut.gg, fodder.gg) ; lié au match Arsenal – Manchester United du 20 décembre, carte améliorée selon le résultat d'Arsenal ; coût estimé ~75 000 à 79 000 crédits ; fin le 20 décembre d'après fodder.gg",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Festive Showdown de Kai Havertz (87, BU, Arsenal, non éch.)",
+      "reward": "Carte Festive Showdown de Kai Havertz (86, BU, Arsenal)",
       "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "target": 75000,
       "type": "score",
       "verify": true
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-amad-festive-showdown",
-      "expectedBy": "2026-12-12",
-      "expires": null,
+      "expires": "2026-12-20",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Amad (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns promo from 11 December at 18:00; expected rating 87; score unknown",
-          "reward": "Amad Festive Showdown card (87, RM, Manchester United, untradeable)"
+          "note": "released 11 December; rated 86 (not 87 as leaked); score 75 000 (fut.gg, fodder.gg); tied to the Arsenal – Manchester United match of 20 December, card upgraded depending on Manchester United's result; estimated cost ~75 000 to 79 000 coins; ends 20 December per fodder.gg",
+          "reward": "Amad Festive Showdown card (86, RM, Manchester United)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Amad (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): promo Festive Showdowns desde el 11 de diciembre a las 18:00; media prevista 87; puntuación desconocida",
-          "reward": "Carta Festive Showdown de Amad (87, MD, Manchester United, intransferible)"
+          "note": "publicado el 11 de diciembre; media 86 (no 87 como decía la filtración); puntuación 75 000 (fut.gg, fodder.gg); ligado al partido Arsenal – Manchester United del 20 de diciembre, carta mejorada según el resultado del Manchester United; coste estimado ~75 000 a 79 000 monedas; termina el 20 de diciembre según fodder.gg",
+          "reward": "Carta Festive Showdown de Amad (86, MD, Manchester United)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Amad (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-promo vanaf 11 december om 18:00; verwachte rating 87; score onbekend",
-          "reward": "Festive Showdown-kaart van Amad (87, RM, Manchester United, niet verhandelbaar)"
+          "note": "uitgekomen op 11 december; rating 86 (niet 87 zoals gelekt); score 75 000 (fut.gg, fodder.gg); gekoppeld aan de wedstrijd Arsenal – Manchester United van 20 december, kaart wordt geüpgraded afhankelijk van het resultaat van Manchester United; geschatte kosten ~75 000 tot 79 000 munten; eindigt op 20 december volgens fodder.gg",
+          "reward": "Festive Showdown-kaart van Amad (86, RM, Manchester United)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amad (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : promo Festive Showdowns à partir du 11 décembre à 18:00 ; note prévue 87 ; score inconnu",
+      "note": "sorti le 11 décembre ; note 86 (et non 87 comme annoncé par la fuite) ; score 75 000 (fut.gg, fodder.gg) ; lié au match Arsenal – Manchester United du 20 décembre, carte améliorée selon le résultat de Manchester United ; coût estimé ~75 000 à 79 000 crédits ; fin le 20 décembre d'après fodder.gg",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Festive Showdown d'Amad (87, MD, Manchester United, non éch.)",
+      "reward": "Carte Festive Showdown d'Amad (86, MD, Manchester United)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "target": 75000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-alvarado-squad-foundations",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Roberto Alvarado (Squad Foundations)",
+          "note": "released 11 December; score 15 000 (fodder.gg); estimated cost ~14 300 to 16 100 coins; ends 18 December",
+          "reward": "Roberto Alvarado Squad Foundations card (85, RM, Club Guadalajara)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Roberto Alvarado (Squad Foundations)",
+          "note": "publicado el 11 de diciembre; puntuación 15 000 (fodder.gg); coste estimado ~14 300 a 16 100 monedas; termina el 18 de diciembre",
+          "reward": "Carta Squad Foundations de Roberto Alvarado (85, MD, Club Guadalajara)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Roberto Alvarado (Squad Foundations)",
+          "note": "uitgekomen op 11 december; score 15 000 (fodder.gg); geschatte kosten ~14 300 tot 16 100 munten; eindigt op 18 december",
+          "reward": "Squad Foundations-kaart van Roberto Alvarado (85, RM, Club Guadalajara)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Roberto Alvarado (Squad Foundations)",
+      "note": "sorti le 11 décembre ; score 15 000 (fodder.gg) ; coût estimé ~14 300 à 16 100 crédits ; fin le 18 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Roberto Alvarado (85, MD, Club Guadalajara)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "target": 15000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-83-totw-1-13-upgrade",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "83+ TOTW 1-13 Upgrade",
+          "note": "released 11 December; repeatable without limit; score 15 000 (futmind, fodder.gg); estimated cost ~14 300 to 15 000 coins; ends 18 December",
+          "reward": "Pack of 1 TOTW 83+ player (TOTW 1 to 13, untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 83+ TOTW 1-13",
+          "note": "publicada el 11 de diciembre; repetible sin límite; puntuación 15 000 (futmind, fodder.gg); coste estimado ~14 300 a 15 000 monedas; termina el 18 de diciembre",
+          "reward": "Sobre de 1 jugador TOTW 83+ (TOTW 1 a 13, intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "83+ TOTW 1-13 Upgrade",
+          "note": "uitgekomen op 11 december; onbeperkt herhaalbaar; score 15 000 (futmind, fodder.gg); geschatte kosten ~14 300 tot 15 000 munten; eindigt op 18 december",
+          "reward": "Pakket met 1 TOTW-speler 83+ (TOTW 1 tot 13, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 83+ TOTW 1-13",
+      "note": "sortie le 11 décembre ; refaisable sans limite ; score 15 000 (futmind, fodder.gg) ; coût estimé ~14 300 à 15 000 crédits ; fin le 18 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 1 joueur TOTW 83+ (TOTW 1 à 13, non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 83,
+      "rewardTradeable": false,
+      "target": 15000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-campaign-mix-upgrade",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Campaign Mix Upgrade",
+          "note": "released 11 December; score 30 000 (futmind, fodder.gg); up to 5 times per day (fut.gg); estimated cost ~24 500 to 30 000 coins; ends 18 December",
+          "reward": "Pack of 1 Campaign Mix player (DFG, Future Stars, Ultimate Scream excluding Heroes, UEFA RTTK, Hall of FUT Unleashed or Thunderstruck excluding Icons)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora Campaign Mix",
+          "note": "publicada el 11 de diciembre; puntuación 30 000 (futmind, fodder.gg); hasta 5 veces al día (fut.gg); coste estimado ~24 500 a 30 000 monedas; termina el 18 de diciembre",
+          "reward": "Sobre de 1 jugador Campaign Mix (DFG, Future Stars, Ultimate Scream sin Héroes, UEFA RTTK, Hall of FUT Unleashed o Thunderstruck sin Iconos)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Campaign Mix Upgrade",
+          "note": "uitgekomen op 11 december; score 30 000 (futmind, fodder.gg); tot 5 keer per dag (fut.gg); geschatte kosten ~24 500 tot 30 000 munten; eindigt op 18 december",
+          "reward": "Pakket met 1 Campaign Mix-speler (DFG, Future Stars, Ultimate Scream zonder Heroes, UEFA RTTK, Hall of FUT Unleashed of Thunderstruck zonder Iconen)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration Campaign Mix",
+      "note": "sortie le 11 décembre ; score 30 000 (futmind, fodder.gg) ; jusqu'à 5 fois par jour (fut.gg) ; coût estimé ~24 500 à 30 000 crédits ; fin le 18 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 1 joueur Campaign Mix (DFG, Future Stars, Ultimate Scream hors HÉROS, UEFA RTTK, Hall of FUT Unleashed ou Thunderstruck hors ICÔNES)",
+      "target": 30000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-festive-showdown-challenge-1",
+      "conds": [
+        {
+          "field": "club",
+          "n": 4,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 3,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "n": 3,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 18,
+          "op": "min",
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-14",
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Festive Showdown Challenge 1",
+          "note": "released 11 December, not repeatable; formation inferred from the positions of a published solution (fodder.gg: GK, RB, 2 CB, LB, RM, 2 CM, LM, 2 ST); best done with Bronze and Silver club fodder; ends 14 December",
+          "reward": "Small Electrum Players Pack (untradeable)"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío Festive Showdown 1",
+          "note": "publicado el 11 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada (fodder.gg: POR, LD, 2 DFC, LI, MD, 2 MC, MI, 2 DC); mejor con jugadores bronce y plata del club; termina el 14 de diciembre",
+          "reward": "Sobre pequeño de jugadores electrum (intransferible)"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Festive Showdown-uitdaging 1",
+          "note": "uitgekomen op 11 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing (fodder.gg: DM, RB, 2 CB, LB, RM, 2 CM, LM, 2 SP); best met bronzen en zilveren spelers uit de club; eindigt op 14 december",
+          "reward": "Klein electrum-spelerspakket (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Défi Festive Showdown 1",
+      "note": "sorti le 11 décembre, non répétable ; formation déduite des postes d'une solution publiée (fodder.gg : GB, DD, 2 DC, DG, MD, 2 MC, MG, 2 BU) ; à faire avec les Bronze et Argent du club ; fin le 14 décembre",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack joueurs Électrum (non éch.)",
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-vivian-festive-showdown",
+      "expectedBy": "2026-12-14",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Dani Vivian (Festive Showdown)",
+          "note": "announced (leak, not confirmed by EA): next Festive Showdowns pair (Athletic Club – Real Betis), expected around 13 December; leaked rating 87 (Havertz and Amad finally came out at 86); score unknown",
+          "reward": "Dani Vivian Festive Showdown card (CB, Athletic Club)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Dani Vivian (Festive Showdown)",
+          "note": "anunciado (filtración, no confirmada por EA): próxima pareja Festive Showdowns (Athletic Club – Real Betis), prevista hacia el 13 de diciembre; media filtrada 87 (Havertz y Amad salieron finalmente con 86); puntuación desconocida",
+          "reward": "Carta Festive Showdown de Dani Vivian (DFC, Athletic Club)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Dani Vivian (Festive Showdown)",
+          "note": "aangekondigd (lek, niet bevestigd door EA): volgend Festive Showdowns-paar (Athletic Club – Real Betis), verwacht rond 13 december; gelekte rating 87 (Havertz en Amad kwamen uiteindelijk uit op 86); score onbekend",
+          "reward": "Festive Showdown-kaart van Dani Vivian (CB, Athletic Club)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Dani Vivian (Festive Showdown)",
+      "note": "annoncé (fuite, non confirmée par EA) : prochaine paire Festive Showdowns (Athletic Club – Real Betis), sortie attendue vers le 13 décembre ; note 87 selon la fuite (Havertz et Amad sont finalement sortis à 86) ; score inconnu",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Dani Vivian (DC, Athletic Club)",
       "rewardCount": 1,
       "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
+      "rewardMin": 86,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-natan-festive-showdown",
+      "expectedBy": "2026-12-14",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Natan (Festive Showdown)",
+          "note": "announced (leak, not confirmed by EA): next Festive Showdowns pair (Athletic Club – Real Betis), expected around 13 December; leaked rating 87 (Havertz and Amad finally came out at 86); score unknown",
+          "reward": "Natan Festive Showdown card (CB, Real Betis)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Natan (Festive Showdown)",
+          "note": "anunciado (filtración, no confirmada por EA): próxima pareja Festive Showdowns (Athletic Club – Real Betis), prevista hacia el 13 de diciembre; media filtrada 87 (Havertz y Amad salieron finalmente con 86); puntuación desconocida",
+          "reward": "Carta Festive Showdown de Natan (DFC, Real Betis)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Natan (Festive Showdown)",
+          "note": "aangekondigd (lek, niet bevestigd door EA): volgend Festive Showdowns-paar (Athletic Club – Real Betis), verwacht rond 13 december; gelekte rating 87 (Havertz en Amad kwamen uiteindelijk uit op 86); score onbekend",
+          "reward": "Festive Showdown-kaart van Natan (CB, Real Betis)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Natan (Festive Showdown)",
+      "note": "annoncé (fuite, non confirmée par EA) : prochaine paire Festive Showdowns (Athletic Club – Real Betis), sortie attendue vers le 13 décembre ; note 87 selon la fuite (Havertz et Amad sont finalement sortis à 86) ; score inconnu",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Natan (DC, Real Betis)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 86,
       "type": "score",
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-10T18:41:00Z"
+  "updatedAt": "2026-12-11T18:50:00Z"
 }
