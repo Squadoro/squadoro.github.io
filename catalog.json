@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the other leaked Festive Showdowns cards (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; one pair every other day until 18 December, exact dates unknown), the Schick, Wilson and Kluivert Foundations and the Makaay and Pizarro Heroes (dates unknown)."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the other leaked Festive Showdowns cards (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; one pair every other day until 18 December, exact dates unknown) and the Schick, Wilson and Kluivert Foundations (dates unknown)."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), las otras cartas Festive Showdowns filtradas (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; una pareja cada dos días hasta el 18 de diciembre, fechas exactas desconocidas), los Fundamentos de Schick, Wilson y Kluivert y los Héroes Makaay y Pizarro (fechas desconocidas)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), las otras cartas Festive Showdowns filtradas (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; una pareja cada dos días hasta el 18 de diciembre, fechas exactas desconocidas) y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas)."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de andere gelekte Festive Showdowns-kaarten (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; om de twee dagen een paar tot 18 december, precieze data onbekend), de Basis-kaarten van Schick, Wilson en Kluivert en de Heroes Makaay en Pizarro (data onbekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de andere gelekte Festive Showdowns-kaarten (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; om de twee dagen een paar tot 18 december, precieze data onbekend) en de Basis-kaarten van Schick, Wilson en Kluivert (data onbekend)."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), les autres cartes Festive Showdowns qui ont fuité (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso ; une paire tous les deux jours jusqu'au 18 décembre, dates précises inconnues), les Fondations Schick, Wilson et Kluivert et les HÉROS Makaay et Pizarro (dates inconnues).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), les autres cartes Festive Showdowns qui ont fuité (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso ; une paire tous les deux jours jusqu'au 18 décembre, dates précises inconnues) et les Fondations Schick, Wilson et Kluivert (dates inconnues).",
   "sbcs": [
     {
       "category": "Permanents",
@@ -487,47 +487,6 @@
       "rewardMax": 85,
       "rewardMin": 85,
       "target": 14000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-davies-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-12",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Alphonso Davies (Thunderstruck)",
-          "note": "estimated cost ~256 000 to 287 000 coins",
-          "reward": "Alphonso Davies Thunderstruck card (87, LB, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Alphonso Davies (Thunderstruck)",
-          "note": "coste estimado ~256 000 a 287 000 monedas",
-          "reward": "Carta Thunderstruck de Alphonso Davies (87, LI, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Alphonso Davies (Thunderstruck)",
-          "note": "geschatte kosten ~256 000 tot 287 000 munten",
-          "reward": "Thunderstruck-kaart van Alphonso Davies (87, LB, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Alphonso Davies (Thunderstruck)",
-      "note": "coût estimé ~256 000 à 287 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck d'Alphonso Davies (87, DG, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 270000,
       "type": "score",
       "verify": false
     },
@@ -2385,6 +2344,86 @@
       "verify": false
     },
     {
+      "category": "Joueurs",
+      "cid": "fc27-makaay-festive-showdown",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Roy Makaay (Festive Showdown Hero)",
+          "note": "released 12 December, not repeatable; score 100 000 (futwiz, fodder.gg, futmind); rated 88 (leak said 87); tied to the Bayern Munich – Werder Bremen match of 18 December; estimated cost ~97 000 to 131 000 coins; ends 18 December",
+          "reward": "Roy Makaay Festive Showdown Hero card (88, ST, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Roy Makaay (Héroe Festive Showdown)",
+          "note": "publicado el 12 de diciembre, no repetible; puntuación 100 000 (futwiz, fodder.gg, futmind); media 88 (la filtración decía 87); ligado al partido Bayern de Múnich – Werder Bremen del 18 de diciembre; coste estimado ~97 000 a 131 000 monedas; termina el 18 de diciembre",
+          "reward": "Carta Héroe Festive Showdown de Roy Makaay (88, DC, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Roy Makaay (Festive Showdown-Hero)",
+          "note": "uitgekomen op 12 december, niet herhaalbaar; score 100 000 (futwiz, fodder.gg, futmind); rating 88 (lek zei 87); gekoppeld aan de wedstrijd Bayern München – Werder Bremen van 18 december; geschatte kosten ~97 000 tot 131 000 munten; eindigt op 18 december",
+          "reward": "Festive Showdown-Hero-kaart van Roy Makaay (88, SP, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Roy Makaay (HÉROS Festive Showdown)",
+      "note": "sorti le 12 décembre, non répétable ; score 100 000 (futwiz, fodder.gg, futmind) ; note 88 (la fuite annonçait 87) ; lié au match Bayern Munich – Werder Brême du 18 décembre ; coût estimé ~97 000 à 131 000 crédits ; fin le 18 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte HÉROS Festive Showdown de Roy Makaay (88, BU, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "rewardTradeable": false,
+      "target": 100000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-pizarro-festive-showdown",
+      "expires": "2026-12-18",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Claudio Pizarro (Festive Showdown Hero)",
+          "note": "released 12 December, not repeatable; score 100 000 (futwiz, fodder.gg); rated 88 (leak said 86); tied to the Bayern Munich – Werder Bremen match of 18 December; estimated cost ~97 000 to 133 000 coins; ends 18 December",
+          "reward": "Claudio Pizarro Festive Showdown Hero card (88, ST, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Claudio Pizarro (Héroe Festive Showdown)",
+          "note": "publicado el 12 de diciembre, no repetible; puntuación 100 000 (futwiz, fodder.gg); media 88 (la filtración decía 86); ligado al partido Bayern de Múnich – Werder Bremen del 18 de diciembre; coste estimado ~97 000 a 133 000 monedas; termina el 18 de diciembre",
+          "reward": "Carta Héroe Festive Showdown de Claudio Pizarro (88, DC, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Claudio Pizarro (Festive Showdown-Hero)",
+          "note": "uitgekomen op 12 december, niet herhaalbaar; score 100 000 (futwiz, fodder.gg); rating 88 (lek zei 86); gekoppeld aan de wedstrijd Bayern München – Werder Bremen van 18 december; geschatte kosten ~97 000 tot 133 000 munten; eindigt op 18 december",
+          "reward": "Festive Showdown-Hero-kaart van Claudio Pizarro (88, SP, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Claudio Pizarro (HÉROS Festive Showdown)",
+      "note": "sorti le 12 décembre, non répétable ; score 100 000 (futwiz, fodder.gg) ; note 88 (la fuite annonçait 86) ; lié au match Bayern Munich – Werder Brême du 18 décembre ; coût estimé ~97 000 à 133 000 crédits ; fin le 18 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte HÉROS Festive Showdown de Claudio Pizarro (88, BU, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "rewardTradeable": false,
+      "target": 100000,
+      "type": "score",
+      "verify": false
+    },
+    {
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-vivian-festive-showdown",
@@ -2465,5 +2504,5 @@
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-11T18:50:00Z"
+  "updatedAt": "2026-12-12T18:45:00Z"
 }
