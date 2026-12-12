@@ -1,6 +1,44 @@
 {
  "cards": [
   {
+   "name": "Makaay",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Bundesliga",
+   "club": "HÉROS",
+   "stats": [
+    85,
+    91,
+    77,
+    85,
+    31,
+    76
+   ],
+   "wf": 4,
+   "sm": 4,
+   "promo": "Festive Showdown",
+   "added": "2026-12-12"
+  },
+  {
+   "name": "Claudio Pizarro",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pérou",
+   "iso": "pe",
+   "league": "Bundesliga",
+   "club": "HÉROS",
+   "promo": "Festive Showdown",
+   "added": "2026-12-12"
+  },
+  {
    "name": "Abde",
    "ovr": 86,
    "kind": "totw",
@@ -2125,34 +2163,6 @@
    "iso": "fr",
    "league": "Frauen-Bundesliga",
    "club": "VfL Wolfsburg",
-   "promo": "Thunderstruck",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Adam Wharton",
-   "ovr": 87,
-   "kind": "special",
-   "rare": true,
-   "pos": "CM",
-   "alt": [],
-   "nation": "Angleterre",
-   "iso": "gb-eng",
-   "league": "Premier League",
-   "club": "Crystal Palace",
-   "promo": "Thunderstruck",
-   "added": "2026-11-27"
-  },
-  {
-   "name": "Domenico Berardi",
-   "ovr": 87,
-   "kind": "special",
-   "rare": true,
-   "pos": "RW",
-   "alt": [],
-   "nation": "Italie",
-   "iso": "it",
-   "league": "Serie A",
-   "club": "Sassuolo",
    "promo": "Thunderstruck",
    "added": "2026-11-27"
   }

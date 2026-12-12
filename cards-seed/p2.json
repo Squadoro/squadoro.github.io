@@ -1,6 +1,34 @@
 {
  "cards": [
   {
+   "name": "Adam Wharton",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Crystal Palace",
+   "promo": "Thunderstruck",
+   "added": "2026-11-27"
+  },
+  {
+   "name": "Domenico Berardi",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "RW",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "Sassuolo",
+   "promo": "Thunderstruck",
+   "added": "2026-11-27"
+  },
+  {
    "name": "Leroy Sané",
    "ovr": 87,
    "kind": "special",
@@ -2232,32 +2260,6 @@
    "iso": "tr",
    "league": "LaLiga",
    "club": "Real Madrid",
-   "added": "2026-11-11"
-  },
-  {
-   "name": "Mario Hermoso",
-   "ovr": 83,
-   "kind": "totw",
-   "rare": true,
-   "pos": "CB",
-   "alt": [],
-   "nation": "Espagne",
-   "iso": "es",
-   "league": "Serie A",
-   "club": "AS Roma",
-   "added": "2026-11-11"
-  },
-  {
-   "name": "Jair Cunha",
-   "ovr": 82,
-   "kind": "totw",
-   "rare": true,
-   "pos": "CB",
-   "alt": [],
-   "nation": "Brésil",
-   "iso": "br",
-   "league": "Premier League",
-   "club": "Nott'm Forest",
    "added": "2026-11-11"
   }
  ]
