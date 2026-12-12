@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-11T19:22:51Z",
+ "updatedAt": "2026-12-12T19:27:53Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -11060,6 +11060,44 @@
    "league": "ICÔNES",
    "club": "ICÔNES",
    "added": "2026-12-11"
+  },
+  {
+   "name": "Makaay",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Bundesliga",
+   "club": "HÉROS",
+   "stats": [
+    85,
+    91,
+    77,
+    85,
+    31,
+    76
+   ],
+   "wf": 4,
+   "sm": 4,
+   "promo": "Festive Showdown",
+   "added": "2026-12-12"
+  },
+  {
+   "name": "Claudio Pizarro",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pérou",
+   "iso": "pe",
+   "league": "Bundesliga",
+   "club": "HÉROS",
+   "promo": "Festive Showdown",
+   "added": "2026-12-12"
   }
  ]
 }
