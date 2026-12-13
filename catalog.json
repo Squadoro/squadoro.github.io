@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the other leaked Festive Showdowns cards (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; one pair every other day until 18 December, exact dates unknown) and the Schick, Wilson and Kluivert Foundations (dates unknown)."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the Matchday Base Icon Player Pick SBC announced by EA (no details), the other leaked Festive Showdowns cards (Rovella, Diouf, Marcos Leonardo, Mayoral; one pair every other day until 18 December, exact dates unknown), Festive Showdown Challenge 3 and the Schick, Wilson and Kluivert Foundations (dates unknown). Winter Wildcards expected from 18 December."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), las otras cartas Festive Showdowns filtradas (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; una pareja cada dos días hasta el 18 de diciembre, fechas exactas desconocidas) y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas)."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), el SBC Matchday de elección de Icono base anunciado por EA (sin detalles), las otras cartas Festive Showdowns filtradas (Rovella, Diouf, Marcos Leonardo, Mayoral; una pareja cada dos días hasta el 18 de diciembre, fechas exactas desconocidas), el Desafío Festive Showdown 3 y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). Winter Wildcards previsto a partir del 18 de diciembre."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de andere gelekte Festive Showdowns-kaarten (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso; om de twee dagen een paar tot 18 december, precieze data onbekend) en de Basis-kaarten van Schick, Wilson en Kluivert (data onbekend)."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de door EA aangekondigde Matchday basis-Icoonkeuze-SBC (geen details), de andere gelekte Festive Showdowns-kaarten (Rovella, Diouf, Marcos Leonardo, Mayoral; om de twee dagen een paar tot 18 december, precieze data onbekend), Festive Showdown-uitdaging 3 en de Basis-kaarten van Schick, Wilson en Kluivert (data onbekend). Winter Wildcards verwacht vanaf 18 december."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), les autres cartes Festive Showdowns qui ont fuité (Rovella, Diouf, Marcos Leonardo, Mayoral, Wesley, Cambiaso ; une paire tous les deux jours jusqu'au 18 décembre, dates précises inconnues) et les Fondations Schick, Wilson et Kluivert (dates inconnues).",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), le DCE Matchday Choix d'ICÔNE de base annoncé par EA (sans détails), les autres cartes Festive Showdowns qui ont fuité (Rovella, Diouf, Marcos Leonardo, Mayoral ; une paire tous les deux jours jusqu'au 18 décembre, dates précises inconnues), le Défi Festive Showdown 3 et les Fondations Schick, Wilson et Kluivert (dates inconnues). Winter Wildcards attendu à partir du 18 décembre.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -492,47 +492,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-joao-felix-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "João Félix (Thunderstruck)",
-          "note": "released 22 November; item score 250 000; ends around 13 December",
-          "reward": "João Félix Thunderstruck card (87, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "João Félix (Thunderstruck)",
-          "note": "publicado el 22 de noviembre; puntuación de objetos 250 000; termina hacia el 13 de diciembre",
-          "reward": "Carta Thunderstruck de João Félix (87, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "João Félix (Thunderstruck)",
-          "note": "uitgekomen op 22 november; itemscore 250 000; eindigt rond 13 december",
-          "reward": "Thunderstruck-kaart van João Félix (87, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "João Félix (Thunderstruck)",
-      "note": "sorti le 22 novembre ; score d'objet 250 000 ; fin vers le 13 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Thunderstruck de João Félix (87, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 87,
-      "rewardTradeable": false,
-      "target": 250000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-potm-ligue1-oct",
       "communityVerdict": "selon",
       "expires": "2026-12-22",
@@ -688,216 +647,6 @@
       "target": 5000,
       "type": "score",
       "verify": false
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-pepe-desailly-icon-pick",
-      "communityVerdict": "selon",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Pepe or Desailly Icon Pick: 45 OVR Challenge 1",
-          "note": "challenge 1 of 5 (500 000 in total); Full set: 1 Base Icon of your choice, Pepe or Desailly (untradeable); per-challenge reward to be confirmed",
-          "reward": "Large Gold Pack (tradeable)",
-          "set": "Pepe or Desailly Icon Pick"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Elección de Icono Pepe o Desailly: Desafío 45 OVR 1",
-          "note": "desafío 1 de 5 (500 000 en total); Set completo: 1 Icono base a elegir, Pepe o Desailly (intransferible); recompensa por desafío por confirmar",
-          "reward": "Sobre oro grande (transferible)",
-          "set": "Elección de Icono Pepe o Desailly"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Pepe of Desailly Icon Pick: 45 OVR-uitdaging 1",
-          "note": "uitdaging 1 van 5 (500 000 in totaal); Volledige set: 1 basis-Icoon naar keuze, Pepe of Desailly (niet verhandelbaar); beloning per uitdaging te bevestigen",
-          "reward": "Groot goud pakket (verhandelbaar)",
-          "set": "Pepe of Desailly Icon Pick"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix d'ICÔNE Pepe ou Desailly : Défi 45 OVR 1",
-      "note": "défi 1 sur 5 (500 000 au total) ; Set complet : 1 ICÔNE de base au choix, Pepe ou Desailly (non éch.) ; récompense par défi à confirmer",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Choix d'ICÔNE Pepe ou Desailly",
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-pepe-desailly-icon-pick-2",
-      "communityVerdict": "selon",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Pepe or Desailly Icon Pick: 45 OVR Challenge 2",
-          "note": "challenge 2 of 5 (500 000 in total); Full set: 1 Base Icon of your choice, Pepe or Desailly (untradeable); per-challenge reward to be confirmed",
-          "reward": "Large Gold Pack (tradeable)",
-          "set": "Pepe or Desailly Icon Pick"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Elección de Icono Pepe o Desailly: Desafío 45 OVR 2",
-          "note": "desafío 2 de 5 (500 000 en total); Set completo: 1 Icono base a elegir, Pepe o Desailly (intransferible); recompensa por desafío por confirmar",
-          "reward": "Sobre oro grande (transferible)",
-          "set": "Elección de Icono Pepe o Desailly"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Pepe of Desailly Icon Pick: 45 OVR-uitdaging 2",
-          "note": "uitdaging 2 van 5 (500 000 in totaal); Volledige set: 1 basis-Icoon naar keuze, Pepe of Desailly (niet verhandelbaar); beloning per uitdaging te bevestigen",
-          "reward": "Groot goud pakket (verhandelbaar)",
-          "set": "Pepe of Desailly Icon Pick"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix d'ICÔNE Pepe ou Desailly : Défi 45 OVR 2",
-      "note": "défi 2 sur 5 (500 000 au total) ; Set complet : 1 ICÔNE de base au choix, Pepe ou Desailly (non éch.) ; récompense par défi à confirmer",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Choix d'ICÔNE Pepe ou Desailly",
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-pepe-desailly-icon-pick-3",
-      "communityVerdict": "selon",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Pepe or Desailly Icon Pick: 45 OVR Challenge 3",
-          "note": "challenge 3 of 5 (500 000 in total); Full set: 1 Base Icon of your choice, Pepe or Desailly (untradeable); per-challenge reward to be confirmed",
-          "reward": "Large Gold Pack (tradeable)",
-          "set": "Pepe or Desailly Icon Pick"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Elección de Icono Pepe o Desailly: Desafío 45 OVR 3",
-          "note": "desafío 3 de 5 (500 000 en total); Set completo: 1 Icono base a elegir, Pepe o Desailly (intransferible); recompensa por desafío por confirmar",
-          "reward": "Sobre oro grande (transferible)",
-          "set": "Elección de Icono Pepe o Desailly"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Pepe of Desailly Icon Pick: 45 OVR-uitdaging 3",
-          "note": "uitdaging 3 van 5 (500 000 in totaal); Volledige set: 1 basis-Icoon naar keuze, Pepe of Desailly (niet verhandelbaar); beloning per uitdaging te bevestigen",
-          "reward": "Groot goud pakket (verhandelbaar)",
-          "set": "Pepe of Desailly Icon Pick"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix d'ICÔNE Pepe ou Desailly : Défi 45 OVR 3",
-      "note": "défi 3 sur 5 (500 000 au total) ; Set complet : 1 ICÔNE de base au choix, Pepe ou Desailly (non éch.) ; récompense par défi à confirmer",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Choix d'ICÔNE Pepe ou Desailly",
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-pepe-desailly-icon-pick-4",
-      "communityVerdict": "selon",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Pepe or Desailly Icon Pick: 45 OVR Challenge 4",
-          "note": "challenge 4 of 5 (500 000 in total); Full set: 1 Base Icon of your choice, Pepe or Desailly (untradeable); per-challenge reward to be confirmed",
-          "reward": "Large Gold Pack (tradeable)",
-          "set": "Pepe or Desailly Icon Pick"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Elección de Icono Pepe o Desailly: Desafío 45 OVR 4",
-          "note": "desafío 4 de 5 (500 000 en total); Set completo: 1 Icono base a elegir, Pepe o Desailly (intransferible); recompensa por desafío por confirmar",
-          "reward": "Sobre oro grande (transferible)",
-          "set": "Elección de Icono Pepe o Desailly"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Pepe of Desailly Icon Pick: 45 OVR-uitdaging 4",
-          "note": "uitdaging 4 van 5 (500 000 in totaal); Volledige set: 1 basis-Icoon naar keuze, Pepe of Desailly (niet verhandelbaar); beloning per uitdaging te bevestigen",
-          "reward": "Groot goud pakket (verhandelbaar)",
-          "set": "Pepe of Desailly Icon Pick"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix d'ICÔNE Pepe ou Desailly : Défi 45 OVR 4",
-      "note": "défi 4 sur 5 (500 000 au total) ; Set complet : 1 ICÔNE de base au choix, Pepe ou Desailly (non éch.) ; récompense par défi à confirmer",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Choix d'ICÔNE Pepe ou Desailly",
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-pepe-desailly-icon-pick-5",
-      "communityVerdict": "selon",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Pepe or Desailly Icon Pick: 45 OVR Challenge 5",
-          "note": "challenge 5 of 5 (500 000 in total); Full set: 1 Base Icon of your choice, Pepe or Desailly (untradeable); per-challenge reward to be confirmed",
-          "reward": "Large Gold Pack (tradeable)",
-          "set": "Pepe or Desailly Icon Pick"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Elección de Icono Pepe o Desailly: Desafío 45 OVR 5",
-          "note": "desafío 5 de 5 (500 000 en total); Set completo: 1 Icono base a elegir, Pepe o Desailly (intransferible); recompensa por desafío por confirmar",
-          "reward": "Sobre oro grande (transferible)",
-          "set": "Elección de Icono Pepe o Desailly"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Pepe of Desailly Icon Pick: 45 OVR-uitdaging 5",
-          "note": "uitdaging 5 van 5 (500 000 in totaal); Volledige set: 1 basis-Icoon naar keuze, Pepe of Desailly (niet verhandelbaar); beloning per uitdaging te bevestigen",
-          "reward": "Groot goud pakket (verhandelbaar)",
-          "set": "Pepe of Desailly Icon Pick"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix d'ICÔNE Pepe ou Desailly : Défi 45 OVR 5",
-      "note": "défi 5 sur 5 (500 000 au total) ; Set complet : 1 ICÔNE de base au choix, Pepe ou Desailly (non éch.) ; récompense par défi à confirmer",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Choix d'ICÔNE Pepe ou Desailly",
-      "target": 100000,
-      "type": "score",
-      "verify": true
     },
     {
       "category": "ICÔNES",
@@ -1341,46 +1090,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-rosicky-barclaysmen",
-      "communityVerdict": "oui",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Tomáš Rosický (PL Barclaysmen Hero)",
-          "note": "released 6 December; single challenge, score 45 000 (futmind, fut.gg); estimated cost ~33 000 to 37 000 coins; ends 13 December",
-          "reward": "Tomáš Rosický PL Barclaysmen Hero card (89, CAM)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Tomáš Rosický (Héroe PL Barclaysmen)",
-          "note": "publicado el 6 de diciembre; un solo desafío, puntuación 45 000 (futmind, fut.gg); coste estimado ~33 000 a 37 000 monedas; termina el 13 de diciembre",
-          "reward": "Carta Héroe PL Barclaysmen de Tomáš Rosický (89, MCO)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Tomáš Rosický (PL Barclaysmen-Hero)",
-          "note": "uitgekomen op 6 december; één uitdaging, score 45 000 (futmind, fut.gg); geschatte kosten ~33 000 tot 37 000 munten; eindigt op 13 december",
-          "reward": "PL Barclaysmen-Hero-kaart van Tomáš Rosický (89, CAM)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Tomáš Rosický (HÉROS PL Barclaysmen)",
-      "note": "sorti le 6 décembre ; un seul défi, score 45 000 (futmind, fut.gg) ; coût estimé ~33 000 à 37 000 crédits ; fin le 13 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte HÉROS PL Barclaysmen de Tomáš Rosický (89, MOC)",
-      "rewardCount": 1,
-      "rewardMax": 89,
-      "rewardMin": 89,
-      "target": 45000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-potm-ligaf-nov",
       "expires": "2027-01-05",
       "i18n": {
@@ -1702,86 +1411,6 @@
       "rewardMin": 86,
       "rewardTradeable": false,
       "target": 40000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-lira-showdown",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Erik Lira (Showdown)",
-          "note": "released 9 December, not repeatable; tied to the Liga BBVA MX final Cruz Azul – Guadalajara (10 and 13 December), card upgraded if Cruz Azul win on aggregate; estimated cost ~16 000 to 19 000 coins; ends 13 December",
-          "reward": "Erik Lira Showdown card (85, CDM, Cruz Azul, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Erik Lira (Showdown)",
-          "note": "publicado el 9 de diciembre, no repetible; ligado a la final de la Liga BBVA MX Cruz Azul – Guadalajara (10 y 13 de diciembre), carta mejorada si Cruz Azul gana en el global; coste estimado ~16 000 a 19 000 monedas; termina el 13 de diciembre",
-          "reward": "Carta Showdown de Erik Lira (85, MCD, Cruz Azul, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Erik Lira (Showdown)",
-          "note": "uitgekomen op 9 december, niet herhaalbaar; gekoppeld aan de finale van de Liga BBVA MX Cruz Azul – Guadalajara (10 en 13 december), kaart wordt geüpgraded als Cruz Azul over twee wedstrijden wint; geschatte kosten ~16 000 tot 19 000 munten; eindigt op 13 december",
-          "reward": "Showdown-kaart van Erik Lira (85, CDM, Cruz Azul, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Erik Lira (Showdown)",
-      "note": "sorti le 9 décembre, non répétable ; lié à la finale de Liga BBVA MX Cruz Azul – Guadalajara (10 et 13 décembre), carte améliorée si Cruz Azul gagne sur l'ensemble des deux matchs ; coût estimé ~16 000 à 19 000 crédits ; fin le 13 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Showdown d'Erik Lira (85, MDC, Cruz Azul, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 20000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-gutierrez-showdown",
-      "expires": "2026-12-13",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Brian Gutiérrez (Showdown)",
-          "note": "released 9 December, not repeatable; tied to the Liga BBVA MX final Cruz Azul – Guadalajara (10 and 13 December), card upgraded if Guadalajara win on aggregate; estimated cost ~16 000 to 19 000 coins; ends 13 December",
-          "reward": "Brian Gutiérrez Showdown card (85, CAM, Club Guadalajara, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Brian Gutiérrez (Showdown)",
-          "note": "publicado el 9 de diciembre, no repetible; ligado a la final de la Liga BBVA MX Cruz Azul – Guadalajara (10 y 13 de diciembre), carta mejorada si Guadalajara gana en el global; coste estimado ~16 000 a 19 000 monedas; termina el 13 de diciembre",
-          "reward": "Carta Showdown de Brian Gutiérrez (85, MCO, Club Guadalajara, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Brian Gutiérrez (Showdown)",
-          "note": "uitgekomen op 9 december, niet herhaalbaar; gekoppeld aan de finale van de Liga BBVA MX Cruz Azul – Guadalajara (10 en 13 december), kaart wordt geüpgraded als Guadalajara over twee wedstrijden wint; geschatte kosten ~16 000 tot 19 000 munten; eindigt op 13 december",
-          "reward": "Showdown-kaart van Brian Gutiérrez (85, CAM, Club Guadalajara, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Brian Gutiérrez (Showdown)",
-      "note": "sorti le 9 décembre, non répétable ; lié à la finale de Liga BBVA MX Cruz Azul – Guadalajara (10 et 13 décembre), carte améliorée si Guadalajara gagne sur l'ensemble des deux matchs ; coût estimé ~16 000 à 19 000 crédits ; fin le 13 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Showdown de Brian Gutiérrez (85, MOC, Club Guadalajara, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 20000,
       "type": "score",
       "verify": false
     },
@@ -2424,28 +2053,178 @@
       "verify": false
     },
     {
+      "category": "Joueurs",
+      "cid": "fc27-cambiaso-festive-showdown",
+      "expires": "2026-12-19",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Andrea Cambiaso (Festive Showdown)",
+          "note": "released 13 December, not repeatable; score 55 000 (futwiz, fut.gg); tied to the AS Roma – Juventus match of 19 December: +2 OVR if Juventus win, +1 if draw; estimated cost ~55 000 to 57 000 coins; ends 19 December at 18:00",
+          "reward": "Andrea Cambiaso Festive Showdown card (85, Juventus, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Andrea Cambiaso (Festive Showdown)",
+          "note": "publicado el 13 de diciembre, no repetible; puntuación 55 000 (futwiz, fut.gg); ligado al partido AS Roma – Juventus del 19 de diciembre: +2 OVR si gana la Juventus, +1 si empatan; coste estimado ~55 000 a 57 000 monedas; termina el 19 de diciembre a las 18:00",
+          "reward": "Carta Festive Showdown de Andrea Cambiaso (85, Juventus, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Andrea Cambiaso (Festive Showdown)",
+          "note": "uitgekomen op 13 december, niet herhaalbaar; score 55 000 (futwiz, fut.gg); gekoppeld aan de wedstrijd AS Roma – Juventus van 19 december: +2 OVR als Juventus wint, +1 bij gelijkspel; geschatte kosten ~55 000 tot 57 000 munten; eindigt op 19 december om 18:00",
+          "reward": "Festive Showdown-kaart van Andrea Cambiaso (85, Juventus, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Andrea Cambiaso (Festive Showdown)",
+      "note": "sorti le 13 décembre, non répétable ; score 55 000 (futwiz, fut.gg) ; lié au match AS Roma – Juventus du 19 décembre : +2 OVR si la Juventus gagne, +1 en cas de nul ; coût estimé ~55 000 à 57 000 crédits ; fin le 19 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown d'Andrea Cambiaso (85, Juventus, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 55000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-wesley-festive-showdown",
+      "expires": "2026-12-19",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Wesley (Festive Showdown)",
+          "note": "released 13 December, not repeatable; score 55 000 (futwiz, fut.gg); tied to the AS Roma – Juventus match of 19 December: +2 OVR if AS Roma win, +1 if draw; estimated cost ~55 000 to 57 000 coins; ends 19 December at 18:00",
+          "reward": "Wesley Festive Showdown card (85, AS Roma, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Wesley (Festive Showdown)",
+          "note": "publicado el 13 de diciembre, no repetible; puntuación 55 000 (futwiz, fut.gg); ligado al partido AS Roma – Juventus del 19 de diciembre: +2 OVR si gana el AS Roma, +1 si empatan; coste estimado ~55 000 a 57 000 monedas; termina el 19 de diciembre a las 18:00",
+          "reward": "Carta Festive Showdown de Wesley (85, AS Roma, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Wesley (Festive Showdown)",
+          "note": "uitgekomen op 13 december, niet herhaalbaar; score 55 000 (futwiz, fut.gg); gekoppeld aan de wedstrijd AS Roma – Juventus van 19 december: +2 OVR als AS Roma wint, +1 bij gelijkspel; geschatte kosten ~55 000 tot 57 000 munten; eindigt op 19 december om 18:00",
+          "reward": "Festive Showdown-kaart van Wesley (85, AS Roma, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Wesley (Festive Showdown)",
+      "note": "sorti le 13 décembre, non répétable ; score 55 000 (futwiz, fut.gg) ; lié au match AS Roma – Juventus du 19 décembre : +2 OVR si l'AS Roma gagne, +1 en cas de nul ; coût estimé ~55 000 à 57 000 crédits ; fin le 19 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Wesley (85, AS Roma, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 55000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-festive-showdown-challenge-2",
+      "conds": [
+        {
+          "n": 14,
+          "op": "min",
+          "t": "chem"
+        },
+        {
+          "field": "league",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 2,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "field": "nation",
+          "n": 6,
+          "op": "max",
+          "t": "distinct"
+        },
+        {
+          "n": 5,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-16",
+      "formation": "4-3-3 (2)",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Festive Showdown Challenge 2",
+          "note": "released 13 December, not repeatable; formation, players and requirements per futwiz; the '11+ Bronze' requirement is read as minimum Bronze quality; best done with Bronze and Silver club fodder; ends 16 December at 18:00",
+          "reward": "Small Mixed Players Pack"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío Festive Showdown 2",
+          "note": "publicado el 13 de diciembre, no repetible; formación, jugadores y requisitos según futwiz; el requisito '11+ bronce' se interpreta como calidad mínima bronce; mejor con jugadores bronce y plata del club; termina el 16 de diciembre a las 18:00",
+          "reward": "Sobre pequeño de jugadores mixtos"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Festive Showdown-uitdaging 2",
+          "note": "uitgekomen op 13 december, niet herhaalbaar; formatie, spelers en eisen volgens futwiz; de eis '11+ brons' wordt gelezen als minimaal bronzen kwaliteit; best met bronzen en zilveren spelers uit de club; eindigt op 16 december om 18:00",
+          "reward": "Klein gemengd spelerspakket"
+        }
+      },
+      "name": "Défi Festive Showdown 2",
+      "note": "sorti le 13 décembre, non répétable ; formation, joueurs et conditions d'après futwiz ; la condition « 11+ Bronze » est lue comme qualité Bronze minimum ; à faire avec les Bronze et Argent du club ; fin le 16 décembre à 18:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack joueurs mixte",
+      "type": "classic",
+      "verify": true
+    },
+    {
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-vivian-festive-showdown",
-      "expectedBy": "2026-12-14",
+      "expectedBy": "2026-12-16",
       "expires": null,
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): next Festive Showdowns pair (Athletic Club – Real Betis), expected around 13 December; leaked rating 87 (Havertz and Amad finally came out at 86); score unknown",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis, expected around 15 December (Cambiaso and Wesley came out on 13 December); leaked rating 87 (released cards are 85 to 86); score unknown",
           "reward": "Dani Vivian Festive Showdown card (CB, Athletic Club)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): próxima pareja Festive Showdowns (Athletic Club – Real Betis), prevista hacia el 13 de diciembre; media filtrada 87 (Havertz y Amad salieron finalmente con 86); puntuación desconocida",
+          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis, prevista hacia el 15 de diciembre (Cambiaso y Wesley salieron el 13 de diciembre); media filtrada 87 (las cartas publicadas tienen 85 a 86); puntuación desconocida",
           "reward": "Carta Festive Showdown de Dani Vivian (DFC, Athletic Club)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): volgend Festive Showdowns-paar (Athletic Club – Real Betis), verwacht rond 13 december; gelekte rating 87 (Havertz en Amad kwamen uiteindelijk uit op 86); score onbekend",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis, verwacht rond 15 december (Cambiaso en Wesley kwamen uit op 13 december); gelekte rating 87 (uitgebrachte kaarten zijn 85 tot 86); score onbekend",
           "reward": "Festive Showdown-kaart van Dani Vivian (CB, Athletic Club)"
         }
       },
@@ -2453,13 +2232,13 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Dani Vivian (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : prochaine paire Festive Showdowns (Athletic Club – Real Betis), sortie attendue vers le 13 décembre ; note 87 selon la fuite (Havertz et Amad sont finalement sortis à 86) ; score inconnu",
+      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis, attendue vers le 15 décembre (Cambiaso et Wesley sont sortis le 13) ; note 87 selon la fuite (les cartes sorties font 85 à 86) ; score inconnu",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Festive Showdown de Dani Vivian (DC, Athletic Club)",
       "rewardCount": 1,
       "rewardMax": 87,
-      "rewardMin": 86,
+      "rewardMin": 85,
       "type": "score",
       "verify": true
     },
@@ -2467,25 +2246,25 @@
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-natan-festive-showdown",
-      "expectedBy": "2026-12-14",
+      "expectedBy": "2026-12-16",
       "expires": null,
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Natan (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): next Festive Showdowns pair (Athletic Club – Real Betis), expected around 13 December; leaked rating 87 (Havertz and Amad finally came out at 86); score unknown",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis, expected around 15 December (Cambiaso and Wesley came out on 13 December); leaked rating 87 (released cards are 85 to 86); score unknown",
           "reward": "Natan Festive Showdown card (CB, Real Betis)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Natan (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): próxima pareja Festive Showdowns (Athletic Club – Real Betis), prevista hacia el 13 de diciembre; media filtrada 87 (Havertz y Amad salieron finalmente con 86); puntuación desconocida",
+          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis, prevista hacia el 15 de diciembre (Cambiaso y Wesley salieron el 13 de diciembre); media filtrada 87 (las cartas publicadas tienen 85 a 86); puntuación desconocida",
           "reward": "Carta Festive Showdown de Natan (DFC, Real Betis)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Natan (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): volgend Festive Showdowns-paar (Athletic Club – Real Betis), verwacht rond 13 december; gelekte rating 87 (Havertz en Amad kwamen uiteindelijk uit op 86); score onbekend",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis, verwacht rond 15 december (Cambiaso en Wesley kwamen uit op 13 december); gelekte rating 87 (uitgebrachte kaarten zijn 85 tot 86); score onbekend",
           "reward": "Festive Showdown-kaart van Natan (CB, Real Betis)"
         }
       },
@@ -2493,16 +2272,16 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Natan (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : prochaine paire Festive Showdowns (Athletic Club – Real Betis), sortie attendue vers le 13 décembre ; note 87 selon la fuite (Havertz et Amad sont finalement sortis à 86) ; score inconnu",
+      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis, attendue vers le 15 décembre (Cambiaso et Wesley sont sortis le 13) ; note 87 selon la fuite (les cartes sorties font 85 à 86) ; score inconnu",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Festive Showdown de Natan (DC, Real Betis)",
       "rewardCount": 1,
       "rewardMax": 87,
-      "rewardMin": 86,
+      "rewardMin": 85,
       "type": "score",
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-12T18:45:00Z"
+  "updatedAt": "2026-12-13T18:45:00Z"
 }
