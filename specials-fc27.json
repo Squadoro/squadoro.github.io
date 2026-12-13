@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-12T19:27:53Z",
+ "updatedAt": "2026-12-13T19:28:21Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -45,7 +45,8 @@
   "FC Pro Live équipe 1",
   "FC Pro Live équipe 2 (sans Gomis)",
   "Ones to Watch (sans Rodrigo Mora et Ferran Torres)",
-  "Hall of FUT (base)"
+  "Hall of FUT (base)",
+  "TOTW 13"
  ],
  "cards": [
   {
@@ -11098,6 +11099,103 @@
    "club": "HÉROS",
    "promo": "Festive Showdown",
    "added": "2026-12-12"
+  },
+  {
+   "name": "Andrea Cambiaso",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "RB",
+    "RM",
+    "LM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "Juventus",
+   "stats": [
+    87,
+    77,
+    83,
+    87,
+    83,
+    77
+   ],
+   "wf": 4,
+   "sm": 3,
+   "promo": "Festive Showdown",
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Wesley",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "RB",
+    "RM",
+    "LM"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Serie A",
+   "club": "AS Roma",
+   "stats": [
+    91,
+    68,
+    80,
+    85,
+    82,
+    82
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "Festive Showdown",
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Cesc Fàbregas",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM",
+    "CAM",
+    "ST"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "stats": [
+    84,
+    80,
+    91,
+    84,
+    68,
+    72
+   ],
+   "wf": 4,
+   "sm": 4,
+   "promo": "PL Barclaysmen",
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Cesc Fàbregas",
+   "ovr": 88,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Premier League",
+   "club": "HÉROS",
+   "added": "2026-12-13"
   }
  ]
 }
