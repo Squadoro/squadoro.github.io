@@ -1,6 +1,62 @@
 {
  "cards": [
   {
+   "name": "Abdukodir Khusanov",
+   "ovr": 89,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Ouzbékistan",
+   "iso": "uz",
+   "league": "Premier League",
+   "club": "Manchester City",
+   "promo": "Thunderstruck",
+   "added": "2026-11-27"
+  },
+  {
+   "name": "Álvaro Carreras",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "promo": "Thunderstruck",
+   "added": "2026-11-27"
+  },
+  {
+   "name": "Malik Tillman",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "Bundesliga",
+   "club": "Leverkusen",
+   "promo": "Thunderstruck",
+   "added": "2026-11-27"
+  },
+  {
+   "name": "Kessya Bussy",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Frauen-Bundesliga",
+   "club": "VfL Wolfsburg",
+   "promo": "Thunderstruck",
+   "added": "2026-11-27"
+  },
+  {
    "name": "Adam Wharton",
    "ovr": 87,
    "kind": "special",
@@ -2195,72 +2251,6 @@
    "sm": 4,
    "promo": "Star Performer",
    "added": "2026-11-12"
-  },
-  {
-   "name": "Ainhoa Marín",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "RW",
-   "alt": [
-    "RM",
-    "ST"
-   ],
-   "nation": "Espagne",
-   "iso": "es",
-   "league": "Liga F",
-   "club": "Real Sociedad",
-   "stats": [
-    91,
-    80,
-    78,
-    88,
-    44,
-    70
-   ],
-   "wf": 3,
-   "sm": 3,
-   "promo": "POTM",
-   "added": "2026-11-12"
-  },
-  {
-   "name": "Khadija Shaw",
-   "ovr": 91,
-   "kind": "totw",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Jamaïque",
-   "iso": "jm",
-   "league": "Barclays WSL",
-   "club": "Manchester City",
-   "added": "2026-11-11"
-  },
-  {
-   "name": "Florian Wirtz",
-   "ovr": 87,
-   "kind": "totw",
-   "rare": true,
-   "pos": "CAM",
-   "alt": [],
-   "nation": "Allemagne",
-   "iso": "de",
-   "league": "Premier League",
-   "club": "Liverpool",
-   "added": "2026-11-11"
-  },
-  {
-   "name": "Arda Güler",
-   "ovr": 84,
-   "kind": "totw",
-   "rare": true,
-   "pos": "RM",
-   "alt": [],
-   "nation": "Turquie",
-   "iso": "tr",
-   "league": "LaLiga",
-   "club": "Real Madrid",
-   "added": "2026-11-11"
   }
  ]
 }

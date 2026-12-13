@@ -1,6 +1,72 @@
 {
  "cards": [
   {
+   "name": "Ainhoa Marín",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "RM",
+    "ST"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "Real Sociedad",
+   "stats": [
+    91,
+    80,
+    78,
+    88,
+    44,
+    70
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "POTM",
+   "added": "2026-11-12"
+  },
+  {
+   "name": "Khadija Shaw",
+   "ovr": 91,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Jamaïque",
+   "iso": "jm",
+   "league": "Barclays WSL",
+   "club": "Manchester City",
+   "added": "2026-11-11"
+  },
+  {
+   "name": "Florian Wirtz",
+   "ovr": 87,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Premier League",
+   "club": "Liverpool",
+   "added": "2026-11-11"
+  },
+  {
+   "name": "Arda Güler",
+   "ovr": 84,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RM",
+   "alt": [],
+   "nation": "Turquie",
+   "iso": "tr",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "added": "2026-11-11"
+  },
+  {
    "name": "Mario Hermoso",
    "ovr": 83,
    "kind": "totw",
