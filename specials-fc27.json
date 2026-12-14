@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-13T19:28:21Z",
+ "updatedAt": "2026-12-14T19:23:19Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -11196,6 +11196,86 @@
    "league": "Premier League",
    "club": "HÉROS",
    "added": "2026-12-13"
+  },
+  {
+   "name": "Marcos Leonardo",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Eredivisie",
+   "club": "Ajax",
+   "stats": [
+    86,
+    86,
+    75,
+    84,
+    33,
+    75
+   ],
+   "playstyles": [
+    "Gamechanger+",
+    "Incisive Pass",
+    "Low Driven Shot",
+    "Precision Header",
+    "Tiki Taka"
+   ],
+   "promo": "Festive Showdown",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Borja Mayoral",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "Getafe CF",
+   "promo": "Festive Showdown",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Justin Kluivert",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Premier League",
+   "club": "AFC Bournemouth",
+   "wf": 4,
+   "sm": 4,
+   "playstyles": [
+    "Rapid+",
+    "Low Driven Shot",
+    "Incisive Pass",
+    "Tiki Taka",
+    "First Touch"
+   ],
+   "promo": "Player Moments",
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Patrik Schick",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Tchéquie",
+   "iso": "cz",
+   "league": "Bundesliga",
+   "club": "Leverkusen",
+   "promo": "Player Moments",
+   "added": "2026-12-14"
   }
  ]
 }
