@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the Matchday Base Icon Player Pick SBC announced by EA (no details), the other leaked Festive Showdowns cards (Rovella, Diouf, Marcos Leonardo, Mayoral; one pair every other day until 18 December, exact dates unknown), Festive Showdown Challenge 3 and the Schick, Wilson and Kluivert Foundations (dates unknown). Winter Wildcards expected from 18 December."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the Matchday Base Icon Player Pick SBC announced by EA (no details), the Festive Showdowns pair Rovella – Diouf (Inter – Lazio, match of 22 December; release date unknown), Festive Showdown Challenge 3 and the Schick, Wilson and Kluivert Foundations (dates unknown). Winter Wildcards expected from 18 December."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), el SBC Matchday de elección de Icono base anunciado por EA (sin detalles), las otras cartas Festive Showdowns filtradas (Rovella, Diouf, Marcos Leonardo, Mayoral; una pareja cada dos días hasta el 18 de diciembre, fechas exactas desconocidas), el Desafío Festive Showdown 3 y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). Winter Wildcards previsto a partir del 18 de diciembre."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), el SBC Matchday de elección de Icono base anunciado por EA (sin detalles), la pareja Festive Showdowns Rovella – Diouf (Inter – Lazio, partido del 22 de diciembre; fecha de salida desconocida), el Desafío Festive Showdown 3 y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). Winter Wildcards previsto a partir del 18 de diciembre."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de door EA aangekondigde Matchday basis-Icoonkeuze-SBC (geen details), de andere gelekte Festive Showdowns-kaarten (Rovella, Diouf, Marcos Leonardo, Mayoral; om de twee dagen een paar tot 18 december, precieze data onbekend), Festive Showdown-uitdaging 3 en de Basis-kaarten van Schick, Wilson en Kluivert (data onbekend). Winter Wildcards verwacht vanaf 18 december."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de door EA aangekondigde Matchday basis-Icoonkeuze-SBC (geen details), het Festive Showdowns-paar Rovella – Diouf (Inter – Lazio, wedstrijd van 22 december; releasedatum onbekend), Festive Showdown-uitdaging 3 en de Basis-kaarten van Schick, Wilson en Kluivert (data onbekend). Winter Wildcards verwacht vanaf 18 december."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), le DCE Matchday Choix d'ICÔNE de base annoncé par EA (sans détails), les autres cartes Festive Showdowns qui ont fuité (Rovella, Diouf, Marcos Leonardo, Mayoral ; une paire tous les deux jours jusqu'au 18 décembre, dates précises inconnues), le Défi Festive Showdown 3 et les Fondations Schick, Wilson et Kluivert (dates inconnues). Winter Wildcards attendu à partir du 18 décembre.",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), le DCE Matchday Choix d'ICÔNE de base annoncé par EA (sans détails), la paire Festive Showdowns Rovella – Diouf (Inter – Lazio, match du 22 décembre ; date de sortie inconnue), le Défi Festive Showdown 3 et les Fondations Schick, Wilson et Kluivert (dates inconnues). Winter Wildcards attendu à partir du 18 décembre.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -574,6 +574,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-campaign-mix-pick",
+      "communityVerdict": "oui",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -611,6 +612,7 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-2x84-upgrade",
+      "communityVerdict": "selon",
       "expires": "2026-12-15",
       "i18n": {
         "en": {
@@ -1091,6 +1093,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-potm-ligaf-nov",
+      "communityVerdict": "selon",
       "expires": "2027-01-05",
       "i18n": {
         "en": {
@@ -1131,6 +1134,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-potm-bundesliga-nov",
+      "communityVerdict": "selon",
       "expires": "2027-01-07",
       "i18n": {
         "en": {
@@ -1171,6 +1175,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-potm-seriea-nov",
+      "communityVerdict": "oui",
       "expires": "2027-01-07",
       "i18n": {
         "en": {
@@ -1211,6 +1216,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-potm-pl-nov",
+      "communityVerdict": "oui",
       "expires": "2027-01-08",
       "i18n": {
         "en": {
@@ -1250,133 +1256,8 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-pl-hall-of-fame",
-      "expires": "2026-12-14",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Premier League Hall of Fame (loans)",
-          "note": "released 7 December; single challenge, score 3 000 (futmind); estimated cost ~2 600 to 3 400 coins; ends 14 December",
-          "reward": "7-day loans of Sol Campbell (Base Icon 88) and Cesc Fàbregas (Base Hero 88), untradeable"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Premier League Hall of Fame (cesiones)",
-          "note": "publicado el 7 de diciembre; un solo desafío, puntuación 3 000 (futmind); coste estimado ~2 600 a 3 400 monedas; termina el 14 de diciembre",
-          "reward": "Cesiones de 7 días de Sol Campbell (Icono base 88) y Cesc Fàbregas (Héroe base 88), intransferible"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Premier League Hall of Fame (huurkaarten)",
-          "note": "uitgekomen op 7 december; één uitdaging, score 3 000 (futmind); geschatte kosten ~2 600 tot 3 400 munten; eindigt op 14 december",
-          "reward": "Huurkaarten van 7 dagen van Sol Campbell (basis-Icoon 88) en Cesc Fàbregas (basis-Hero 88), niet verhandelbaar"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Premier League Hall of Fame (prêts)",
-      "note": "sorti le 7 décembre ; un seul défi, score 3 000 (futmind) ; coût estimé ~2 600 à 3 400 crédits ; fin le 14 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Prêts de 7 jours de Sol Campbell (ICÔNE de base 88) et Cesc Fàbregas (HÉROS de base 88), non éch.",
-      "rewardCount": 2,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 3000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-3x80-upgrade",
-      "conds": [
-        {
-          "n": 2,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-14",
-      "formation": "any",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "3x 80+ Upgrade",
-          "note": "released 7 December; repeatable without limit; Gold players required; 6 players according to a published solution (fodder.gg), formation not published; ends 14 December",
-          "reward": "Pack of 3 Gold 80+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 3x 80+",
-          "note": "publicada el 7 de diciembre; repetible sin límite; se exigen jugadores oro; 6 jugadores según una solución publicada (fodder.gg), formación no publicada; termina el 14 de diciembre",
-          "reward": "Sobre de 3 jugadores oro 80+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "3x 80+ Upgrade",
-          "note": "uitgekomen op 7 december; onbeperkt herhaalbaar; gouden spelers vereist; 6 spelers volgens een gepubliceerde oplossing (fodder.gg), formatie niet gepubliceerd; eindigt op 14 december",
-          "reward": "Pakket met 3 gouden spelers 80+ (niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Amélioration 3x 80+",
-      "note": "sortie le 7 décembre ; refaisable sans limite ; joueurs Or exigés ; 6 joueurs d'après une solution publiée (fodder.gg), formation non publiée ; fin le 14 décembre",
-      "permanent": false,
-      "players": 6,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 3 joueurs Or 80+ (non éch.)",
-      "rewardCount": 3,
-      "rewardMin": 80,
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-86-hero-pick",
-      "expires": "2026-12-14",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "86+ Base or Ultimate Scream Hero Pick (1 of 3)",
-          "note": "released 7 December; single challenge, score 80 000 (futmind); estimated cost ~63 000 to 67 000 coins; ends 14 December",
-          "reward": "1 Base or Ultimate Scream 86+ Hero of your choice out of 3 (untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Elección de Héroe 86+ base o Ultimate Scream (1 de 3)",
-          "note": "publicado el 7 de diciembre; un solo desafío, puntuación 80 000 (futmind); coste estimado ~63 000 a 67 000 monedas; termina el 14 de diciembre",
-          "reward": "1 Héroe 86+ base o Ultimate Scream a elegir entre 3 (intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Keuze basis- of Ultimate Scream-Hero 86+ (1 uit 3)",
-          "note": "uitgekomen op 7 december; één uitdaging, score 80 000 (futmind); geschatte kosten ~63 000 tot 67 000 munten; eindigt op 14 december",
-          "reward": "1 basis- of Ultimate Scream-Hero 86+ naar keuze uit 3 (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix de HÉROS 86+ de base ou Ultimate Scream (1 parmi 3)",
-      "note": "sorti le 7 décembre ; un seul défi, score 80 000 (futmind) ; coût estimé ~63 000 à 67 000 crédits ; fin le 14 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "1 HÉROS 86+ de base ou Ultimate Scream au choix parmi 3 (non éch.)",
-      "rewardCount": 1,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 80000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-pavlovic-star-performer",
-      "communityVerdict": "selon",
+      "communityVerdict": "oui",
       "expires": "2026-12-16",
       "i18n": {
         "en": {
@@ -1417,6 +1298,7 @@
     {
       "category": "Défis",
       "cid": "fc27-marquee-mancity-chelsea",
+      "communityVerdict": "selon",
       "conds": [
         {
           "n": 76,
@@ -1494,6 +1376,7 @@
     {
       "category": "Défis",
       "cid": "fc27-marquee-lazio-roma",
+      "communityVerdict": "selon",
       "conds": [
         {
           "n": 75,
@@ -1570,6 +1453,7 @@
     {
       "category": "Défis",
       "cid": "fc27-marquee-parisfc-psg",
+      "communityVerdict": "selon",
       "conds": [
         {
           "n": 18,
@@ -1646,6 +1530,7 @@
     {
       "category": "Défis",
       "cid": "fc27-marquee-werder-leverkusen",
+      "communityVerdict": "selon",
       "conds": [
         {
           "n": 14,
@@ -1716,6 +1601,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-havertz-festive-showdown",
+      "communityVerdict": "selon",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
@@ -1755,6 +1641,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-amad-festive-showdown",
+      "communityVerdict": "selon",
       "expires": "2026-12-20",
       "i18n": {
         "en": {
@@ -1794,6 +1681,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-alvarado-squad-foundations",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -1833,6 +1721,7 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-83-totw-1-13-upgrade",
+      "communityVerdict": "non",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -1873,6 +1762,7 @@
     {
       "category": "Mises à niveau",
       "cid": "fc27-campaign-mix-upgrade",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -1907,74 +1797,9 @@
       "verify": false
     },
     {
-      "category": "Défis",
-      "cid": "fc27-festive-showdown-challenge-1",
-      "conds": [
-        {
-          "field": "club",
-          "n": 4,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 3,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "n": 3,
-          "op": "min",
-          "q": 1,
-          "t": "qcount"
-        },
-        {
-          "n": 0,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 18,
-          "op": "min",
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-14",
-      "formation": "4-4-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Festive Showdown Challenge 1",
-          "note": "released 11 December, not repeatable; formation inferred from the positions of a published solution (fodder.gg: GK, RB, 2 CB, LB, RM, 2 CM, LM, 2 ST); best done with Bronze and Silver club fodder; ends 14 December",
-          "reward": "Small Electrum Players Pack (untradeable)"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío Festive Showdown 1",
-          "note": "publicado el 11 de diciembre, no repetible; formación deducida de las posiciones de una solución publicada (fodder.gg: POR, LD, 2 DFC, LI, MD, 2 MC, MI, 2 DC); mejor con jugadores bronce y plata del club; termina el 14 de diciembre",
-          "reward": "Sobre pequeño de jugadores electrum (intransferible)"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Festive Showdown-uitdaging 1",
-          "note": "uitgekomen op 11 december, niet herhaalbaar; formatie afgeleid uit de posities van een gepubliceerde oplossing (fodder.gg: DM, RB, 2 CB, LB, RM, 2 CM, LM, 2 SP); best met bronzen en zilveren spelers uit de club; eindigt op 14 december",
-          "reward": "Klein electrum-spelerspakket (niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Défi Festive Showdown 1",
-      "note": "sorti le 11 décembre, non répétable ; formation déduite des postes d'une solution publiée (fodder.gg : GB, DD, 2 DC, DG, MD, 2 MC, MG, 2 BU) ; à faire avec les Bronze et Argent du club ; fin le 14 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack joueurs Électrum (non éch.)",
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": false
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-makaay-festive-showdown",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -2015,6 +1840,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-pizarro-festive-showdown",
+      "communityVerdict": "selon",
       "expires": "2026-12-18",
       "i18n": {
         "en": {
@@ -2203,28 +2029,242 @@
       "verify": true
     },
     {
+      "category": "Joueurs",
+      "cid": "fc27-marcos-leonardo-festive-showdown",
+      "expires": "2026-12-17",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Marcos Leonardo (Festive Showdown)",
+          "note": "released 14 December, not repeatable; score 22 000 (futmind); tied to the Ajax – Getafe CF Conference League match of 17 December, card upgraded depending on Ajax's result; estimated cost ~18 000 to 23 000 coins; ends 17 December at 18:00",
+          "reward": "Marcos Leonardo Festive Showdown card (85, ST, Ajax, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Marcos Leonardo (Festive Showdown)",
+          "note": "publicado el 14 de diciembre, no repetible; puntuación 22 000 (futmind); ligado al partido de Conference League Ajax – Getafe CF del 17 de diciembre, carta mejorada según el resultado del Ajax; coste estimado ~18 000 a 23 000 monedas; termina el 17 de diciembre a las 18:00",
+          "reward": "Carta Festive Showdown de Marcos Leonardo (85, DC, Ajax, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Marcos Leonardo (Festive Showdown)",
+          "note": "uitgekomen op 14 december, niet herhaalbaar; score 22 000 (futmind); gekoppeld aan de Conference League-wedstrijd Ajax – Getafe CF van 17 december, kaart wordt geüpgraded afhankelijk van het resultaat van Ajax; geschatte kosten ~18 000 tot 23 000 munten; eindigt op 17 december om 18:00",
+          "reward": "Festive Showdown-kaart van Marcos Leonardo (85, SP, Ajax, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Marcos Leonardo (Festive Showdown)",
+      "note": "sorti le 14 décembre, non répétable ; score 22 000 (futmind) ; lié au match de Conference League Ajax – Getafe CF du 17 décembre, carte améliorée selon le résultat de l'Ajax ; coût estimé ~18 000 à 23 000 crédits ; fin le 17 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Marcos Leonardo (85, BU, Ajax, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 22000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-mayoral-festive-showdown",
+      "expires": "2026-12-17",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Borja Mayoral (Festive Showdown)",
+          "note": "released 14 December, not repeatable; score 22 000 (futmind); tied to the Ajax – Getafe CF Conference League match of 17 December, card upgraded depending on Getafe CF's result; estimated cost ~18 000 to 23 000 coins; ends 17 December at 18:00",
+          "reward": "Borja Mayoral Festive Showdown card (85, ST, Getafe CF, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Borja Mayoral (Festive Showdown)",
+          "note": "publicado el 14 de diciembre, no repetible; puntuación 22 000 (futmind); ligado al partido de Conference League Ajax – Getafe CF del 17 de diciembre, carta mejorada según el resultado del Getafe CF; coste estimado ~18 000 a 23 000 monedas; termina el 17 de diciembre a las 18:00",
+          "reward": "Carta Festive Showdown de Borja Mayoral (85, DC, Getafe CF, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Borja Mayoral (Festive Showdown)",
+          "note": "uitgekomen op 14 december, niet herhaalbaar; score 22 000 (futmind); gekoppeld aan de Conference League-wedstrijd Ajax – Getafe CF van 17 december, kaart wordt geüpgraded afhankelijk van het resultaat van Getafe CF; geschatte kosten ~18 000 tot 23 000 munten; eindigt op 17 december om 18:00",
+          "reward": "Festive Showdown-kaart van Borja Mayoral (85, SP, Getafe CF, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Borja Mayoral (Festive Showdown)",
+      "note": "sorti le 14 décembre, non répétable ; score 22 000 (futmind) ; lié au match de Conference League Ajax – Getafe CF du 17 décembre, carte améliorée selon le résultat de Getafe ; coût estimé ~18 000 à 23 000 crédits ; fin le 17 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Borja Mayoral (85, BU, Getafe CF, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 85,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 22000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-80-gold-player-pick",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-21",
+      "formation": "4-3-3 (2)",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "80+ Gold Player Pick (1 of 3)",
+          "note": "new edition released 14 December; repeatable without limit; 5 Gold players; formation and number of players taken from the futwiz page of the previous edition; estimated cost ~3 000 to 3 300 coins; ends 21 December at 18:00",
+          "reward": "1 Gold 80+ player of your choice out of 3 (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Elección de jugador oro 80+ (1 de 3)",
+          "note": "nueva edición publicada el 14 de diciembre; repetible sin límite; 5 jugadores oro; formación y número de jugadores tomados de la página futwiz de la edición anterior; coste estimado ~3 000 a 3 300 monedas; termina el 21 de diciembre a las 18:00",
+          "reward": "1 jugador oro 80+ a elegir entre 3 (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Keuze gouden speler 80+ (1 uit 3)",
+          "note": "nieuwe editie uitgekomen op 14 december; onbeperkt herhaalbaar; 5 gouden spelers; formatie en aantal spelers overgenomen van de futwiz-pagina van de vorige editie; geschatte kosten ~3 000 tot 3 300 munten; eindigt op 21 december om 18:00",
+          "reward": "1 gouden speler 80+ naar keuze uit 3 (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Choix de joueur Or 80+ (1 parmi 3)",
+      "note": "nouvelle édition sortie le 14 décembre ; refaisable sans limite ; 5 joueurs Or ; formation et nombre de joueurs repris de la page futwiz de l'édition précédente ; coût estimé ~3 000 à 3 300 crédits ; fin le 21 décembre à 18:00",
+      "permanent": false,
+      "players": 5,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "1 joueur Or 80+ au choix parmi 3 (non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 80,
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-max91-base-icon-upgrade",
+      "expires": "2026-12-19",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Max. 91 Base Icon Upgrade: Challenge 1",
+          "note": "challenge 1 of 2 (190 000 in total), released 14 December; estimated cost ~154 000 coins for the set (futmind); Full set: Max. 91 Base Icon pack (1 Base Icon rated 91 or lower, untradeable); lower bound of the rating not published; ends 19 December at 18:00",
+          "reward": "Large Gold Pack (tradeable)",
+          "set": "Max. 91 Base Icon Upgrade"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora Icono base máx. 91: Desafío 1",
+          "note": "desafío 1 de 2 (190 000 en total), publicado el 14 de diciembre; coste estimado ~154 000 monedas por el set (futmind); Set completo: sobre Icono base máx. 91 (1 Icono base con media 91 o inferior, intransferible); límite inferior de media no publicado; termina el 19 de diciembre a las 18:00",
+          "reward": "Sobre oro grande (transferible)",
+          "set": "Mejora Icono base máx. 91"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Max. 91 basis-Icoon Upgrade: uitdaging 1",
+          "note": "uitdaging 1 van 2 (190 000 in totaal), uitgekomen op 14 december; geschatte kosten ~154 000 munten voor de set (futmind); Volledige set: Max. 91 basis-Icoonpakket (1 basis-Icoon met rating 91 of lager, niet verhandelbaar); ondergrens van de rating niet gepubliceerd; eindigt op 19 december om 18:00",
+          "reward": "Groot goudpakket (verhandelbaar)",
+          "set": "Max. 91 basis-Icoon Upgrade"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration ICÔNE de base max. 91 : Défi 1",
+      "note": "défi 1 sur 2 (190 000 au total), sorti le 14 décembre ; coût estimé ~154 000 crédits pour le set (futmind) ; Set complet : pack ICÔNE de base max. 91 (1 ICÔNE de base notée 91 ou moins, non éch.) ; note minimale non publiée ; fin le 19 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or (éch.)",
+      "rewardTradeable": true,
+      "set": "Amélioration ICÔNE de base max. 91",
+      "setRewardCount": 1,
+      "setRewardMax": 91,
+      "setRewardMin": 75,
+      "target": 95000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-max91-base-icon-upgrade-2",
+      "expires": "2026-12-19",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Max. 91 Base Icon Upgrade: Challenge 2",
+          "note": "challenge 2 of 2 (190 000 in total), released 14 December; estimated cost ~154 000 coins for the set (futmind); Full set: Max. 91 Base Icon pack (1 Base Icon rated 91 or lower, untradeable); lower bound of the rating not published; ends 19 December at 18:00",
+          "reward": "Large Gold Pack (tradeable)",
+          "set": "Max. 91 Base Icon Upgrade"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora Icono base máx. 91: Desafío 2",
+          "note": "desafío 2 de 2 (190 000 en total), publicado el 14 de diciembre; coste estimado ~154 000 monedas por el set (futmind); Set completo: sobre Icono base máx. 91 (1 Icono base con media 91 o inferior, intransferible); límite inferior de media no publicado; termina el 19 de diciembre a las 18:00",
+          "reward": "Sobre oro grande (transferible)",
+          "set": "Mejora Icono base máx. 91"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Max. 91 basis-Icoon Upgrade: uitdaging 2",
+          "note": "uitdaging 2 van 2 (190 000 in totaal), uitgekomen op 14 december; geschatte kosten ~154 000 munten voor de set (futmind); Volledige set: Max. 91 basis-Icoonpakket (1 basis-Icoon met rating 91 of lager, niet verhandelbaar); ondergrens van de rating niet gepubliceerd; eindigt op 19 december om 18:00",
+          "reward": "Groot goudpakket (verhandelbaar)",
+          "set": "Max. 91 basis-Icoon Upgrade"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration ICÔNE de base max. 91 : Défi 2",
+      "note": "défi 2 sur 2 (190 000 au total), sorti le 14 décembre ; coût estimé ~154 000 crédits pour le set (futmind) ; Set complet : pack ICÔNE de base max. 91 (1 ICÔNE de base notée 91 ou moins, non éch.) ; note minimale non publiée ; fin le 19 décembre à 18:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or (éch.)",
+      "rewardTradeable": true,
+      "set": "Amélioration ICÔNE de base max. 91",
+      "setRewardCount": 1,
+      "setRewardMax": 91,
+      "setRewardMin": 75,
+      "target": 95000,
+      "type": "score",
+      "verify": true
+    },
+    {
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-vivian-festive-showdown",
-      "expectedBy": "2026-12-16",
+      "expectedBy": "2026-12-18",
       "expires": null,
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis, expected around 15 December (Cambiaso and Wesley came out on 13 December); leaked rating 87 (released cards are 85 to 86); score unknown",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis (match of 21 December), still not out on 14 December (Marcos Leonardo and Mayoral came out that day); expected by 18 December, end of Festive Showdowns; leaked rating 87 (released Showdown cards are 85 to 86); score unknown",
           "reward": "Dani Vivian Festive Showdown card (CB, Athletic Club)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis, prevista hacia el 15 de diciembre (Cambiaso y Wesley salieron el 13 de diciembre); media filtrada 87 (las cartas publicadas tienen 85 a 86); puntuación desconocida",
+          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis (partido del 21 de diciembre), aún no publicada el 14 de diciembre (Marcos Leonardo y Mayoral salieron ese día); prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87 (las cartas Showdown publicadas tienen 85 a 86); puntuación desconocida",
           "reward": "Carta Festive Showdown de Dani Vivian (DFC, Athletic Club)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis, verwacht rond 15 december (Cambiaso en Wesley kwamen uit op 13 december); gelekte rating 87 (uitgebrachte kaarten zijn 85 tot 86); score onbekend",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis (wedstrijd van 21 december), op 14 december nog niet uit (Marcos Leonardo en Mayoral kwamen die dag uit); verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87 (uitgebrachte Showdown-kaarten zijn 85 tot 86); score onbekend",
           "reward": "Festive Showdown-kaart van Dani Vivian (CB, Athletic Club)"
         }
       },
@@ -2232,7 +2272,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Dani Vivian (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis, attendue vers le 15 décembre (Cambiaso et Wesley sont sortis le 13) ; note 87 selon la fuite (les cartes sorties font 85 à 86) ; score inconnu",
+      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis (match du 21 décembre), toujours pas sortie le 14 décembre (Marcos Leonardo et Mayoral sont sortis ce jour-là) ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite (les cartes Showdown sorties font 85 à 86) ; score inconnu",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Festive Showdown de Dani Vivian (DC, Athletic Club)",
@@ -2246,25 +2286,25 @@
       "announced": true,
       "category": "Joueurs",
       "cid": "fc27-natan-festive-showdown",
-      "expectedBy": "2026-12-16",
+      "expectedBy": "2026-12-18",
       "expires": null,
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Natan (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis, expected around 15 December (Cambiaso and Wesley came out on 13 December); leaked rating 87 (released cards are 85 to 86); score unknown",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis (match of 21 December), still not out on 14 December (Marcos Leonardo and Mayoral came out that day); expected by 18 December, end of Festive Showdowns; leaked rating 87 (released Showdown cards are 85 to 86); score unknown",
           "reward": "Natan Festive Showdown card (CB, Real Betis)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Natan (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis, prevista hacia el 15 de diciembre (Cambiaso y Wesley salieron el 13 de diciembre); media filtrada 87 (las cartas publicadas tienen 85 a 86); puntuación desconocida",
+          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis (partido del 21 de diciembre), aún no publicada el 14 de diciembre (Marcos Leonardo y Mayoral salieron ese día); prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87 (las cartas Showdown publicadas tienen 85 a 86); puntuación desconocida",
           "reward": "Carta Festive Showdown de Natan (DFC, Real Betis)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Natan (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis, verwacht rond 15 december (Cambiaso en Wesley kwamen uit op 13 december); gelekte rating 87 (uitgebrachte kaarten zijn 85 tot 86); score onbekend",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis (wedstrijd van 21 december), op 14 december nog niet uit (Marcos Leonardo en Mayoral kwamen die dag uit); verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87 (uitgebrachte Showdown-kaarten zijn 85 tot 86); score onbekend",
           "reward": "Festive Showdown-kaart van Natan (CB, Real Betis)"
         }
       },
@@ -2272,7 +2312,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Natan (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis, attendue vers le 15 décembre (Cambiaso et Wesley sont sortis le 13) ; note 87 selon la fuite (les cartes sorties font 85 à 86) ; score inconnu",
+      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis (match du 21 décembre), toujours pas sortie le 14 décembre (Marcos Leonardo et Mayoral sont sortis ce jour-là) ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite (les cartes Showdown sorties font 85 à 86) ; score inconnu",
       "permanent": false,
       "repeat": 1,
       "reward": "Carte Festive Showdown de Natan (DC, Real Betis)",
@@ -2283,5 +2323,5 @@
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-13T18:45:00Z"
+  "updatedAt": "2026-12-14T18:50:00Z"
 }
