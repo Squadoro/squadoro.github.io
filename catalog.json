@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: November Ligue 1 POTM (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the Matchday Base Icon Player Pick SBC announced by EA (no details), the Festive Showdowns pair Rovella – Diouf (Inter – Lazio, match of 22 December; release date unknown), Festive Showdown Challenge 3 and the Schick, Wilson and Kluivert Foundations (dates unknown). Winter Wildcards expected from 18 December."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: Ligue 1 POTM for November (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December), the Matchday Base Icon Pick SBC announced by EA (no details), Festive Showdown Challenge 3 and the Schick, Wilson and Kluivert Foundations (dates unknown). Winter Wildcards from 18 December: Team 1 SBCs and objectives per leaks (Baby Jairzinho as Icon, Aimar and Hamšík as Heroes, Tonali, Griezmann, Modrić and others), with no ratings or requirements."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: JDM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), el SBC Matchday de elección de Icono base anunciado por EA (sin detalles), la pareja Festive Showdowns Rovella – Diouf (Inter – Lazio, partido del 22 de diciembre; fecha de salida desconocida), el Desafío Festive Showdown 3 y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). Winter Wildcards previsto a partir del 18 de diciembre."
+      "note": "En juego pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: POTM Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre), el SBC Matchday elección de Icono base anunciado por EA (sin detalles), el Desafío Festive Showdown 3 y los Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). Winter Wildcards desde el 18 de diciembre: SBC y objetivos del equipo 1 según filtraciones (Jairzinho Baby como Icono, Aimar y Hamšík como Héroes, Tonali, Griezmann, Modrić y otros), sin medias ni requisitos."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: POTM Ligue 1 van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de door EA aangekondigde Matchday basis-Icoonkeuze-SBC (geen details), het Festive Showdowns-paar Rovella – Diouf (Inter – Lazio, wedstrijd van 22 december; releasedatum onbekend), Festive Showdown-uitdaging 3 en de Basis-kaarten van Schick, Wilson en Kluivert (data onbekend). Winter Wildcards verwacht vanaf 18 december."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: Ligue 1 POTM van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december), de door EA aangekondigde Matchday Base Icon Pick SBC (geen details), Festive Showdown-uitdaging 3 en de Basis-kaarten Schick, Wilson en Kluivert (data onbekend). Winter Wildcards vanaf 18 december: SBC's en doelen van team 1 volgens lekken (Baby Jairzinho als Icoon, Aimar en Hamšík als Heroes, Tonali, Griezmann, Modrić en anderen), zonder ratings of eisen."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), le DCE Matchday Choix d'ICÔNE de base annoncé par EA (sans détails), la paire Festive Showdowns Rovella – Diouf (Inter – Lazio, match du 22 décembre ; date de sortie inconnue), le Défi Festive Showdown 3 et les Fondations Schick, Wilson et Kluivert (dates inconnues). Winter Wildcards attendu à partir du 18 décembre.",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre), le DCE Matchday Choix d'ICÔNE de base annoncé par EA (sans détails), le Défi Festive Showdown 3 et les Fondations Schick, Wilson et Kluivert (dates inconnues). Winter Wildcards à partir du 18 décembre : DCE et objectifs de l'équipe 1 selon les fuites (Jairzinho Baby en ICÔNE, Aimar et Hamšík en HÉROS, Tonali, Griezmann, Modrić et d'autres), sans notes ni conditions.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -606,47 +606,6 @@
       "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed ou Thunderstruck ; non éch.)",
       "rewardTradeable": false,
       "target": 60000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-2x84-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-15",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "2x 84+ Upgrade",
-          "note": "new edition released 8 December; score 5 000 (futmind, fut.gg); number of completions not specified; estimated cost ~2 700 to 4 400 coins; ends 15 December",
-          "reward": "Pack of 2 Gold 84+ players (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 2x 84+",
-          "note": "nueva edición publicada el 8 de diciembre; puntuación 5 000 (futmind, fut.gg); número de repeticiones no especificado; coste estimado ~2 700 a 4 400 monedas; termina el 15 de diciembre",
-          "reward": "Sobre de 2 jugadores oro 84+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "2x 84+ Upgrade",
-          "note": "nieuwe editie uitgekomen op 8 december; score 5 000 (futmind, fut.gg); aantal keren niet vermeld; geschatte kosten ~2 700 tot 4 400 munten; eindigt op 15 december",
-          "reward": "Pakket met 2 gouden spelers 84+ (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 2x 84+",
-      "note": "nouvelle édition sortie le 8 décembre ; score 5 000 (futmind, fut.gg) ; nombre de réalisations non précisé ; coût estimé ~2 700 à 4 400 crédits ; fin le 15 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 2 joueurs Or 84+ (non éch.)",
-      "rewardCount": 2,
-      "rewardMin": 84,
-      "rewardTradeable": false,
-      "rewardValue": 30287,
-      "target": 5000,
       "type": "score",
       "verify": false
     },
@@ -2243,85 +2202,206 @@
       "verify": true
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-vivian-festive-showdown",
-      "expectedBy": "2026-12-18",
-      "expires": null,
+      "expires": "2026-12-21",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis (match of 21 December), still not out on 14 December (Marcos Leonardo and Mayoral came out that day); expected by 18 December, end of Festive Showdowns; leaked rating 87 (released Showdown cards are 85 to 86); score unknown",
-          "reward": "Dani Vivian Festive Showdown card (CB, Athletic Club)"
+          "note": "released 15 December, not repeatable; score 70 000 (fut.gg, futmind, fodder.gg); card rated 86 (the leak said 87); tied to the Athletic Club – Real Betis match of 21 December; ends 21 December",
+          "reward": "Dani Vivian Festive Showdown card (86, CB, Athletic Club, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis (partido del 21 de diciembre), aún no publicada el 14 de diciembre (Marcos Leonardo y Mayoral salieron ese día); prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87 (las cartas Showdown publicadas tienen 85 a 86); puntuación desconocida",
-          "reward": "Carta Festive Showdown de Dani Vivian (DFC, Athletic Club)"
+          "note": "publicado el 15 de diciembre, no repetible; puntuación 70 000 (fut.gg, futmind, fodder.gg); carta 86 (la filtración decía 87); ligada al partido Athletic Club – Real Betis del 21 de diciembre; termina el 21 de diciembre",
+          "reward": "Carta Festive Showdown de Dani Vivian (86, DFC, Athletic Club, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Dani Vivian (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis (wedstrijd van 21 december), op 14 december nog niet uit (Marcos Leonardo en Mayoral kwamen die dag uit); verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87 (uitgebrachte Showdown-kaarten zijn 85 tot 86); score onbekend",
-          "reward": "Festive Showdown-kaart van Dani Vivian (CB, Athletic Club)"
+          "note": "uitgekomen op 15 december, niet herhaalbaar; score 70 000 (fut.gg, futmind, fodder.gg); kaart 86 (het lek meldde 87); gekoppeld aan de wedstrijd Athletic Club – Real Betis van 21 december; eindigt op 21 december",
+          "reward": "Festive Showdown-kaart van Dani Vivian (86, CB, Athletic Club, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Dani Vivian (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis (match du 21 décembre), toujours pas sortie le 14 décembre (Marcos Leonardo et Mayoral sont sortis ce jour-là) ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite (les cartes Showdown sorties font 85 à 86) ; score inconnu",
+      "note": "sorti le 15 décembre, non répétable ; score 70 000 (fut.gg, futmind, fodder.gg) ; carte 86 (la fuite annonçait 87) ; liée au match Athletic Club – Real Betis du 21 décembre ; fin le 21 décembre",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Festive Showdown de Dani Vivian (DC, Athletic Club)",
+      "reward": "Carte Festive Showdown de Dani Vivian (86, DC, Athletic Club, non éch.)",
       "rewardCount": 1,
-      "rewardMax": 87,
-      "rewardMin": 85,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 70000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-natan-festive-showdown",
-      "expectedBy": "2026-12-18",
-      "expires": null,
+      "expires": "2026-12-21",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Natan (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Athletic Club – Real Betis (match of 21 December), still not out on 14 December (Marcos Leonardo and Mayoral came out that day); expected by 18 December, end of Festive Showdowns; leaked rating 87 (released Showdown cards are 85 to 86); score unknown",
-          "reward": "Natan Festive Showdown card (CB, Real Betis)"
+          "note": "released 15 December, not repeatable; score 70 000 (fut.gg, futmind, fodder.gg); card rated 86 (the leak said 87); tied to the Athletic Club – Real Betis match of 21 December; ends 21 December",
+          "reward": "Natan Festive Showdown card (86, CB, Real Betis, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Natan (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Athletic Club – Real Betis (partido del 21 de diciembre), aún no publicada el 14 de diciembre (Marcos Leonardo y Mayoral salieron ese día); prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87 (las cartas Showdown publicadas tienen 85 a 86); puntuación desconocida",
-          "reward": "Carta Festive Showdown de Natan (DFC, Real Betis)"
+          "note": "publicado el 15 de diciembre, no repetible; puntuación 70 000 (fut.gg, futmind, fodder.gg); carta 86 (la filtración decía 87); ligada al partido Athletic Club – Real Betis del 21 de diciembre; termina el 21 de diciembre",
+          "reward": "Carta Festive Showdown de Natan (86, DFC, Real Betis, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Natan (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Athletic Club – Real Betis (wedstrijd van 21 december), op 14 december nog niet uit (Marcos Leonardo en Mayoral kwamen die dag uit); verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87 (uitgebrachte Showdown-kaarten zijn 85 tot 86); score onbekend",
-          "reward": "Festive Showdown-kaart van Natan (CB, Real Betis)"
+          "note": "uitgekomen op 15 december, niet herhaalbaar; score 70 000 (fut.gg, futmind, fodder.gg); kaart 86 (het lek meldde 87); gekoppeld aan de wedstrijd Athletic Club – Real Betis van 21 december; eindigt op 21 december",
+          "reward": "Festive Showdown-kaart van Natan (86, CB, Real Betis, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Natan (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Athletic Club – Real Betis (match du 21 décembre), toujours pas sortie le 14 décembre (Marcos Leonardo et Mayoral sont sortis ce jour-là) ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite (les cartes Showdown sorties font 85 à 86) ; score inconnu",
+      "note": "sorti le 15 décembre, non répétable ; score 70 000 (fut.gg, futmind, fodder.gg) ; carte 86 (la fuite annonçait 87) ; liée au match Athletic Club – Real Betis du 21 décembre ; fin le 21 décembre",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Festive Showdown de Natan (DC, Real Betis)",
+      "reward": "Carte Festive Showdown de Natan (86, DC, Real Betis, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 70000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-85-upgrade",
+      "expires": "2026-12-22",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "85+ Upgrade",
+          "note": "released 15 December; can be done once per day (refreshes daily); score 5 000 (fut.gg, futmind, fodder.gg); estimated cost ~5 000 to 8 200 coins; ends 22 December",
+          "reward": "Pack of 1 Gold 85+ player (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 85+",
+          "note": "publicado el 15 de diciembre; se puede hacer una vez al día (se renueva cada día); puntuación 5 000 (fut.gg, futmind, fodder.gg); coste estimado ~5 000 a 8 200 monedas; termina el 22 de diciembre",
+          "reward": "Sobre de 1 jugador oro 85+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "85+ Upgrade",
+          "note": "uitgekomen op 15 december; één keer per dag te doen (wordt dagelijks vernieuwd); score 5 000 (fut.gg, futmind, fodder.gg); geschatte kosten ~5 000 tot 8 200 munten; eindigt op 22 december",
+          "reward": "Pakket met 1 gouden speler 85+ (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 85+",
+      "note": "sorti le 15 décembre ; refaisable une fois par jour (se renouvelle chaque jour) ; score 5 000 (fut.gg, futmind, fodder.gg) ; coût estimé ~5 000 à 8 200 crédits ; fin le 22 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 1 joueur Or 85+ (non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 85,
+      "rewardTradeable": false,
+      "target": 5000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-diouf-festive-showdown",
+      "expectedBy": "2026-12-18",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Andy Diouf (Festive Showdown)",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Inter – Lazio (match of 22 December), last pair not yet out; expected by 18 December, end of Festive Showdowns; leaked rating 87; score estimated at 70 000 based on Vivian and Natan (same card type, released 15 December at 70 000)",
+          "reward": "Andy Diouf Festive Showdown card (CM, Inter)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Andy Diouf (Festive Showdown)",
+          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Inter – Lazio (partido del 22 de diciembre), última pareja aún no publicada; prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87; puntuación estimada en 70 000 a partir de Vivian y Natan (mismo tipo de carta, publicados el 15 de diciembre a 70 000)",
+          "reward": "Carta Festive Showdown de Andy Diouf (MC, Inter)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Andy Diouf (Festive Showdown)",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Inter – Lazio (wedstrijd van 22 december), laatste paar nog niet uit; verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87; score geschat op 70 000 op basis van Vivian en Natan (zelfde kaarttype, uitgekomen op 15 december voor 70 000)",
+          "reward": "Festive Showdown-kaart van Andy Diouf (CM, Inter)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Andy Diouf (Festive Showdown)",
+      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Inter – Lazio (match du 22 décembre), dernière paire pas encore sortie ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite ; score estimé à 70 000 d'après Vivian et Natan (même type de carte, sortis le 15 décembre à 70 000)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Andy Diouf (MC, Inter)",
       "rewardCount": 1,
       "rewardMax": 87,
       "rewardMin": 85,
+      "target": 70000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-rovella-festive-showdown",
+      "expectedBy": "2026-12-18",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Nicolò Rovella (Festive Showdown)",
+          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Inter – Lazio (match of 22 December), last pair not yet out; expected by 18 December, end of Festive Showdowns; leaked rating 87; score estimated at 70 000 based on Vivian and Natan (same card type, released 15 December at 70 000)",
+          "reward": "Nicolò Rovella Festive Showdown card (CDM, Lazio)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Nicolò Rovella (Festive Showdown)",
+          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Inter – Lazio (partido del 22 de diciembre), última pareja aún no publicada; prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87; puntuación estimada en 70 000 a partir de Vivian y Natan (mismo tipo de carta, publicados el 15 de diciembre a 70 000)",
+          "reward": "Carta Festive Showdown de Nicolò Rovella (MCD, Lazio)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Nicolò Rovella (Festive Showdown)",
+          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Inter – Lazio (wedstrijd van 22 december), laatste paar nog niet uit; verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87; score geschat op 70 000 op basis van Vivian en Natan (zelfde kaarttype, uitgekomen op 15 december voor 70 000)",
+          "reward": "Festive Showdown-kaart van Nicolò Rovella (CDM, Lazio)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Nicolò Rovella (Festive Showdown)",
+      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Inter – Lazio (match du 22 décembre), dernière paire pas encore sortie ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite ; score estimé à 70 000 d'après Vivian et Natan (même type de carte, sortis le 15 décembre à 70 000)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Festive Showdown de Nicolò Rovella (MDC, Lazio)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 85,
+      "target": 70000,
       "type": "score",
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-14T18:50:00Z"
+  "updatedAt": "2026-12-15T18:45:00Z"
 }
