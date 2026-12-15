@@ -1166,6 +1166,34 @@
    "club": "Leverkusen",
    "promo": "Player Moments",
    "added": "2026-12-14"
+  },
+  {
+   "name": "Vivian",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "Athletic Club",
+   "promo": "Festive Showdown",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Natan",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "LaLiga",
+   "club": "Real Betis",
+   "promo": "Festive Showdown",
+   "added": "2026-12-15"
   }
  ]
 }
