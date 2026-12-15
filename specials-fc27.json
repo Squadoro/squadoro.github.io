@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-14T19:23:19Z",
+ "updatedAt": "2026-12-15T19:23:52Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -8189,7 +8189,15 @@
    "league": "Premier League",
    "club": "HÉROS",
    "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
+   "added": "2026-12-04",
+   "stats": [
+    84,
+    58,
+    63,
+    67,
+    89,
+    87
+   ]
   },
   {
    "name": "Daniel Sturridge",
@@ -11276,6 +11284,34 @@
    "club": "Leverkusen",
    "promo": "Player Moments",
    "added": "2026-12-14"
+  },
+  {
+   "name": "Vivian",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "Athletic Club",
+   "promo": "Festive Showdown",
+   "added": "2026-12-15"
+  },
+  {
+   "name": "Natan",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "LaLiga",
+   "club": "Real Betis",
+   "promo": "Festive Showdown",
+   "added": "2026-12-15"
   }
  ]
 }
