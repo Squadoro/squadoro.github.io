@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-16T19:24:01Z",
+ "updatedAt": "2026-12-17T19:22:40Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -48,7 +48,8 @@
   "Hall of FUT (base)",
   "TOTW 13",
   "TOTW 14",
-  "ICÔNES Debut International"
+  "ICÔNES Debut International",
+  "Festive Showdown cartes spéciales de lancement (complément)"
  ],
  "cards": [
   {
@@ -11865,6 +11866,60 @@
    "club": "ICÔNES",
    "promo": "Debut",
    "added": "2026-12-16"
+  },
+  {
+   "name": "Amine Gouiri",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Algérie",
+   "iso": "dz",
+   "league": "Ligue 1",
+   "club": "OM",
+   "promo": "POTM",
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Nicolò Rovella",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "Latium",
+   "promo": "Festive Showdown",
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Harry Wilson",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "RW",
+   "alt": [],
+   "nation": "Pays de Galles",
+   "iso": "gb-wls",
+   "league": "Premier League",
+   "club": "Leeds United",
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Artem Dovbyk",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Ukraine",
+   "iso": "ua",
+   "league": "Serie A",
+   "club": "Bologna",
+   "added": "2026-12-17"
   }
  ]
 }
