@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Announced but too vague: Ligue 1 POTM for November (nominees: Gouiri, Mayulu, Wahi; winner expected around 22 December) and the Schick, Wilson and Kluivert Foundations (dates unknown). Winter Wildcards expected on 18 December at 18:00 (not confirmed by EA): Team 1 SBCs per leaks, without ratings or requirements. TOTY voting from 17 December."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Winter Wildcards Team 1 expected on 18 December at 18:00: 15 SBC or objective players per leaks (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), without knowing which will be SBCs or their requirements; daily \"Advent Calendar\" SBCs possible from 20 December (not confirmed). Announced but too vague: Schick, Wilson and Kluivert Foundations (dates unknown). TOTY expected around 15 January."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Anunciados pero demasiado vagos: POTM de Ligue 1 de noviembre (nominados: Gouiri, Mayulu, Wahi; ganador previsto hacia el 22 de diciembre) y los Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). Winter Wildcards previsto el 18 de diciembre a las 18:00 (no confirmado por EA): SBC del equipo 1 según filtraciones, sin medias ni requisitos. Votación TOTY desde el 17 de diciembre."
+      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Equipo 1 de Winter Wildcards previsto el 18 de diciembre a las 18:00: 15 jugadores de SBC u objetivos según filtraciones (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), sin saber cuáles serán SBC ni sus requisitos; SBC diarios de \"calendario de Adviento\" posibles desde el 20 de diciembre (no confirmado). Anunciados pero demasiado vagos: Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). TOTY previsto hacia el 15 de enero."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Aangekondigd maar te vaag: Ligue 1 POTM van november (genomineerden: Gouiri, Mayulu, Wahi; winnaar verwacht rond 22 december) en de Foundations van Schick, Wilson en Kluivert (data onbekend). Winter Wildcards verwacht op 18 december om 18:00 (niet bevestigd door EA): SBC's van team 1 volgens lekken, zonder ratings of eisen. TOTY-stemming vanaf 17 december."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Winter Wildcards team 1 verwacht op 18 december om 18:00: 15 SBC- of objective-spelers volgens lekken (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), zonder te weten welke SBC's worden of wat hun eisen zijn; dagelijkse \"adventskalender\"-SBC's mogelijk vanaf 20 december (niet bevestigd). Aangekondigd maar te vaag: Foundations van Schick, Wilson en Kluivert (data onbekend). TOTY verwacht rond 15 januari."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Annoncés mais trop vagues : POTM Ligue 1 de novembre (nommés : Gouiri, Mayulu, Wahi ; gagnant attendu vers le 22 décembre) et les Fondations Schick, Wilson et Kluivert (dates inconnues). Winter Wildcards attendu le 18 décembre à 18:00 (non confirmé par EA) : DCE de l'équipe 1 selon les fuites, sans notes ni conditions. Vote TOTY à partir du 17 décembre.",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Winter Wildcards équipe 1 attendu le 18 décembre à 18:00 : 15 joueurs DCE ou objectifs selon les fuites (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), sans savoir lesquels seront des DCE ni leurs conditions ; DCE quotidiens « calendrier de l'Avent » possibles à partir du 20 décembre (non confirmé). Annoncés mais trop vagues : Fondations Schick, Wilson et Kluivert (dates inconnues). TOTY prévu vers le 15 janvier.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -1214,309 +1214,6 @@
       "verify": false
     },
     {
-      "category": "Défis",
-      "cid": "fc27-marquee-mancity-chelsea",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 76,
-          "op": "min",
-          "t": "rating"
-        },
-        {
-          "n": 26,
-          "op": "min",
-          "t": "chem"
-        },
-        {
-          "field": "league",
-          "n": 2,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "field": "club",
-          "n": 4,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "club",
-          "n": 2,
-          "op": "min",
-          "t": "from",
-          "value": "Manchester City, Man City, Chelsea"
-        },
-        {
-          "field": "nation",
-          "n": 3,
-          "op": "min",
-          "t": "from",
-          "value": "Angleterre, England"
-        }
-      ],
-      "expires": "2026-12-17",
-      "formation": "4-4-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: Manchester City - Chelsea",
-          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
-          "reward": "Small Electrum Pack (tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: Manchester City - Chelsea",
-          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
-          "reward": "Sobre electrum pequeño (transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: Manchester City - Chelsea",
-          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
-          "reward": "Klein electrum-pakket (verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : Manchester City - Chelsea",
-      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack Électrum (éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-lazio-roma",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 75,
-          "op": "min",
-          "t": "rating"
-        },
-        {
-          "n": 22,
-          "op": "min",
-          "t": "chem"
-        },
-        {
-          "field": "league",
-          "n": 5,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "club",
-          "n": 3,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "club",
-          "n": 2,
-          "op": "min",
-          "t": "from",
-          "value": "SS Lazio, Lazio, Latium, AS Roma, Roma"
-        },
-        {
-          "field": "nation",
-          "n": 4,
-          "op": "min",
-          "t": "distinct"
-        }
-      ],
-      "expires": "2026-12-17",
-      "formation": "4-5-1",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: SS Lazio - AS Roma",
-          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
-          "reward": "Large Electrum Players Pack (tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: SS Lazio - AS Roma",
-          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
-          "reward": "Sobre grande de jugadores electrum (transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: SS Lazio - AS Roma",
-          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
-          "reward": "Groot electrum-spelerspakket (verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : SS Lazio - AS Roma",
-      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Grand pack joueurs Électrum (éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-parisfc-psg",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 18,
-          "op": "min",
-          "t": "chem"
-        },
-        {
-          "field": "league",
-          "n": 5,
-          "op": "max",
-          "t": "distinct"
-        },
-        {
-          "field": "club",
-          "n": 3,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "club",
-          "n": 1,
-          "op": "min",
-          "t": "from",
-          "value": "Paris FC, Paris SG, PSG, Paris Saint-Germain"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "q": 2,
-          "t": "qcount"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-17",
-      "formation": "5-3-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: Paris FC - PSG",
-          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
-          "reward": "Small Mixed Electrum Players Pack (tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: Paris FC - PSG",
-          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
-          "reward": "Sobre pequeño de jugadores electrum mixtos (transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: Paris FC - PSG",
-          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
-          "reward": "Klein gemengd electrum-spelerspakket (verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : Paris FC - PSG",
-      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack joueurs Électrum mixte (éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-werder-leverkusen",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 14,
-          "op": "min",
-          "t": "chem"
-        },
-        {
-          "field": "club",
-          "n": 5,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "field": "league",
-          "n": 1,
-          "op": "min",
-          "t": "from",
-          "value": "Bundesliga"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "q": 2,
-          "t": "qcount"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-17",
-      "formation": "5-2-1-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: SV Werder Bremen - Bayer 04 Leverkusen",
-          "note": "released 10 December, not repeatable; formation and players per futwiz; Full set (4 challenges): Jumbo Electrum Pack (tradeable); ends 17 December",
-          "reward": "Gold Pack (tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: SV Werder Bremen - Bayer 04 Leverkusen",
-          "note": "publicado el 10 de diciembre, no repetible; formación y jugadores según futwiz; Set completo (4 desafíos): sobre electrum gigante (transferible); termina el 17 de diciembre",
-          "reward": "Sobre oro (transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: SV Werder Bremen - Bayer 04 Leverkusen",
-          "note": "uitgekomen op 10 december, niet herhaalbaar; formatie en spelers volgens futwiz; Volledige set (4 uitdagingen): jumbo electrum-pakket (verhandelbaar); eindigt op 17 december",
-          "reward": "Goudpakket (verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : SV Werder Bremen - Bayer 04 Leverkusen",
-      "note": "sorti le 10 décembre, non répétable ; formation et joueurs d'après futwiz ; Set complet (4 défis) : pack Électrum géant (éch.) ; fin le 17 décembre",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Pack Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
       "category": "Joueurs",
       "cid": "fc27-havertz-festive-showdown",
       "communityVerdict": "selon",
@@ -1877,86 +1574,6 @@
       "verify": false
     },
     {
-      "category": "Joueurs",
-      "cid": "fc27-marcos-leonardo-festive-showdown",
-      "expires": "2026-12-17",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Marcos Leonardo (Festive Showdown)",
-          "note": "released 14 December, not repeatable; score 22 000 (futmind); tied to the Ajax – Getafe CF Conference League match of 17 December, card upgraded depending on Ajax's result; estimated cost ~18 000 to 23 000 coins; ends 17 December at 18:00",
-          "reward": "Marcos Leonardo Festive Showdown card (85, ST, Ajax, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Marcos Leonardo (Festive Showdown)",
-          "note": "publicado el 14 de diciembre, no repetible; puntuación 22 000 (futmind); ligado al partido de Conference League Ajax – Getafe CF del 17 de diciembre, carta mejorada según el resultado del Ajax; coste estimado ~18 000 a 23 000 monedas; termina el 17 de diciembre a las 18:00",
-          "reward": "Carta Festive Showdown de Marcos Leonardo (85, DC, Ajax, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Marcos Leonardo (Festive Showdown)",
-          "note": "uitgekomen op 14 december, niet herhaalbaar; score 22 000 (futmind); gekoppeld aan de Conference League-wedstrijd Ajax – Getafe CF van 17 december, kaart wordt geüpgraded afhankelijk van het resultaat van Ajax; geschatte kosten ~18 000 tot 23 000 munten; eindigt op 17 december om 18:00",
-          "reward": "Festive Showdown-kaart van Marcos Leonardo (85, SP, Ajax, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Marcos Leonardo (Festive Showdown)",
-      "note": "sorti le 14 décembre, non répétable ; score 22 000 (futmind) ; lié au match de Conference League Ajax – Getafe CF du 17 décembre, carte améliorée selon le résultat de l'Ajax ; coût estimé ~18 000 à 23 000 crédits ; fin le 17 décembre à 18:00",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Festive Showdown de Marcos Leonardo (85, BU, Ajax, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 22000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-mayoral-festive-showdown",
-      "expires": "2026-12-17",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Borja Mayoral (Festive Showdown)",
-          "note": "released 14 December, not repeatable; score 22 000 (futmind); tied to the Ajax – Getafe CF Conference League match of 17 December, card upgraded depending on Getafe CF's result; estimated cost ~18 000 to 23 000 coins; ends 17 December at 18:00",
-          "reward": "Borja Mayoral Festive Showdown card (85, ST, Getafe CF, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Borja Mayoral (Festive Showdown)",
-          "note": "publicado el 14 de diciembre, no repetible; puntuación 22 000 (futmind); ligado al partido de Conference League Ajax – Getafe CF del 17 de diciembre, carta mejorada según el resultado del Getafe CF; coste estimado ~18 000 a 23 000 monedas; termina el 17 de diciembre a las 18:00",
-          "reward": "Carta Festive Showdown de Borja Mayoral (85, DC, Getafe CF, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Borja Mayoral (Festive Showdown)",
-          "note": "uitgekomen op 14 december, niet herhaalbaar; score 22 000 (futmind); gekoppeld aan de Conference League-wedstrijd Ajax – Getafe CF van 17 december, kaart wordt geüpgraded afhankelijk van het resultaat van Getafe CF; geschatte kosten ~18 000 tot 23 000 munten; eindigt op 17 december om 18:00",
-          "reward": "Festive Showdown-kaart van Borja Mayoral (85, SP, Getafe CF, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Borja Mayoral (Festive Showdown)",
-      "note": "sorti le 14 décembre, non répétable ; score 22 000 (futmind) ; lié au match de Conference League Ajax – Getafe CF du 17 décembre, carte améliorée selon le résultat de Getafe ; coût estimé ~18 000 à 23 000 crédits ; fin le 17 décembre à 18:00",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Festive Showdown de Borja Mayoral (85, BU, Getafe CF, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 22000,
-      "type": "score",
-      "verify": false
-    },
-    {
       "category": "Mises à niveau",
       "cid": "fc27-80-gold-player-pick",
       "conds": [
@@ -2210,86 +1827,84 @@
       "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-diouf-festive-showdown",
-      "expectedBy": "2026-12-18",
-      "expires": null,
+      "expires": "2026-12-22",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Andy Diouf (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Inter – Lazio (match of 22 December), last pair not yet out; expected by 18 December, end of Festive Showdowns; leaked rating 87; score estimated at 70 000 based on Vivian and Natan (same card type, released 15 December at 70 000)",
-          "reward": "Andy Diouf Festive Showdown card (CM, Inter)"
+          "note": "released 17 December, not repeatable; score 27 000 (futmind, fodder.gg, fut.gg); Inter – Lazio match of 22 December (Italian Super Cup); ends 22 December at 18:00",
+          "reward": "Andy Diouf Festive Showdown card (85, RM, Inter, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Andy Diouf (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Inter – Lazio (partido del 22 de diciembre), última pareja aún no publicada; prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87; puntuación estimada en 70 000 a partir de Vivian y Natan (mismo tipo de carta, publicados el 15 de diciembre a 70 000)",
-          "reward": "Carta Festive Showdown de Andy Diouf (MC, Inter)"
+          "note": "publicado el 17 de diciembre, no repetible; puntuación 27 000 (futmind, fodder.gg, fut.gg); partido Inter – Lazio del 22 de diciembre (Supercopa de Italia); termina el 22 de diciembre a las 18:00",
+          "reward": "Carta Festive Showdown de Andy Diouf (85, MD, Inter, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Andy Diouf (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Inter – Lazio (wedstrijd van 22 december), laatste paar nog niet uit; verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87; score geschat op 70 000 op basis van Vivian en Natan (zelfde kaarttype, uitgekomen op 15 december voor 70 000)",
-          "reward": "Festive Showdown-kaart van Andy Diouf (CM, Inter)"
+          "note": "uitgekomen op 17 december, niet herhaalbaar; score 27 000 (futmind, fodder.gg, fut.gg); wedstrijd Inter – Lazio van 22 december (Italiaanse Supercup); eindigt op 22 december om 18:00",
+          "reward": "Festive Showdown-kaart van Andy Diouf (85, RM, Inter, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Andy Diouf (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Inter – Lazio (match du 22 décembre), dernière paire pas encore sortie ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite ; score estimé à 70 000 d'après Vivian et Natan (même type de carte, sortis le 15 décembre à 70 000)",
+      "note": "sorti le 17 décembre, non répétable ; score 27 000 (futmind, fodder.gg, fut.gg) ; match Inter – Lazio du 22 décembre (Supercoupe d'Italie) ; fin le 22 décembre à 18:00",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Festive Showdown de Andy Diouf (MC, Inter)",
+      "reward": "Carte Festive Showdown de Andy Diouf (85, MD, Inter, non éch.)",
       "rewardCount": 1,
-      "rewardMax": 87,
+      "rewardMax": 85,
       "rewardMin": 85,
-      "target": 70000,
+      "rewardTradeable": false,
+      "target": 27000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
-      "announced": true,
       "category": "Joueurs",
       "cid": "fc27-rovella-festive-showdown",
-      "expectedBy": "2026-12-18",
-      "expires": null,
+      "expires": "2026-12-22",
       "i18n": {
         "en": {
           "category": "Players",
           "name": "Nicolò Rovella (Festive Showdown)",
-          "note": "announced (leak, not confirmed by EA): Festive Showdowns pair Inter – Lazio (match of 22 December), last pair not yet out; expected by 18 December, end of Festive Showdowns; leaked rating 87; score estimated at 70 000 based on Vivian and Natan (same card type, released 15 December at 70 000)",
-          "reward": "Nicolò Rovella Festive Showdown card (CDM, Lazio)"
+          "note": "released 17 December, not repeatable; score 27 000 (futmind, fodder.gg, fut.gg); Inter – Lazio match of 22 December (Italian Super Cup); ends 22 December at 18:00",
+          "reward": "Nicolò Rovella Festive Showdown card (85, CDM, Lazio, untradeable)"
         },
         "es": {
           "category": "Jugadores",
           "name": "Nicolò Rovella (Festive Showdown)",
-          "note": "anunciado (filtración, no confirmada por EA): pareja Festive Showdowns Inter – Lazio (partido del 22 de diciembre), última pareja aún no publicada; prevista como tarde el 18 de diciembre, fin de Festive Showdowns; media filtrada 87; puntuación estimada en 70 000 a partir de Vivian y Natan (mismo tipo de carta, publicados el 15 de diciembre a 70 000)",
-          "reward": "Carta Festive Showdown de Nicolò Rovella (MCD, Lazio)"
+          "note": "publicado el 17 de diciembre, no repetible; puntuación 27 000 (futmind, fodder.gg, fut.gg); partido Inter – Lazio del 22 de diciembre (Supercopa de Italia); termina el 22 de diciembre a las 18:00",
+          "reward": "Carta Festive Showdown de Nicolò Rovella (85, MCD, Lazio, intransferible)"
         },
         "nl": {
           "category": "Spelers",
           "name": "Nicolò Rovella (Festive Showdown)",
-          "note": "aangekondigd (lek, niet bevestigd door EA): Festive Showdowns-paar Inter – Lazio (wedstrijd van 22 december), laatste paar nog niet uit; verwacht uiterlijk 18 december, einde van Festive Showdowns; gelekte rating 87; score geschat op 70 000 op basis van Vivian en Natan (zelfde kaarttype, uitgekomen op 15 december voor 70 000)",
-          "reward": "Festive Showdown-kaart van Nicolò Rovella (CDM, Lazio)"
+          "note": "uitgekomen op 17 december, niet herhaalbaar; score 27 000 (futmind, fodder.gg, fut.gg); wedstrijd Inter – Lazio van 22 december (Italiaanse Supercup); eindigt op 22 december om 18:00",
+          "reward": "Festive Showdown-kaart van Nicolò Rovella (85, CDM, Lazio, niet verhandelbaar)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Nicolò Rovella (Festive Showdown)",
-      "note": "annoncé (fuite, non confirmée par EA) : paire Festive Showdowns Inter – Lazio (match du 22 décembre), dernière paire pas encore sortie ; attendue au plus tard le 18 décembre, fin de Festive Showdowns ; note 87 selon la fuite ; score estimé à 70 000 d'après Vivian et Natan (même type de carte, sortis le 15 décembre à 70 000)",
+      "note": "sorti le 17 décembre, non répétable ; score 27 000 (futmind, fodder.gg, fut.gg) ; match Inter – Lazio du 22 décembre (Supercoupe d'Italie) ; fin le 22 décembre à 18:00",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte Festive Showdown de Nicolò Rovella (MDC, Lazio)",
+      "reward": "Carte Festive Showdown de Nicolò Rovella (85, MDC, Lazio, non éch.)",
       "rewardCount": 1,
-      "rewardMax": 87,
+      "rewardMax": 85,
       "rewardMin": 85,
-      "target": 70000,
+      "rewardTradeable": false,
+      "target": 27000,
       "type": "score",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -2571,7 +2186,574 @@
       "target": 100000,
       "type": "score",
       "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-potm-ligue1-nov",
+      "expires": "2027-01-14",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Ligue 1 POTM (November): Gouiri",
+          "note": "released 17 December, not repeatable; score 15 000 (futmind, fodder.gg, fut.gg); estimated cost ~15 000 to 18 000 coins; ends 14 January",
+          "reward": "Gouiri Ligue 1 POTM card (86, ST, OM, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "POTM Ligue 1 (noviembre): Gouiri",
+          "note": "publicado el 17 de diciembre, no repetible; puntuación 15 000 (futmind, fodder.gg, fut.gg); coste estimado ~15 000 a 18 000 monedas; termina el 14 de enero",
+          "reward": "Carta POTM Ligue 1 de Gouiri (86, DC, OM, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "POTM Ligue 1 (november): Gouiri",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; score 15 000 (futmind, fodder.gg, fut.gg); geschatte kosten ~15 000 tot 18 000 munten; eindigt op 14 januari",
+          "reward": "POTM Ligue 1-kaart van Gouiri (86, ST, OM, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "POTM Ligue 1 (novembre) : Gouiri",
+      "note": "sorti le 17 décembre, non répétable ; score 15 000 (futmind, fodder.gg, fut.gg) ; coût estimé ~15 000 à 18 000 crédits ; fin le 14 janvier",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte POTM Ligue 1 de Gouiri (86, BU, OM, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 86,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 15000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-10x-82-upgrade",
+      "conds": [
+        {
+          "n": 81,
+          "t": "rating"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "totw"
+        }
+      ],
+      "expires": "2027-01-12",
+      "formation": "4-2-3-1",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "10x 82+ Upgrade",
+          "note": "released 17 December; can be done 3 times per day (refreshes daily); formation 4-2-3-1 and 11 players taken from the futwiz page of the previous edition; ends 12 January per futmind, 14 January per other sources; estimated cost ~17 000 to 18 000 coins",
+          "reward": "Pack of 10 Gold 82+ players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 10x 82+",
+          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día (se renueva cada día); formación 4-2-3-1 y 11 jugadores tomados de la página futwiz de la edición anterior; termina el 12 de enero según futmind, el 14 según otras fuentes; coste estimado ~17 000 a 18 000 monedas",
+          "reward": "Sobre de 10 jugadores oro 82+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "10x 82+ Upgrade",
+          "note": "uitgekomen op 17 december; 3 keer per dag te doen (wordt dagelijks vernieuwd); formatie 4-2-3-1 en 11 spelers overgenomen van de futwiz-pagina van de vorige editie; eindigt op 12 januari volgens futmind, op 14 januari volgens andere bronnen; geschatte kosten ~17 000 tot 18 000 munten",
+          "reward": "Pakket met 10 gouden spelers 82+ (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Amélioration 10x 82+",
+      "note": "sorti le 17 décembre ; refaisable 3 fois par jour (se renouvelle chaque jour) ; formation 4-2-3-1 et 11 joueurs repris de la page futwiz de l'édition précédente ; fin le 12 janvier selon futmind, le 14 selon d'autres sources ; coût estimé ~17 000 à 18 000 crédits",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack 10 joueurs Or 82+ (non éch.)",
+      "rewardCount": 10,
+      "rewardMin": 82,
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-daily-gold-upgrade",
+      "conds": [
+        {
+          "n": 5,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 5,
+          "op": "min",
+          "q": 0,
+          "t": "qcount"
+        }
+      ],
+      "expires": "2027-01-14",
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Daily Gold Upgrade",
+          "note": "released 17 December; can be done 3 times per day; requirements per fodder.gg; 10 players and 4-4-2 formation inferred from a published solution (no goalkeeper); ends 14 January",
+          "reward": "Pack of 10 Gold 75-82 players, no TOTW or campaign items (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora oro diaria",
+          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día; requisitos según fodder.gg; 10 jugadores y formación 4-4-2 deducidos de una solución publicada (sin portero); termina el 14 de enero",
+          "reward": "Sobre de 10 jugadores oro 75-82, sin TOTW ni cartas de campaña (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Dagelijkse Goud Upgrade",
+          "note": "uitgekomen op 17 december; 3 keer per dag te doen; eisen volgens fodder.gg; 10 spelers en formatie 4-4-2 afgeleid uit een gepubliceerde oplossing (geen keeper); eindigt op 14 januari",
+          "reward": "Pakket met 10 gouden spelers 75-82, zonder TOTW of campagnekaarten (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Amélioration Or quotidienne",
+      "note": "sorti le 17 décembre ; refaisable 3 fois par jour ; conditions d'après fodder.gg ; 10 joueurs et formation 4-4-2 déduits d'une solution publiée (gardien absent) ; fin le 14 janvier",
+      "permanent": false,
+      "players": 10,
+      "repeat": 1,
+      "reward": "Pack 10 joueurs Or 75-82, hors TOTW et campagnes (non éch.)",
+      "rewardCount": 10,
+      "rewardMax": 82,
+      "rewardMin": 75,
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-daily-silver-upgrade",
+      "conds": [
+        {
+          "n": 1,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        }
+      ],
+      "expires": "2027-01-14",
+      "formation": "4-3-3",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Daily Silver Upgrade",
+          "note": "released 17 December; can be done every day; requirement: at least 1 Silver player (fodder.gg); number of players (1) and 4-3-3 formation inferred from a single published solution; ends 14 January",
+          "reward": "Large pack of 12 Silver players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora plata diaria",
+          "note": "publicado el 17 de diciembre; se puede hacer cada día; requisito: al menos 1 jugador de plata (fodder.gg); número de jugadores (1) y formación 4-3-3 deducidos de una sola solución publicada; termina el 14 de enero",
+          "reward": "Sobre grande de 12 jugadores de plata (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Dagelijkse Zilver Upgrade",
+          "note": "uitgekomen op 17 december; elke dag te doen; eis: minstens 1 zilveren speler (fodder.gg); aantal spelers (1) en formatie 4-3-3 afgeleid uit één gepubliceerde oplossing; eindigt op 14 januari",
+          "reward": "Groot pakket met 12 zilveren spelers (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Amélioration Argent quotidienne",
+      "note": "sorti le 17 décembre ; refaisable chaque jour ; condition : au moins 1 joueur Argent (fodder.gg) ; nombre de joueurs (1) et formation 4-3-3 déduits d'une seule solution publiée ; fin le 14 janvier",
+      "permanent": false,
+      "players": 1,
+      "repeat": 1,
+      "reward": "Grand pack 12 joueurs Argent (non éch.)",
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-daily-bronze-upgrade",
+      "conds": [
+        {
+          "n": 1,
+          "op": "min",
+          "q": 0,
+          "t": "qcount"
+        }
+      ],
+      "expires": "2027-01-14",
+      "formation": "4-3-3",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Daily Bronze Upgrade",
+          "note": "released 17 December; can be done every day; requirement: at least 1 Bronze player (fodder.gg); number of players (1) and 4-3-3 formation inferred from a single published solution; ends 14 January",
+          "reward": "Large pack of 12 Bronze players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora bronce diaria",
+          "note": "publicado el 17 de diciembre; se puede hacer cada día; requisito: al menos 1 jugador de bronce (fodder.gg); número de jugadores (1) y formación 4-3-3 deducidos de una sola solución publicada; termina el 14 de enero",
+          "reward": "Sobre grande de 12 jugadores de bronce (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Dagelijkse Brons Upgrade",
+          "note": "uitgekomen op 17 december; elke dag te doen; eis: minstens 1 bronzen speler (fodder.gg); aantal spelers (1) en formatie 4-3-3 afgeleid uit één gepubliceerde oplossing; eindigt op 14 januari",
+          "reward": "Groot pakket met 12 bronzen spelers (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Amélioration Bronze quotidienne",
+      "note": "sorti le 17 décembre ; refaisable chaque jour ; condition : au moins 1 joueur Bronze (fodder.gg) ; nombre de joueurs (1) et formation 4-3-3 déduits d'une seule solution publiée ; fin le 14 janvier",
+      "permanent": false,
+      "players": 1,
+      "repeat": 1,
+      "reward": "Grand pack 12 joueurs Bronze (non éch.)",
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-leipzig-dortmund",
+      "conds": [
+        {
+          "field": "club",
+          "n": 1,
+          "op": "min",
+          "t": "from",
+          "value": "RB Leipzig, Leipzig, Borussia Dortmund, Dortmund"
+        },
+        {
+          "field": "nation",
+          "n": 6,
+          "op": "max",
+          "t": "distinct"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 14,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-24",
+      "formation": "4-3-3",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 4-3-3 formation inferred from a published solution (fodder.gg); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "reward": "Large pack of 12 Silver players (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 4-3-3 deducida de una solución publicada (fodder.gg); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "reward": "Sobre grande de 12 jugadores de plata (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 4-3-3 afgeleid uit een gepubliceerde oplossing (fodder.gg); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "reward": "Groot pakket met 12 zilveren spelers (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Marquee Matchups : RB Leipzig - Borussia Dortmund",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-3-3 déduite d'une solution publiée (fodder.gg) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Grand pack 12 joueurs Argent (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-barcelona-realsociedad",
+      "conds": [
+        {
+          "field": "club",
+          "n": 1,
+          "op": "min",
+          "t": "from",
+          "value": "FC Barcelona, Barcelona, Barça, Real Sociedad"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 3,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 18,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-24",
+      "formation": "any",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; formation not published by the sources checked (11 players assumed); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "reward": "Small pack of 6 Gold players (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación no publicada por las fuentes consultadas (11 jugadores supuestos); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "reward": "Sobre pequeño de 6 jugadores oro (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie niet gepubliceerd door de geraadpleegde bronnen (11 spelers aangenomen); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "reward": "Klein pakket met 6 gouden spelers (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Marquee Matchups : FC Barcelona - Real Sociedad",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation non publiée par les sources consultées (11 joueurs supposés) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack 6 joueurs Or (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-milano-como",
+      "conds": [
+        {
+          "n": 75,
+          "t": "rating"
+        },
+        {
+          "n": 22,
+          "t": "chem"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "from",
+          "value": "Milano FC, AC Milan, Milan, Como 1907, Como"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 5,
+          "op": "max",
+          "t": "distinct"
+        }
+      ],
+      "expires": "2026-12-24",
+      "formation": "any",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Milano FC - Como 1907",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; formation not published by the sources checked (11 players assumed); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "reward": "Small Electrum Pack (5 Gold, 5 Silver, 7 consumables; tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Milano FC - Como 1907",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación no publicada por las fuentes consultadas (11 jugadores supuestos); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "reward": "Sobre electrum pequeño (5 oro, 5 plata, 7 consumibles; transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Milano FC - Como 1907",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie niet gepubliceerd door de geraadpleegde bronnen (11 spelers aangenomen); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "reward": "Klein electrum-pakket (5 goud, 5 zilver, 7 verbruiksartikelen; verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Marquee Matchups : Milano FC - Como 1907",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation non publiée par les sources consultées (11 joueurs supposés) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack Électrum (5 Or, 5 Argent, 7 consommables ; éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-arsenal-manutd",
+      "conds": [
+        {
+          "n": 76,
+          "t": "rating"
+        },
+        {
+          "n": 26,
+          "t": "chem"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "from",
+          "value": "Arsenal, Manchester United, Manchester Utd, Man Utd"
+        },
+        {
+          "field": "nation",
+          "n": 3,
+          "op": "min",
+          "t": "from",
+          "value": "Angleterre, England"
+        },
+        {
+          "field": "club",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 2,
+          "op": "min",
+          "t": "distinct"
+        }
+      ],
+      "expires": "2026-12-24",
+      "formation": "any",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Arsenal - Manchester United",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; formation not published by the sources checked (11 players assumed); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "reward": "Large Mixed Electrum Players Pack (4 Bronze, 6 Silver, 6 Gold; tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Arsenal - Manchester United",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación no publicada por las fuentes consultadas (11 jugadores supuestos); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "reward": "Sobre electrum mixto grande de jugadores (4 bronce, 6 plata, 6 oro; transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Arsenal - Manchester United",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie niet gepubliceerd door de geraadpleegde bronnen (11 spelers aangenomen); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "reward": "Groot gemengd electrum-spelerspakket (4 brons, 6 zilver, 6 goud; verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Marquee Matchups : Arsenal - Manchester United",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation non publiée par les sources consultées (11 joueurs supposés) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Grand pack Électrum mixte (4 Bronze, 6 Argent, 6 Or ; éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "announced": true,
+      "category": "ICÔNES",
+      "cid": "fc27-jairzinho-icon-winter-wildcards",
+      "expectedBy": "2026-12-18",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Jairzinho (Winter Wildcards ICON, Baby version)",
+          "note": "announced (leak reported by realsport101 and moddingway, not confirmed by EA): Winter Wildcards Team 1 ICON SBC, expected on 18 December at 18:00; predicted rating ~88 (prediction); score and requirements unknown",
+          "reward": "Jairzinho Winter Wildcards ICON card (Baby version)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Jairzinho (ICONO Winter Wildcards, versión Baby)",
+          "note": "anunciado (filtración publicada por realsport101 y moddingway, no confirmada por EA): SBC ICONO del equipo 1 de Winter Wildcards, previsto el 18 de diciembre a las 18:00; media prevista ~88 (predicción); puntuación y requisitos desconocidos",
+          "reward": "Carta ICONO Winter Wildcards de Jairzinho (versión Baby)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Jairzinho (Winter Wildcards ICON, Baby-versie)",
+          "note": "aangekondigd (lek gemeld door realsport101 en moddingway, niet bevestigd door EA): ICON-SBC van Winter Wildcards team 1, verwacht op 18 december om 18:00; voorspelde rating ~88 (voorspelling); score en eisen onbekend",
+          "reward": "Winter Wildcards ICON-kaart van Jairzinho (Baby-versie)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Jairzinho (ICÔNE Winter Wildcards, version Baby)",
+      "note": "annoncé (fuite relayée par realsport101 et moddingway, non confirmée par EA) : DCE ICÔNE de l'équipe 1 Winter Wildcards, attendu le 18 décembre à 18:00 ; note prévue ~88 (prédiction) ; score et conditions inconnus",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte ICÔNE Winter Wildcards de Jairzinho (version Baby)",
+      "rewardCount": 1,
+      "rewardMax": 90,
+      "rewardMin": 86,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-12-16T18:40:00Z"
+  "updatedAt": "2026-12-17T18:37:21Z"
 }
