@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84). Winter Wildcards Team 1 expected on 18 December at 18:00: 15 SBC or objective players per leaks (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), without knowing which will be SBCs or their requirements; daily \"Advent Calendar\" SBCs possible from 20 December (not confirmed). Announced but too vague: Schick, Wilson and Kluivert Foundations (dates unknown). TOTY expected around 15 January."
+      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84); Winter Wildcards Daily Login Upgrade (number of players and end date unknown). Announced but too vague: Winter Wildcards Team 2 on 25 December and Team 3 on 26 December (confirmed by EA), with new Player, Hero and ICON SBCs without details; other SBC or objective players from the leak (Tonali, Griezmann, Modrić, Hamšík, Dumfries, Quenda, De Paul, Bremer…) not released yet; daily \"Advent calendar\" SBCs possible from 20 December (not confirmed); Foundations Schick, Wilson and Kluivert (dates unknown). TOTY expected around 15 January."
     },
     "es": {
-      "note": "En línea pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84). Equipo 1 de Winter Wildcards previsto el 18 de diciembre a las 18:00: 15 jugadores de SBC u objetivos según filtraciones (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), sin saber cuáles serán SBC ni sus requisitos; SBC diarios de \"calendario de Adviento\" posibles desde el 20 de diciembre (no confirmado). Anunciados pero demasiado vagos: Fundamentos de Schick, Wilson y Kluivert (fechas desconocidas). TOTY previsto hacia el 15 de enero."
+      "note": "En juego pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84); Mejora de conexión diaria Winter Wildcards (número de jugadores y fecha de fin desconocidos). Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre y equipo 3 el 26 de diciembre (confirmado por EA), con nuevos SBC de jugadores, Héroes e ICONOS sin detalles; otros jugadores SBC u objetivos de la filtración (Tonali, Griezmann, Modrić, Hamšík, Dumfries, Quenda, De Paul, Bremer…) aún no publicados; SBC diarios de \"calendario de Adviento\" posibles desde el 20 de diciembre (no confirmado); Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). TOTY previsto hacia el 15 de enero."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84). Winter Wildcards team 1 verwacht op 18 december om 18:00: 15 SBC- of objective-spelers volgens lekken (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), zonder te weten welke SBC's worden of wat hun eisen zijn; dagelijkse \"adventskalender\"-SBC's mogelijk vanaf 20 december (niet bevestigd). Aangekondigd maar te vaag: Foundations van Schick, Wilson en Kluivert (data onbekend). TOTY verwacht rond 15 januari."
+      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84); Winter Wildcards dagelijkse login-upgrade (aantal spelers en einddatum onbekend). Aangekondigd maar te vaag: Winter Wildcards team 2 op 25 december en team 3 op 26 december (bevestigd door EA), met nieuwe SBC's voor spelers, Heroes en ICONs zonder details; andere SBC- of doelstellingsspelers uit het lek (Tonali, Griezmann, Modrić, Hamšík, Dumfries, Quenda, De Paul, Bremer…) nog niet uitgekomen; dagelijkse \"adventskalender\"-SBC's mogelijk vanaf 20 december (niet bevestigd); Basis Schick, Wilson en Kluivert (data onbekend). TOTY verwacht rond 15 januari."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84). Winter Wildcards équipe 1 attendu le 18 décembre à 18:00 : 15 joueurs DCE ou objectifs selon les fuites (Aimar, Hamšík, Tonali, Griezmann, Modrić, Adama Traoré, Dumfries, Quenda, De Paul, Bremer, Snowdon, De Winter, O'Reilly, Éverton Ribeiro), sans savoir lesquels seront des DCE ni leurs conditions ; DCE quotidiens « calendrier de l'Avent » possibles à partir du 20 décembre (non confirmé). Annoncés mais trop vagues : Fondations Schick, Wilson et Kluivert (dates inconnues). TOTY prévu vers le 15 janvier.",
+  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84) ; Amélioration connexion quotidienne Winter Wildcards (nombre de joueurs et date de fin inconnus). Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre et équipe 3 le 26 décembre (confirmé par EA), avec de nouveaux DCE joueurs, Héros et ICÔNES sans détails ; autres joueurs DCE ou objectifs de la fuite (Tonali, Griezmann, Modrić, Hamšík, Dumfries, Quenda, De Paul, Bremer…) pas encore sortis ; DCE quotidiens « calendrier de l'Avent » possibles à partir du 20 décembre (non confirmé) ; Fondations Schick, Wilson et Kluivert (dates inconnues). TOTY prévu vers le 15 janvier.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -572,176 +572,6 @@
       "verify": false
     },
     {
-      "category": "Joueurs",
-      "cid": "fc27-campaign-mix-pick",
-      "communityVerdict": "oui",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Campaign Mix Player Pick (1 of 3)",
-          "note": "new edition released 11 December; score 60 000 (futmind, fut.gg); up to 3 times per day (fut.gg); ends 18 December",
-          "reward": "1 player of your choice out of 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed or Thunderstruck; untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Elección de jugador Campaign Mix (1 de 3)",
-          "note": "nueva edición publicada el 11 de diciembre; puntuación 60 000 (futmind, fut.gg); hasta 3 veces al día (fut.gg); termina el 18 de diciembre",
-          "reward": "1 jugador a elegir entre 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed o Thunderstruck; intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Campaign Mix-spelerkeuze (1 uit 3)",
-          "note": "nieuwe editie uitgekomen op 11 december; score 60 000 (futmind, fut.gg); tot 3 keer per dag (fut.gg); eindigt op 18 december",
-          "reward": "1 speler naar keuze uit 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed of Thunderstruck; niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Choix de joueur Campaign Mix (1 parmi 3)",
-      "note": "nouvelle édition sortie le 11 décembre ; score 60 000 (futmind, fut.gg) ; jusqu'à 3 fois par jour (fut.gg) ; fin le 18 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "1 joueur au choix parmi 3 (Destined for Glory, Future Stars, Ultimate Scream, UEFA RTTK, Hall of FUT Unleashed ou Thunderstruck ; non éch.)",
-      "rewardTradeable": false,
-      "target": 60000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-baggio-icon-thunderstruck",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Roberto Baggio (Thunderstruck Icon): 45 OVR Challenge 1",
-          "note": "challenge 1 of 3 (300 000 in total), released 27 November; rated 92 according to fut.gg (futmind shows 91.9); per-challenge reward not specified",
-          "reward": "Pack (contents not specified)",
-          "set": "Roberto Baggio (Thunderstruck Icon)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Roberto Baggio (Icono Thunderstruck): Desafío 45 OVR 1",
-          "note": "desafío 1 de 3 (300 000 en total), publicado el 27 de noviembre; media 92 según fut.gg (futmind muestra 91,9); recompensa por desafío no especificada",
-          "reward": "Sobre (contenido no especificado)",
-          "set": "Roberto Baggio (Icono Thunderstruck)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Roberto Baggio (Thunderstruck-icoon): 45 OVR-uitdaging 1",
-          "note": "uitdaging 1 van 3 (300 000 in totaal), uitgekomen op 27 november; rating 92 volgens fut.gg (futmind toont 91,9); beloning per uitdaging niet vermeld",
-          "reward": "Pakket (inhoud niet vermeld)",
-          "set": "Roberto Baggio (Thunderstruck-icoon)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Roberto Baggio (ICÔNE Thunderstruck) : Défi 45 OVR 1",
-      "note": "défi 1 sur 3 (300 000 au total), sorti le 27 novembre ; note 92 selon fut.gg (futmind affiche 91,9) ; récompense par défi non précisée",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack (contenu non précisé)",
-      "set": "Roberto Baggio (ICÔNE Thunderstruck)",
-      "setRewardCount": 1,
-      "setRewardMax": 92,
-      "setRewardMin": 92,
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-baggio-icon-thunderstruck-2",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Roberto Baggio (Thunderstruck Icon): 45 OVR Challenge 2",
-          "note": "challenge 2 of 3 (300 000 in total), released 27 November; rated 92 according to fut.gg (futmind shows 91.9); per-challenge reward not specified",
-          "reward": "Pack (contents not specified)",
-          "set": "Roberto Baggio (Thunderstruck Icon)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Roberto Baggio (Icono Thunderstruck): Desafío 45 OVR 2",
-          "note": "desafío 2 de 3 (300 000 en total), publicado el 27 de noviembre; media 92 según fut.gg (futmind muestra 91,9); recompensa por desafío no especificada",
-          "reward": "Sobre (contenido no especificado)",
-          "set": "Roberto Baggio (Icono Thunderstruck)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Roberto Baggio (Thunderstruck-icoon): 45 OVR-uitdaging 2",
-          "note": "uitdaging 2 van 3 (300 000 in totaal), uitgekomen op 27 november; rating 92 volgens fut.gg (futmind toont 91,9); beloning per uitdaging niet vermeld",
-          "reward": "Pakket (inhoud niet vermeld)",
-          "set": "Roberto Baggio (Thunderstruck-icoon)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Roberto Baggio (ICÔNE Thunderstruck) : Défi 45 OVR 2",
-      "note": "défi 2 sur 3 (300 000 au total), sorti le 27 novembre ; note 92 selon fut.gg (futmind affiche 91,9) ; récompense par défi non précisée",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack (contenu non précisé)",
-      "set": "Roberto Baggio (ICÔNE Thunderstruck)",
-      "setRewardCount": 1,
-      "setRewardMax": 92,
-      "setRewardMin": 92,
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "ICÔNES",
-      "cid": "fc27-baggio-icon-thunderstruck-3",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Icons",
-          "name": "Roberto Baggio (Thunderstruck Icon): 45 OVR Challenge 3",
-          "note": "challenge 3 of 3 (300 000 in total), released 27 November; rated 92 according to fut.gg (futmind shows 91.9); per-challenge reward not specified",
-          "reward": "Pack (contents not specified)",
-          "set": "Roberto Baggio (Thunderstruck Icon)"
-        },
-        "es": {
-          "category": "Iconos",
-          "name": "Roberto Baggio (Icono Thunderstruck): Desafío 45 OVR 3",
-          "note": "desafío 3 de 3 (300 000 en total), publicado el 27 de noviembre; media 92 según fut.gg (futmind muestra 91,9); recompensa por desafío no especificada",
-          "reward": "Sobre (contenido no especificado)",
-          "set": "Roberto Baggio (Icono Thunderstruck)"
-        },
-        "nl": {
-          "category": "Iconen",
-          "name": "Roberto Baggio (Thunderstruck-icoon): 45 OVR-uitdaging 3",
-          "note": "uitdaging 3 van 3 (300 000 in totaal), uitgekomen op 27 november; rating 92 volgens fut.gg (futmind toont 91,9); beloning per uitdaging niet vermeld",
-          "reward": "Pakket (inhoud niet vermeld)",
-          "set": "Roberto Baggio (Thunderstruck-icoon)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Roberto Baggio (ICÔNE Thunderstruck) : Défi 45 OVR 3",
-      "note": "défi 3 sur 3 (300 000 au total), sorti le 27 novembre ; note 92 selon fut.gg (futmind affiche 91,9) ; récompense par défi non précisée",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack (contenu non précisé)",
-      "set": "Roberto Baggio (ICÔNE Thunderstruck)",
-      "setRewardCount": 1,
-      "setRewardMax": 92,
-      "setRewardMin": 92,
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
       "category": "ICÔNES",
       "cid": "fc27-lahm-icon-thunderstruck",
       "communityVerdict": "non",
@@ -914,138 +744,6 @@
       "setRewardMax": 90,
       "setRewardMin": 90,
       "target": 46000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-kolo-toure-barclaysmen",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Kolo Touré (PL Barclaysmen Hero): Yaya Touré",
-          "note": "challenge 1 of 3 (220 000 in total), released 4 December; Kolo Touré rated 88 per fodder.gg and fut.gg (futmind shows 88.9); estimated cost ~166 000 to 236 000 coins for the set",
-          "reward": "Yaya Touré PL Barclaysmen Icon loan (7 matches)",
-          "set": "Kolo Touré (PL Barclaysmen Hero)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Kolo Touré (Héroe PL Barclaysmen): Yaya Touré",
-          "note": "desafío 1 de 3 (220 000 en total), publicado el 4 de diciembre; Kolo Touré con media 88 según fodder.gg y fut.gg (futmind muestra 88,9); coste estimado ~166 000 a 236 000 monedas por el set",
-          "reward": "Cesión de Yaya Touré Icono PL Barclaysmen (7 partidos)",
-          "set": "Kolo Touré (Héroe PL Barclaysmen)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Kolo Touré (PL Barclaysmen-Hero): Yaya Touré",
-          "note": "uitdaging 1 van 3 (220 000 in totaal), uitgekomen op 4 december; Kolo Touré rating 88 volgens fodder.gg en fut.gg (futmind toont 88,9); geschatte kosten ~166 000 tot 236 000 munten voor de set",
-          "reward": "Huurkaart Yaya Touré PL Barclaysmen-Icoon (7 wedstrijden)",
-          "set": "Kolo Touré (PL Barclaysmen-Hero)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Kolo Touré (HÉROS PL Barclaysmen) : Yaya Touré",
-      "note": "défi 1 sur 3 (220 000 au total), sorti le 4 décembre ; note de Kolo Touré 88 d'après fodder.gg et fut.gg (futmind affiche 88,9) ; coût estimé ~166 000 à 236 000 crédits pour le set",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Prêt de Yaya Touré ICÔNE PL Barclaysmen (7 matchs)",
-      "set": "Kolo Touré (HÉROS PL Barclaysmen)",
-      "setRewardCount": 1,
-      "setRewardMax": 89,
-      "setRewardMin": 88,
-      "target": 20000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-kolo-toure-barclaysmen-2",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Kolo Touré (PL Barclaysmen Hero): 45 OVR Challenge 1",
-          "note": "challenge 2 of 3 (220 000 in total); Full set: Kolo Touré PL Barclaysmen Hero (CB, 88 per fodder.gg, 88.9 per futmind)",
-          "reward": "Large Gold Pack",
-          "set": "Kolo Touré (PL Barclaysmen Hero)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Kolo Touré (Héroe PL Barclaysmen): Desafío 45 OVR 1",
-          "note": "desafío 2 de 3 (220 000 en total); Set completo: Kolo Touré Héroe PL Barclaysmen (DFC, 88 según fodder.gg, 88,9 según futmind)",
-          "reward": "Sobre oro grande",
-          "set": "Kolo Touré (Héroe PL Barclaysmen)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Kolo Touré (PL Barclaysmen-Hero): 45 OVR-uitdaging 1",
-          "note": "uitdaging 2 van 3 (220 000 in totaal); Volledige set: Kolo Touré PL Barclaysmen-Hero (CB, 88 volgens fodder.gg, 88,9 volgens futmind)",
-          "reward": "Groot goud pakket",
-          "set": "Kolo Touré (PL Barclaysmen-Hero)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Kolo Touré (HÉROS PL Barclaysmen) : Défi 45 OVR 1",
-      "note": "défi 2 sur 3 (220 000 au total) ; Set complet : Kolo Touré HÉROS PL Barclaysmen (DC, 88 d'après fodder.gg, 88,9 d'après futmind)",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or",
-      "set": "Kolo Touré (HÉROS PL Barclaysmen)",
-      "setRewardCount": 1,
-      "setRewardMax": 89,
-      "setRewardMin": 88,
-      "target": 100000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-kolo-toure-barclaysmen-3",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Kolo Touré (PL Barclaysmen Hero): 45 OVR Challenge 2",
-          "note": "challenge 3 of 3 (220 000 in total); Full set: Kolo Touré PL Barclaysmen Hero (CB, 88 per fodder.gg, 88.9 per futmind)",
-          "reward": "Large Gold Pack",
-          "set": "Kolo Touré (PL Barclaysmen Hero)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Kolo Touré (Héroe PL Barclaysmen): Desafío 45 OVR 2",
-          "note": "desafío 3 de 3 (220 000 en total); Set completo: Kolo Touré Héroe PL Barclaysmen (DFC, 88 según fodder.gg, 88,9 según futmind)",
-          "reward": "Sobre oro grande",
-          "set": "Kolo Touré (Héroe PL Barclaysmen)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Kolo Touré (PL Barclaysmen-Hero): 45 OVR-uitdaging 2",
-          "note": "uitdaging 3 van 3 (220 000 in totaal); Volledige set: Kolo Touré PL Barclaysmen-Hero (CB, 88 volgens fodder.gg, 88,9 volgens futmind)",
-          "reward": "Groot goud pakket",
-          "set": "Kolo Touré (PL Barclaysmen-Hero)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Kolo Touré (HÉROS PL Barclaysmen) : Défi 45 OVR 2",
-      "note": "défi 3 sur 3 (220 000 au total) ; Set complet : Kolo Touré HÉROS PL Barclaysmen (DC, 88 d'après fodder.gg, 88,9 d'après futmind)",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Grand pack Or",
-      "set": "Kolo Touré (HÉROS PL Barclaysmen)",
-      "setRewardCount": 1,
-      "setRewardMax": 89,
-      "setRewardMin": 88,
-      "target": 100000,
       "type": "score",
       "verify": true
     },
@@ -1292,206 +990,6 @@
       "target": 75000,
       "type": "score",
       "verify": true
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-alvarado-squad-foundations",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Roberto Alvarado (Squad Foundations)",
-          "note": "released 11 December; score 15 000 (fodder.gg); estimated cost ~14 300 to 16 100 coins; ends 18 December",
-          "reward": "Roberto Alvarado Squad Foundations card (85, RM, Club Guadalajara)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Roberto Alvarado (Squad Foundations)",
-          "note": "publicado el 11 de diciembre; puntuación 15 000 (fodder.gg); coste estimado ~14 300 a 16 100 monedas; termina el 18 de diciembre",
-          "reward": "Carta Squad Foundations de Roberto Alvarado (85, MD, Club Guadalajara)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Roberto Alvarado (Squad Foundations)",
-          "note": "uitgekomen op 11 december; score 15 000 (fodder.gg); geschatte kosten ~14 300 tot 16 100 munten; eindigt op 18 december",
-          "reward": "Squad Foundations-kaart van Roberto Alvarado (85, RM, Club Guadalajara)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Roberto Alvarado (Squad Foundations)",
-      "note": "sorti le 11 décembre ; score 15 000 (fodder.gg) ; coût estimé ~14 300 à 16 100 crédits ; fin le 18 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Squad Foundations de Roberto Alvarado (85, MD, Club Guadalajara)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "target": 15000,
-      "type": "score",
-      "verify": true
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-83-totw-1-13-upgrade",
-      "communityVerdict": "non",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "83+ TOTW 1-13 Upgrade",
-          "note": "released 11 December; repeatable without limit; score 15 000 (futmind, fodder.gg); estimated cost ~14 300 to 15 000 coins; ends 18 December",
-          "reward": "Pack of 1 TOTW 83+ player (TOTW 1 to 13, untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 83+ TOTW 1-13",
-          "note": "publicada el 11 de diciembre; repetible sin límite; puntuación 15 000 (futmind, fodder.gg); coste estimado ~14 300 a 15 000 monedas; termina el 18 de diciembre",
-          "reward": "Sobre de 1 jugador TOTW 83+ (TOTW 1 a 13, intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "83+ TOTW 1-13 Upgrade",
-          "note": "uitgekomen op 11 december; onbeperkt herhaalbaar; score 15 000 (futmind, fodder.gg); geschatte kosten ~14 300 tot 15 000 munten; eindigt op 18 december",
-          "reward": "Pakket met 1 TOTW-speler 83+ (TOTW 1 tot 13, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 83+ TOTW 1-13",
-      "note": "sortie le 11 décembre ; refaisable sans limite ; score 15 000 (futmind, fodder.gg) ; coût estimé ~14 300 à 15 000 crédits ; fin le 18 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "Pack 1 joueur TOTW 83+ (TOTW 1 à 13, non éch.)",
-      "rewardCount": 1,
-      "rewardMin": 83,
-      "rewardTradeable": false,
-      "target": 15000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-campaign-mix-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "Campaign Mix Upgrade",
-          "note": "released 11 December; score 30 000 (futmind, fodder.gg); up to 5 times per day (fut.gg); estimated cost ~24 500 to 30 000 coins; ends 18 December",
-          "reward": "Pack of 1 Campaign Mix player (DFG, Future Stars, Ultimate Scream excluding Heroes, UEFA RTTK, Hall of FUT Unleashed or Thunderstruck excluding Icons)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora Campaign Mix",
-          "note": "publicada el 11 de diciembre; puntuación 30 000 (futmind, fodder.gg); hasta 5 veces al día (fut.gg); coste estimado ~24 500 a 30 000 monedas; termina el 18 de diciembre",
-          "reward": "Sobre de 1 jugador Campaign Mix (DFG, Future Stars, Ultimate Scream sin Héroes, UEFA RTTK, Hall of FUT Unleashed o Thunderstruck sin Iconos)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Campaign Mix Upgrade",
-          "note": "uitgekomen op 11 december; score 30 000 (futmind, fodder.gg); tot 5 keer per dag (fut.gg); geschatte kosten ~24 500 tot 30 000 munten; eindigt op 18 december",
-          "reward": "Pakket met 1 Campaign Mix-speler (DFG, Future Stars, Ultimate Scream zonder Heroes, UEFA RTTK, Hall of FUT Unleashed of Thunderstruck zonder Iconen)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration Campaign Mix",
-      "note": "sortie le 11 décembre ; score 30 000 (futmind, fodder.gg) ; jusqu'à 5 fois par jour (fut.gg) ; coût estimé ~24 500 à 30 000 crédits ; fin le 18 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 1 joueur Campaign Mix (DFG, Future Stars, Ultimate Scream hors HÉROS, UEFA RTTK, Hall of FUT Unleashed ou Thunderstruck hors ICÔNES)",
-      "target": 30000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-makaay-festive-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Roy Makaay (Festive Showdown Hero)",
-          "note": "released 12 December, not repeatable; score 100 000 (futwiz, fodder.gg, futmind); rated 88 (leak said 87); tied to the Bayern Munich – Werder Bremen match of 18 December; estimated cost ~97 000 to 131 000 coins; ends 18 December",
-          "reward": "Roy Makaay Festive Showdown Hero card (88, ST, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Roy Makaay (Héroe Festive Showdown)",
-          "note": "publicado el 12 de diciembre, no repetible; puntuación 100 000 (futwiz, fodder.gg, futmind); media 88 (la filtración decía 87); ligado al partido Bayern de Múnich – Werder Bremen del 18 de diciembre; coste estimado ~97 000 a 131 000 monedas; termina el 18 de diciembre",
-          "reward": "Carta Héroe Festive Showdown de Roy Makaay (88, DC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Roy Makaay (Festive Showdown-Hero)",
-          "note": "uitgekomen op 12 december, niet herhaalbaar; score 100 000 (futwiz, fodder.gg, futmind); rating 88 (lek zei 87); gekoppeld aan de wedstrijd Bayern München – Werder Bremen van 18 december; geschatte kosten ~97 000 tot 131 000 munten; eindigt op 18 december",
-          "reward": "Festive Showdown-Hero-kaart van Roy Makaay (88, SP, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Roy Makaay (HÉROS Festive Showdown)",
-      "note": "sorti le 12 décembre, non répétable ; score 100 000 (futwiz, fodder.gg, futmind) ; note 88 (la fuite annonçait 87) ; lié au match Bayern Munich – Werder Brême du 18 décembre ; coût estimé ~97 000 à 131 000 crédits ; fin le 18 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte HÉROS Festive Showdown de Roy Makaay (88, BU, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 100000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-pizarro-festive-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-18",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Claudio Pizarro (Festive Showdown Hero)",
-          "note": "released 12 December, not repeatable; score 100 000 (futwiz, fodder.gg); rated 88 (leak said 86); tied to the Bayern Munich – Werder Bremen match of 18 December; estimated cost ~97 000 to 133 000 coins; ends 18 December",
-          "reward": "Claudio Pizarro Festive Showdown Hero card (88, ST, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Claudio Pizarro (Héroe Festive Showdown)",
-          "note": "publicado el 12 de diciembre, no repetible; puntuación 100 000 (futwiz, fodder.gg); media 88 (la filtración decía 86); ligado al partido Bayern de Múnich – Werder Bremen del 18 de diciembre; coste estimado ~97 000 a 133 000 monedas; termina el 18 de diciembre",
-          "reward": "Carta Héroe Festive Showdown de Claudio Pizarro (88, DC, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Claudio Pizarro (Festive Showdown-Hero)",
-          "note": "uitgekomen op 12 december, niet herhaalbaar; score 100 000 (futwiz, fodder.gg); rating 88 (lek zei 86); gekoppeld aan de wedstrijd Bayern München – Werder Bremen van 18 december; geschatte kosten ~97 000 tot 133 000 munten; eindigt op 18 december",
-          "reward": "Festive Showdown-Hero-kaart van Claudio Pizarro (88, SP, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Claudio Pizarro (HÉROS Festive Showdown)",
-      "note": "sorti le 12 décembre, non répétable ; score 100 000 (futwiz, fodder.gg) ; note 88 (la fuite annonçait 86) ; lié au match Bayern Munich – Werder Brême du 18 décembre ; coût estimé ~97 000 à 133 000 crédits ; fin le 18 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte HÉROS Festive Showdown de Claudio Pizarro (88, BU, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 88,
-      "rewardMin": 88,
-      "rewardTradeable": false,
-      "target": 100000,
-      "type": "score",
-      "verify": false
     },
     {
       "category": "Joueurs",
@@ -2715,45 +2213,544 @@
       "verify": false
     },
     {
-      "announced": true,
       "category": "ICÔNES",
       "cid": "fc27-jairzinho-icon-winter-wildcards",
-      "expectedBy": "2026-12-18",
-      "expires": null,
+      "expires": "2027-01-08",
       "i18n": {
         "en": {
           "category": "Icons",
-          "name": "Jairzinho (Winter Wildcards ICON, Baby version)",
-          "note": "announced (leak reported by realsport101 and moddingway, not confirmed by EA): Winter Wildcards Team 1 ICON SBC, expected on 18 December at 18:00; predicted rating ~88 (prediction); score and requirements unknown",
-          "reward": "Jairzinho Winter Wildcards ICON card (Baby version)"
+          "name": "Jairzinho (Winter Wildcards ICON): 45 OVR Challenge 1",
+          "note": "released 18 December; set of 4 score challenges (315 000 in total); card rated 87 RW (also RM, LM, ST, LW), untradeable; estimated cost ~150 000 coins; ends 8 January at 19:00",
+          "reward": "Large Gold Pack (tradeable); Full set: Jairzinho Winter Wildcards ICON card (87, RW, untradeable)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
         },
         "es": {
           "category": "Iconos",
-          "name": "Jairzinho (ICONO Winter Wildcards, versión Baby)",
-          "note": "anunciado (filtración publicada por realsport101 y moddingway, no confirmada por EA): SBC ICONO del equipo 1 de Winter Wildcards, previsto el 18 de diciembre a las 18:00; media prevista ~88 (predicción); puntuación y requisitos desconocidos",
-          "reward": "Carta ICONO Winter Wildcards de Jairzinho (versión Baby)"
+          "name": "Jairzinho (ICONO Winter Wildcards): Desafío 45 OVR 1",
+          "note": "publicado el 18 de diciembre; set de 4 desafíos por puntuación (315 000 en total); carta 87 ED (también MD, MI, DC, EI), intransferible; coste estimado ~150 000 monedas; termina el 8 de enero a las 19:00",
+          "reward": "Sobre oro grande (transferible); Set completo: carta ICONO Winter Wildcards de Jairzinho (87, ED, intransferible)",
+          "set": "Jairzinho (ICONO Winter Wildcards)"
         },
         "nl": {
           "category": "Iconen",
-          "name": "Jairzinho (Winter Wildcards ICON, Baby-versie)",
-          "note": "aangekondigd (lek gemeld door realsport101 en moddingway, niet bevestigd door EA): ICON-SBC van Winter Wildcards team 1, verwacht op 18 december om 18:00; voorspelde rating ~88 (voorspelling); score en eisen onbekend",
-          "reward": "Winter Wildcards ICON-kaart van Jairzinho (Baby-versie)"
+          "name": "Jairzinho (Winter Wildcards ICON): 45 OVR-uitdaging 1",
+          "note": "uitgekomen op 18 december; set van 4 score-uitdagingen (315 000 in totaal); kaart 87 RV (ook RM, LM, SP, LV), niet verhandelbaar; geschatte kosten ~150 000 munten; eindigt op 8 januari om 19:00",
+          "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards ICON-kaart van Jairzinho (87, RV, niet verhandelbaar)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
         }
       },
       "kinds": "all",
       "maxOvr": 0,
       "minOvr": 45,
-      "name": "Jairzinho (ICÔNE Winter Wildcards, version Baby)",
-      "note": "annoncé (fuite relayée par realsport101 et moddingway, non confirmée par EA) : DCE ICÔNE de l'équipe 1 Winter Wildcards, attendu le 18 décembre à 18:00 ; note prévue ~88 (prédiction) ; score et conditions inconnus",
+      "name": "Jairzinho (ICÔNE Winter Wildcards) : Défi 45 OVR 1",
+      "note": "sorti le 18 décembre ; set de 4 défis au score (315 000 au total) ; carte 87 AD (aussi MD, MG, BU, AG), non éch. ; coût estimé ~150 000 crédits ; fin le 8 janvier à 19:00",
       "permanent": false,
       "repeat": 1,
-      "reward": "Carte ICÔNE Winter Wildcards de Jairzinho (version Baby)",
-      "rewardCount": 1,
-      "rewardMax": 90,
-      "rewardMin": 86,
+      "reward": "Grand pack Or (échangeable) ; Set complet : carte ICÔNE Winter Wildcards de Jairzinho (87, AD, non éch.)",
+      "rewardTradeable": true,
+      "set": "Jairzinho (ICÔNE Winter Wildcards)",
+      "setRewardCount": 1,
+      "setRewardMax": 87,
+      "setRewardMin": 87,
+      "target": 100000,
       "type": "score",
+      "verify": false
+    },
+    {
+      "category": "ICÔNES",
+      "cid": "fc27-jairzinho-icon-winter-wildcards-2",
+      "expires": "2027-01-08",
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Jairzinho (Winter Wildcards ICON): 45 OVR Challenge 2",
+          "note": "released 18 December; set of 4 score challenges (315 000 in total); card rated 87 RW (also RM, LM, ST, LW), untradeable; estimated cost ~150 000 coins; ends 8 January at 19:00",
+          "reward": "Large Gold Pack (tradeable); Full set: Jairzinho Winter Wildcards ICON card (87, RW, untradeable)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Jairzinho (ICONO Winter Wildcards): Desafío 45 OVR 2",
+          "note": "publicado el 18 de diciembre; set de 4 desafíos por puntuación (315 000 en total); carta 87 ED (también MD, MI, DC, EI), intransferible; coste estimado ~150 000 monedas; termina el 8 de enero a las 19:00",
+          "reward": "Sobre oro grande (transferible); Set completo: carta ICONO Winter Wildcards de Jairzinho (87, ED, intransferible)",
+          "set": "Jairzinho (ICONO Winter Wildcards)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Jairzinho (Winter Wildcards ICON): 45 OVR-uitdaging 2",
+          "note": "uitgekomen op 18 december; set van 4 score-uitdagingen (315 000 in totaal); kaart 87 RV (ook RM, LM, SP, LV), niet verhandelbaar; geschatte kosten ~150 000 munten; eindigt op 8 januari om 19:00",
+          "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards ICON-kaart van Jairzinho (87, RV, niet verhandelbaar)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Jairzinho (ICÔNE Winter Wildcards) : Défi 45 OVR 2",
+      "note": "sorti le 18 décembre ; set de 4 défis au score (315 000 au total) ; carte 87 AD (aussi MD, MG, BU, AG), non éch. ; coût estimé ~150 000 crédits ; fin le 8 janvier à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or (échangeable) ; Set complet : carte ICÔNE Winter Wildcards de Jairzinho (87, AD, non éch.)",
+      "rewardTradeable": true,
+      "set": "Jairzinho (ICÔNE Winter Wildcards)",
+      "setRewardCount": 1,
+      "setRewardMax": 87,
+      "setRewardMin": 87,
+      "target": 100000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "ICÔNES",
+      "cid": "fc27-jairzinho-icon-winter-wildcards-3",
+      "expires": "2027-01-08",
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Jairzinho (Winter Wildcards ICON): 45 OVR Challenge 3",
+          "note": "released 18 December; set of 4 score challenges (315 000 in total); card rated 87 RW (also RM, LM, ST, LW), untradeable; estimated cost ~150 000 coins; ends 8 January at 19:00",
+          "reward": "Large Gold Pack (tradeable); Full set: Jairzinho Winter Wildcards ICON card (87, RW, untradeable)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Jairzinho (ICONO Winter Wildcards): Desafío 45 OVR 3",
+          "note": "publicado el 18 de diciembre; set de 4 desafíos por puntuación (315 000 en total); carta 87 ED (también MD, MI, DC, EI), intransferible; coste estimado ~150 000 monedas; termina el 8 de enero a las 19:00",
+          "reward": "Sobre oro grande (transferible); Set completo: carta ICONO Winter Wildcards de Jairzinho (87, ED, intransferible)",
+          "set": "Jairzinho (ICONO Winter Wildcards)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Jairzinho (Winter Wildcards ICON): 45 OVR-uitdaging 3",
+          "note": "uitgekomen op 18 december; set van 4 score-uitdagingen (315 000 in totaal); kaart 87 RV (ook RM, LM, SP, LV), niet verhandelbaar; geschatte kosten ~150 000 munten; eindigt op 8 januari om 19:00",
+          "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards ICON-kaart van Jairzinho (87, RV, niet verhandelbaar)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Jairzinho (ICÔNE Winter Wildcards) : Défi 45 OVR 3",
+      "note": "sorti le 18 décembre ; set de 4 défis au score (315 000 au total) ; carte 87 AD (aussi MD, MG, BU, AG), non éch. ; coût estimé ~150 000 crédits ; fin le 8 janvier à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or (échangeable) ; Set complet : carte ICÔNE Winter Wildcards de Jairzinho (87, AD, non éch.)",
+      "rewardTradeable": true,
+      "set": "Jairzinho (ICÔNE Winter Wildcards)",
+      "setRewardCount": 1,
+      "setRewardMax": 87,
+      "setRewardMin": 87,
+      "target": 100000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "ICÔNES",
+      "cid": "fc27-jairzinho-icon-winter-wildcards-loan",
+      "expires": "2027-01-08",
+      "i18n": {
+        "en": {
+          "category": "Icons",
+          "name": "Jairzinho (Winter Wildcards ICON): On a Loan",
+          "note": "optional challenge of the set; gives the card on loan for 5 matches; released 18 December; set of 4 score challenges (315 000 in total); card rated 87 RW (also RM, LM, ST, LW), untradeable; estimated cost ~150 000 coins; ends 8 January at 19:00",
+          "reward": "Jairzinho Winter Wildcards ICON card (87, RW) on a 5-match loan (untradeable)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
+        },
+        "es": {
+          "category": "Iconos",
+          "name": "Jairzinho (ICONO Winter Wildcards): Cedido",
+          "note": "desafío opcional del set; da la carta cedida durante 5 partidos; publicado el 18 de diciembre; set de 4 desafíos por puntuación (315 000 en total); carta 87 ED (también MD, MI, DC, EI), intransferible; coste estimado ~150 000 monedas; termina el 8 de enero a las 19:00",
+          "reward": "Carta ICONO Winter Wildcards de Jairzinho (87, ED) cedida 5 partidos (intransferible)",
+          "set": "Jairzinho (ICONO Winter Wildcards)"
+        },
+        "nl": {
+          "category": "Iconen",
+          "name": "Jairzinho (Winter Wildcards ICON): Gehuurd",
+          "note": "optionele uitdaging van de set; geeft de kaart in huur voor 5 wedstrijden; uitgekomen op 18 december; set van 4 score-uitdagingen (315 000 in totaal); kaart 87 RV (ook RM, LM, SP, LV), niet verhandelbaar; geschatte kosten ~150 000 munten; eindigt op 8 januari om 19:00",
+          "reward": "Winter Wildcards ICON-kaart van Jairzinho (87, RV) gehuurd voor 5 wedstrijden (niet verhandelbaar)",
+          "set": "Jairzinho (Winter Wildcards ICON)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Jairzinho (ICÔNE Winter Wildcards) : En prêt",
+      "note": "défi facultatif du set ; donne la carte en prêt pour 5 matchs ; sorti le 18 décembre ; set de 4 défis au score (315 000 au total) ; carte 87 AD (aussi MD, MG, BU, AG), non éch. ; coût estimé ~150 000 crédits ; fin le 8 janvier à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte ICÔNE Winter Wildcards de Jairzinho (87, AD) en prêt 5 matchs (non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "set": "Jairzinho (ICÔNE Winter Wildcards)",
+      "setRewardCount": 1,
+      "setRewardMax": 87,
+      "setRewardMin": 87,
+      "target": 15000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-oreilly-winter-wildcards",
+      "expires": "2027-01-01",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Nico O'Reilly (Winter Wildcards): 45 OVR Challenge 1",
+          "note": "released 18 December; 2 score challenges (180 000 in total); card rated 88 CDM (Manchester City), untradeable; estimated cost ~86 000 coins; ends 1 January at 19:00",
+          "reward": "Large Gold Pack (tradeable); Full set: Nico O'Reilly Winter Wildcards card (88, CDM, untradeable)",
+          "set": "Nico O'Reilly (Winter Wildcards)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Nico O'Reilly (Winter Wildcards): Desafío 45 OVR 1",
+          "note": "publicado el 18 de diciembre; 2 desafíos por puntuación (180 000 en total); carta 88 MCD (Manchester City), intransferible; coste estimado ~86 000 monedas; termina el 1 de enero a las 19:00",
+          "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Nico O'Reilly (88, MCD, intransferible)",
+          "set": "Nico O'Reilly (Winter Wildcards)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Nico O'Reilly (Winter Wildcards): 45 OVR-uitdaging 1",
+          "note": "uitgekomen op 18 december; 2 score-uitdagingen (180 000 in totaal); kaart 88 CVM (Manchester City), niet verhandelbaar; geschatte kosten ~86 000 munten; eindigt op 1 januari om 19:00",
+          "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Nico O'Reilly (88, CVM, niet verhandelbaar)",
+          "set": "Nico O'Reilly (Winter Wildcards)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Nico O'Reilly (Winter Wildcards) : Défi 45 OVR 1",
+      "note": "sorti le 18 décembre ; 2 défis au score (180 000 au total) ; carte 88 MDC (Manchester City), non éch. ; coût estimé ~86 000 crédits ; fin le 1er janvier à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Nico O'Reilly (88, MDC, non éch.)",
+      "rewardTradeable": true,
+      "set": "Nico O'Reilly (Winter Wildcards)",
+      "setRewardCount": 1,
+      "setRewardMax": 88,
+      "setRewardMin": 88,
+      "target": 90000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-oreilly-winter-wildcards-2",
+      "expires": "2027-01-01",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Nico O'Reilly (Winter Wildcards): 45 OVR Challenge 2",
+          "note": "released 18 December; 2 score challenges (180 000 in total); card rated 88 CDM (Manchester City), untradeable; estimated cost ~86 000 coins; ends 1 January at 19:00",
+          "reward": "Large Gold Pack (tradeable); Full set: Nico O'Reilly Winter Wildcards card (88, CDM, untradeable)",
+          "set": "Nico O'Reilly (Winter Wildcards)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Nico O'Reilly (Winter Wildcards): Desafío 45 OVR 2",
+          "note": "publicado el 18 de diciembre; 2 desafíos por puntuación (180 000 en total); carta 88 MCD (Manchester City), intransferible; coste estimado ~86 000 monedas; termina el 1 de enero a las 19:00",
+          "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Nico O'Reilly (88, MCD, intransferible)",
+          "set": "Nico O'Reilly (Winter Wildcards)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Nico O'Reilly (Winter Wildcards): 45 OVR-uitdaging 2",
+          "note": "uitgekomen op 18 december; 2 score-uitdagingen (180 000 in totaal); kaart 88 CVM (Manchester City), niet verhandelbaar; geschatte kosten ~86 000 munten; eindigt op 1 januari om 19:00",
+          "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Nico O'Reilly (88, CVM, niet verhandelbaar)",
+          "set": "Nico O'Reilly (Winter Wildcards)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Nico O'Reilly (Winter Wildcards) : Défi 45 OVR 2",
+      "note": "sorti le 18 décembre ; 2 défis au score (180 000 au total) ; carte 88 MDC (Manchester City), non éch. ; coût estimé ~86 000 crédits ; fin le 1er janvier à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Nico O'Reilly (88, MDC, non éch.)",
+      "rewardTradeable": true,
+      "set": "Nico O'Reilly (Winter Wildcards)",
+      "setRewardCount": 1,
+      "setRewardMax": 88,
+      "setRewardMin": 88,
+      "target": 90000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-mcburnie-merry-guffmas",
+      "expires": "2026-12-25",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Oli McBurnie (Winter Wildcards, Merry Guffmas)",
+          "note": "released 18 December; 1 score challenge; estimated cost ~12 000 to 24 000 coins; ends 25 December at 19:00",
+          "reward": "Oli McBurnie Winter Wildcards card (87, ST, Hull City, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Oli McBurnie (Winter Wildcards, Merry Guffmas)",
+          "note": "publicado el 18 de diciembre; 1 desafío por puntuación; coste estimado ~12 000 a 24 000 monedas; termina el 25 de diciembre a las 19:00",
+          "reward": "Carta Winter Wildcards de Oli McBurnie (87, DC, Hull City, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Oli McBurnie (Winter Wildcards, Merry Guffmas)",
+          "note": "uitgekomen op 18 december; 1 score-uitdaging; geschatte kosten ~12 000 tot 24 000 munten; eindigt op 25 december om 19:00",
+          "reward": "Winter Wildcards-kaart van Oli McBurnie (87, SP, Hull City, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Oli McBurnie (Winter Wildcards, Merry Guffmas)",
+      "note": "sorti le 18 décembre ; 1 défi au score ; coût estimé ~12 000 à 24 000 crédits ; fin le 25 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Winter Wildcards d'Oli McBurnie (87, BU, Hull City, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "target": 25000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-86-campaign-mix-upgrade",
+      "expires": "2026-12-25",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "86+ Campaign Mix Upgrade",
+          "note": "released 18 December; repeatable; estimated cost ~31 500 coins; ends 25 December",
+          "reward": "1 Campaign Mix player 86+ (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 86+ Campaign Mix",
+          "note": "publicado el 18 de diciembre; repetible; coste estimado ~31 500 monedas; termina el 25 de diciembre",
+          "reward": "1 jugador Campaign Mix 86+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "86+ Campaign Mix-upgrade",
+          "note": "uitgekomen op 18 december; herhaalbaar; geschatte kosten ~31 500 munten; eindigt op 25 december",
+          "reward": "1 Campaign Mix-speler 86+ (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 86+ Campaign Mix",
+      "note": "sorti le 18 décembre ; refaisable ; coût estimé ~31 500 crédits ; fin le 25 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "1 joueur 86+ Campaign Mix (non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 86,
+      "rewardTradeable": false,
+      "target": 40000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-83-totw-1-14-upgrade",
+      "expires": "2026-12-25",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "83+ TOTW 1-14 Upgrade",
+          "note": "released 18 December; repeatable; estimated cost ~13 000 to 14 500 coins; ends 25 December",
+          "reward": "1 TOTW player 83+ (TOTW 1 to 14, untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 83+ TOTW 1-14",
+          "note": "publicado el 18 de diciembre; repetible; coste estimado ~13 000 a 14 500 monedas; termina el 25 de diciembre",
+          "reward": "1 jugador TOTW 83+ (TOTW 1 a 14, intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "83+ TOTW 1-14-upgrade",
+          "note": "uitgekomen op 18 december; herhaalbaar; geschatte kosten ~13 000 tot 14 500 munten; eindigt op 25 december",
+          "reward": "1 TOTW-speler 83+ (TOTW 1 tot 14, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 83+ TOTW 1-14",
+      "note": "sorti le 18 décembre ; refaisable ; coût estimé ~13 000 à 14 500 crédits ; fin le 25 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "1 joueur TOTW 83+ (TOTW 1 à 14, non éch.)",
+      "rewardCount": 1,
+      "rewardMin": 83,
+      "rewardTradeable": false,
+      "target": 15000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-campaign-mix-pick-1of4",
+      "expires": "2026-12-25",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Campaign Mix Player Pick (1 of 4)",
+          "note": "released 18 December; repeatable; minimum rating of the offered players not given by the source; estimated cost ~60 000 to 65 000 coins; ends 25 December",
+          "reward": "1 Campaign Mix player of your choice out of 4 (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Elección de jugador Campaign Mix (1 de 4)",
+          "note": "publicado el 18 de diciembre; repetible; la fuente no indica la media mínima de los jugadores ofrecidos; coste estimado ~60 000 a 65 000 monedas; termina el 25 de diciembre",
+          "reward": "1 jugador Campaign Mix a elegir entre 4 (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Keuze Campaign Mix-speler (1 uit 4)",
+          "note": "uitgekomen op 18 december; herhaalbaar; minimale rating van de aangeboden spelers niet vermeld door de bron; geschatte kosten ~60 000 tot 65 000 munten; eindigt op 25 december",
+          "reward": "1 Campaign Mix-speler naar keuze uit 4 (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Choix de joueur Campaign Mix (1 parmi 4)",
+      "note": "sorti le 18 décembre ; refaisable ; note minimale des joueurs proposés non précisée par la source ; coût estimé ~60 000 à 65 000 crédits ; fin le 25 décembre",
+      "permanent": false,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "1 joueur Campaign Mix au choix parmi 4 (non éch.)",
+      "rewardTradeable": false,
+      "target": 75000,
+      "type": "score",
+      "verify": true
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-ww-challenge-1",
+      "conds": [
+        {
+          "field": "club",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 3,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "n": 9,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 14,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-21",
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Winter Wildcards Challenge 1",
+          "note": "released 18 December, not repeatable; formation deduced from a published solution (fodder.gg); estimated cost ~3 000 coins; ends 21 December at 19:00",
+          "reward": "Gold Pack (9 Gold items incl. at least 2 players 75-82, untradeable)"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío Winter Wildcards 1",
+          "note": "publicado el 18 de diciembre, no repetible; formación deducida de una solución publicada (fodder.gg); coste estimado ~3 000 monedas; termina el 21 de diciembre a las 19:00",
+          "reward": "Sobre oro (9 objetos oro con al menos 2 jugadores 75-82, intransferible)"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Winter Wildcards-uitdaging 1",
+          "note": "uitgekomen op 18 december, niet herhaalbaar; formatie afgeleid uit een gepubliceerde oplossing (fodder.gg); geschatte kosten ~3 000 munten; eindigt op 21 december om 19:00",
+          "reward": "Goud pakket (9 gouden items waarvan minstens 2 spelers 75-82, niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Défi Winter Wildcards 1",
+      "note": "sorti le 18 décembre, non répétable ; formation déduite d'une solution publiée (fodder.gg) ; coût estimé ~3 000 crédits ; fin le 21 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack Or (9 objets Or dont au moins 2 joueurs 75-82, non éch.)",
+      "rewardCount": 2,
+      "rewardMax": 82,
+      "rewardMin": 75,
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-ww-crafting-upgrade",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2027-01-29",
+      "formation": "3-4-1-2",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Winter Wildcards Crafting Upgrade",
+          "note": "released 18 December; repeatable without limit, progresses the Crafting objective (100 times: 2x 85+ pack); 7 Gold players; formation deduced from a published solution (fodder.gg), to be checked; estimated cost ~4 500 coins; ends 29 January",
+          "reward": "5x 79+ Players Pack (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora Crafting Winter Wildcards",
+          "note": "publicado el 18 de diciembre; repetible sin límite, hace avanzar el objetivo Crafting (100 veces: sobre 2x 85+); 7 jugadores oro; formación deducida de una solución publicada (fodder.gg), por verificar; coste estimado ~4 500 monedas; termina el 29 de enero",
+          "reward": "Sobre 5x 79+ jugadores (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Winter Wildcards Crafting-upgrade",
+          "note": "uitgekomen op 18 december; onbeperkt herhaalbaar, telt mee voor de Crafting-doelstelling (100 keer: 2x 85+ pakket); 7 gouden spelers; formatie afgeleid uit een gepubliceerde oplossing (fodder.gg), te controleren; geschatte kosten ~4 500 munten; eindigt op 29 januari",
+          "reward": "5x 79+ spelerspakket (niet verhandelbaar)"
+        }
+      },
+      "layoutVerify": true,
+      "name": "Amélioration Crafting Winter Wildcards",
+      "note": "sorti le 18 décembre ; refaisable sans limite, fait progresser l'objectif Crafting (100 fois : pack 2x 85+) ; 7 joueurs Or ; formation déduite d'une solution publiée (fodder.gg), à vérifier ; coût estimé ~4 500 crédits ; fin le 29 janvier",
+      "permanent": false,
+      "players": 7,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 5x 79+ joueurs (non éch.)",
+      "rewardCount": 5,
+      "rewardMin": 79,
+      "rewardTradeable": false,
+      "type": "classic",
       "verify": true
     }
   ],
-  "updatedAt": "2026-12-17T18:37:21Z"
+  "updatedAt": "2026-12-18T18:45:00Z"
 }
