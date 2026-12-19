@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-18T19:23:47Z",
+ "updatedAt": "2026-12-19T19:23:01Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -50,7 +50,8 @@
   "TOTW 14",
   "ICÔNES Debut International",
   "Festive Showdown cartes spéciales de lancement (complément)",
-  "Squad Foundations DCE (Cristian Espinoza)"
+  "Squad Foundations DCE (Cristian Espinoza)",
+  "Ones to Watch (Rodrigo Mora)"
  ],
  "cards": [
   {
@@ -12390,6 +12391,86 @@
     67
    ],
    "added": "2026-12-18"
+  },
+  {
+   "name": "Adama Traoré",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "RM",
+    "LM",
+    "RW",
+    "LW"
+   ],
+   "nation": "Mali",
+   "iso": "ml",
+   "league": "LaLiga",
+   "club": "RC Deportivo",
+   "stats": [
+    93,
+    85,
+    75,
+    89,
+    47,
+    88
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Bremer",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Serie A",
+   "club": "Juventus",
+   "stats": [
+    86,
+    54,
+    61,
+    70,
+    88,
+    87
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Rodrigo Mora",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "CDM",
+    "CM",
+    "LM",
+    "ST",
+    "LW",
+    "RM"
+   ],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "Serie A",
+   "club": "AS Roma",
+   "stats": [
+    84,
+    73,
+    82,
+    85,
+    47,
+    51
+   ],
+   "wf": 4,
+   "sm": 4,
+   "promo": "Ones to Watch",
+   "added": "2026-12-19"
   }
  ]
 }
