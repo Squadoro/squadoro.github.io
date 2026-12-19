@@ -1644,6 +1644,55 @@
     67
    ],
    "added": "2026-12-18"
+  },
+  {
+   "name": "Adama Traoré",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "RM",
+    "LM",
+    "RW",
+    "LW"
+   ],
+   "nation": "Mali",
+   "iso": "ml",
+   "league": "LaLiga",
+   "club": "RC Deportivo",
+   "stats": [
+    93,
+    85,
+    75,
+    89,
+    47,
+    88
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Bremer",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Serie A",
+   "club": "Juventus",
+   "stats": [
+    86,
+    54,
+    61,
+    70,
+    88,
+    87
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-19"
   }
  ]
 }
