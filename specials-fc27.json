@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-19T19:23:01Z",
+ "updatedAt": "2026-12-20T19:23:12Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -12471,6 +12471,92 @@
    "sm": 4,
    "promo": "Ones to Watch",
    "added": "2026-12-19"
+  },
+  {
+   "name": "Geovany Quenda",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "Premier League",
+   "club": "Chelsea",
+   "stats": [
+    94,
+    82,
+    83,
+    87,
+    52,
+    80
+   ],
+   "playstyles": [
+    "Rapid+",
+    "Finesse Shot",
+    "Incisive Pass",
+    "Inventive",
+    "Technical",
+    "Whipped Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Alex Morgan",
+   "ovr": 87,
+   "kind": "icon",
+   "rare": true,
+   "pos": "RW",
+   "alt": [],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Lilian Thuram",
+   "ovr": 87,
+   "kind": "icon",
+   "rare": true,
+   "pos": "RB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Abedi Pelé",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "RW",
+   "alt": [],
+   "nation": "Ghana",
+   "iso": "gh",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Wesley Sneijder",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-20"
   }
  ]
 }
