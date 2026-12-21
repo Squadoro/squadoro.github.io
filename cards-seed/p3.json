@@ -1,6 +1,175 @@
 {
  "cards": [
   {
+   "name": "Alexander Schlager",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Autriche",
+   "iso": "at",
+   "league": "Bundesliga",
+   "club": "SV Werder Bremen",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Maya Le Tissier",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Barclays WSL",
+   "club": "Manchester Utd",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Benjamin White",
+   "ovr": 84,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Arsenal",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Luka Vušković",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Croatie",
+   "iso": "hr",
+   "league": "Premier League",
+   "club": "Brighton",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Jaheim Headley",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "EFL League Two",
+   "club": "Port Vale",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Nathan Ngoy",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Belgique",
+   "iso": "be",
+   "league": "Ligue 1",
+   "club": "LOSC Lille",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Svea Stoldt",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Frauen-Bundesliga",
+   "club": "Hamburger SV",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Dominik Szoboszlai",
+   "ovr": 87,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Hongrie",
+   "iso": "hu",
+   "league": "Premier League",
+   "club": "Liverpool",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Croix Bethune",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "États-Unis",
+   "iso": "us",
+   "league": "NWSL",
+   "club": "KC Current",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Bernadette Amani",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "Côte d'Ivoire",
+   "iso": "ci",
+   "league": "Frauen-Bundesliga",
+   "club": "FC Bayern München",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Derry Scherhant",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Bundesliga",
+   "club": "SC Freiburg",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Erling Haaland",
+   "ovr": 92,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Norvège",
+   "iso": "no",
+   "league": "Premier League",
+   "club": "Manchester City",
+   "added": "2026-11-18"
+  },
+  {
+   "name": "Ane Azkona",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "Athletic Club",
+   "added": "2026-11-18"
+  },
+  {
    "name": "Francesco Pio Esposito",
    "ovr": 80,
    "kind": "totw",
@@ -488,8 +657,6 @@
    "iso": "ge",
    "league": "Ligue 1",
    "club": "Paris SG",
-   "promo": "Ultimate Scream",
-   "added": "2026-11-15",
    "stats": [
     87,
     88,
@@ -499,7 +666,9 @@
     81
    ],
    "wf": 5,
-   "sm": 5
+   "sm": 5,
+   "promo": "Ultimate Scream",
+   "added": "2026-11-15"
   },
   {
    "name": "Federico Valverde",
@@ -656,8 +825,6 @@
    "iso": "dz",
    "league": "Ligue 1",
    "club": "OGC Nice",
-   "promo": "Ultimate Scream",
-   "added": "2026-11-15",
    "stats": [
     90,
     84,
@@ -667,7 +834,9 @@
     66
    ],
    "wf": 3,
-   "sm": 4
+   "sm": 4,
+   "promo": "Ultimate Scream",
+   "added": "2026-11-15"
   },
   {
    "name": "David Ginola",
@@ -1557,11 +1726,11 @@
    "rare": true,
    "pos": "LM",
    "alt": [],
-   "added": "2026-11-06",
    "nation": "Angleterre",
    "iso": "gb-eng",
    "league": "Premier League",
-   "club": "Chelsea"
+   "club": "Chelsea",
+   "added": "2026-11-06"
   },
   {
    "name": "Yasin Ayari",
@@ -1570,11 +1739,11 @@
    "rare": true,
    "pos": "CAM",
    "alt": [],
-   "added": "2026-11-06",
    "nation": "Suède",
    "iso": "se",
    "league": "Premier League",
-   "club": "Brighton"
+   "club": "Brighton",
+   "added": "2026-11-06"
   },
   {
    "name": "Bartosz Nowak",
@@ -1583,11 +1752,11 @@
    "rare": true,
    "pos": "LW",
    "alt": [],
-   "added": "2026-11-06",
    "nation": "Pologne",
    "iso": "pl",
    "league": "Ekstraklasa",
-   "club": "GKS Katowice"
+   "club": "GKS Katowice",
+   "added": "2026-11-06"
   },
   {
    "name": "Selen Altunkulak",
@@ -1596,11 +1765,11 @@
    "rare": true,
    "pos": "LM",
    "alt": [],
-   "added": "2026-11-06",
    "nation": "Turquie",
    "iso": "tr",
    "league": "Arkema Première Ligue",
-   "club": "Toulouse FC"
+   "club": "Toulouse FC",
+   "added": "2026-11-06"
   },
   {
    "name": "Samuel Mbangula",
@@ -1609,11 +1778,11 @@
    "rare": true,
    "pos": "LW",
    "alt": [],
-   "added": "2026-11-06",
    "nation": "Belgique",
    "iso": "be",
    "league": "Bundesliga",
-   "club": "SV Werder Bremen"
+   "club": "SV Werder Bremen",
+   "added": "2026-11-06"
   },
   {
    "name": "Gessime Yassine",
@@ -1622,126 +1791,11 @@
    "rare": true,
    "pos": "RW",
    "alt": [],
-   "added": "2026-11-06",
    "nation": "Maroc",
    "iso": "ma",
    "league": "Ligue 1",
-   "club": "Strasbourg"
-  },
-  {
-   "name": "Kerolin",
-   "ovr": 86,
-   "kind": "totw",
-   "rare": true,
-   "pos": "CAM",
-   "alt": [],
-   "nation": "Brésil",
-   "iso": "br",
-   "added": "2026-11-05",
-   "league": "Liga F",
-   "club": "FC Barcelona"
-  },
-  {
-   "name": "Jonny",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "RB",
-   "alt": [],
-   "promo": "Ultimate Scream",
-   "nation": "Espagne",
-   "iso": "es",
-   "league": "LaLiga",
-   "stats": [
-    85,
-    64,
-    82,
-    85,
-    81,
-    81
-   ],
-   "wf": 4,
-   "sm": 3,
-   "added": "2026-11-05",
-   "club": "D. Alavés"
-  },
-  {
-   "name": "Yannick Carrasco",
-   "ovr": 84,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LM",
-   "alt": [],
-   "nation": "Belgique",
-   "iso": "be",
-   "league": "ROSHN Saudi League",
-   "club": "Al Shabab",
-   "added": "2026-11-05"
-  },
-  {
-   "name": "Victoria Pelova",
-   "ovr": 82,
-   "kind": "totw",
-   "rare": true,
-   "pos": "CDM",
-   "alt": [],
-   "nation": "Pays-Bas",
-   "iso": "nl",
-   "league": "Barclays WSL",
-   "club": "Tottenham Hotspur",
-   "added": "2026-11-05"
-  },
-  {
-   "name": "Mads Pedersen",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LB",
-   "alt": [],
-   "club": "Hertha BSC",
-   "added": "2026-11-05",
-   "nation": "Danemark",
-   "iso": "dk",
-   "league": "Bundesliga 2"
-  },
-  {
-   "name": "Borja Sainz",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LW",
-   "alt": [],
-   "nation": "Espagne",
-   "iso": "es",
-   "added": "2026-11-05",
-   "league": "Liga Portugal",
-   "club": "FC Porto"
-  },
-  {
-   "name": "Aaron Collins",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "club": "MK Dons",
-   "added": "2026-11-05",
-   "nation": "Pays de Galles",
-   "iso": "gb-wls",
-   "league": "EFL League One"
-  },
-  {
-   "name": "Samuel Ballet",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LM",
-   "alt": [],
-   "added": "2026-11-05",
-   "nation": "Suisse",
-   "iso": "ch",
-   "league": "Süper Lig",
-   "club": "Amed Sportif Faaliyetler"
+   "club": "Strasbourg",
+   "added": "2026-11-06"
   }
  ]
 }

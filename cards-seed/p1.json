@@ -1,12 +1,387 @@
 {
  "cards": [
   {
+   "name": "Luka Modrić",
+   "ovr": 89,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM",
+    "LM",
+    "CAM",
+    "LW"
+   ],
+   "nation": "Croatie",
+   "iso": "hr",
+   "league": "Serie A",
+   "club": "Milano FC",
+   "stats": [
+    82,
+    85,
+    91,
+    90,
+    77,
+    68
+   ],
+   "wf": 5,
+   "sm": 4,
+   "playstyles": [
+    "Tiki Taka+",
+    "Pinged Pass",
+    "Long Ball Pass",
+    "Inventive",
+    "Jockey",
+    "Intercept",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Éverton Ribeiro",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM",
+    "CAM"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Liga do Brasil",
+   "club": "Bahia",
+   "stats": [
+    83,
+    87,
+    90,
+    89,
+    80,
+    80
+   ],
+   "wf": 3,
+   "sm": 5,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Joe Snowdon",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "RM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "EFL League Two",
+   "club": "Swindon Town",
+   "stats": [
+    90,
+    78,
+    83,
+    86,
+    81,
+    78
+   ],
+   "wf": 3,
+   "sm": 5,
+   "playstyles": [
+    "Quick Step+",
+    "Whipped Pass",
+    "Jockey",
+    "Intercept",
+    "Technical",
+    "First Touch"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Koni De Winter",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Belgique",
+   "iso": "be",
+   "league": "Serie A",
+   "club": "Milano FC",
+   "stats": [
+    80,
+    51,
+    71,
+    77,
+    87,
+    90
+   ],
+   "wf": 3,
+   "sm": 2,
+   "playstyles": [
+    "Bruiser+",
+    "Precision Header",
+    "Long Ball Pass",
+    "Block",
+    "Anticipate",
+    "Slide Tackle",
+    "Aerial Fortress"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Marek Hamšík",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "CM",
+    "CAM"
+   ],
+   "nation": "Slovaquie",
+   "iso": "sk",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "stats": [
+    85,
+    90,
+    89,
+    89,
+    77,
+    85
+   ],
+   "wf": 5,
+   "sm": 4,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Miku Kojima",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM",
+    "RM",
+    "RW"
+   ],
+   "nation": "Japon",
+   "iso": "jp",
+   "league": "Liga F",
+   "club": "Granada CF",
+   "stats": [
+    75,
+    75,
+    81,
+    85,
+    84,
+    80
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Claire Lelarge",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Arkema Première Ligue",
+   "club": "US Saint-Malo",
+   "stats": [
+    78,
+    72,
+    81,
+    84,
+    81,
+    87
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Raiderlín Carrasco",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "LM",
+    "LW"
+   ],
+   "nation": "Venezuela",
+   "iso": "ve",
+   "league": "Liga F",
+   "club": "Madrid CFF",
+   "stats": [
+    89,
+    70,
+    76,
+    84,
+    80,
+    81
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Paula León",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "Madrid CFF",
+   "stats": [
+    84,
+    84,
+    65,
+    82,
+    45,
+    74
+   ],
+   "wf": 4,
+   "sm": 3,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Aitana Zumárraga",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "CB",
+    "RM"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "SD Eibar",
+   "stats": [
+    84,
+    38,
+    73,
+    75,
+    84,
+    81
+   ],
+   "wf": 3,
+   "sm": 2,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Ana González",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [
+    "CB",
+    "CM"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "Madrid CFF",
+   "stats": [
+    77,
+    74,
+    80,
+    80,
+    82,
+    87
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Thirsa De Meester",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Belgique",
+   "iso": "be",
+   "league": "Liga F",
+   "club": "SD Eibar",
+   "stats": [
+    88,
+    82,
+    64,
+    84,
+    45,
+    72
+   ],
+   "wf": 3,
+   "sm": 3,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Simona Botero",
+   "ovr": 84,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "RB",
+    "CDM"
+   ],
+   "nation": "Colombie",
+   "iso": "co",
+   "league": "Liga F",
+   "club": "SD Eibar",
+   "stats": [
+    84,
+    53,
+    67,
+    68,
+    82,
+    85
+   ],
+   "wf": 3,
+   "sm": 2,
+   "promo": "Squad Foundations",
+   "added": "2026-12-21"
+  },
+  {
    "name": "Geovany Quenda",
    "ovr": 87,
    "kind": "special",
    "rare": true,
    "pos": "LW",
-   "alt": [],
+   "alt": [
+    "RM",
+    "CM",
+    "LM",
+    "CAM",
+    "RW"
+   ],
    "nation": "Portugal",
    "iso": "pt",
    "league": "Premier League",
@@ -19,6 +394,8 @@
     52,
     80
    ],
+   "wf": 4,
+   "sm": 4,
    "playstyles": [
     "Rapid+",
     "Finesse Shot",
@@ -141,11 +518,33 @@
    "kind": "special",
    "rare": true,
    "pos": "CDM",
-   "alt": [],
+   "alt": [
+    "CM"
+   ],
    "nation": "Espagne",
    "iso": "es",
    "league": "LaLiga",
    "club": "FC Barcelona",
+   "stats": [
+    83,
+    83,
+    91,
+    85,
+    88,
+    86
+   ],
+   "wf": 5,
+   "sm": 3,
+   "playstyles": [
+    "Anticipate+",
+    "Power Shot",
+    "Pinged Pass",
+    "Tiki Taka",
+    "Intercept",
+    "Aerial Fortress",
+    "Press Proven",
+    "Bruiser"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -197,11 +596,33 @@
    "kind": "special",
    "rare": true,
    "pos": "ST",
-   "alt": [],
+   "alt": [
+    "RM",
+    "LM",
+    "CAM"
+   ],
    "nation": "France",
    "iso": "fr",
    "league": "Ligue 1",
    "club": "Paris SG",
+   "stats": [
+    94,
+    85,
+    81,
+    90,
+    42,
+    70
+   ],
+   "wf": 4,
+   "sm": 4,
+   "playstyles": [
+    "Finesse Shot+",
+    "Low Driven Shot",
+    "Gamechanger",
+    "Rapid",
+    "First Touch",
+    "Quick Step"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -211,11 +632,33 @@
    "kind": "special",
    "rare": true,
    "pos": "CAM",
-   "alt": [],
+   "alt": [
+    "CM",
+    "ST"
+   ],
    "nation": "Argentine",
    "iso": "ar",
    "league": "Serie A",
    "club": "Lombardia FC",
+   "stats": [
+    86,
+    90,
+    90,
+    86,
+    70,
+    80
+   ],
+   "wf": 4,
+   "sm": 4,
+   "playstyles": [
+    "Tiki Taka+",
+    "Power Shot",
+    "Gamechanger",
+    "Technical",
+    "First Touch",
+    "Press Proven",
+    "Enforcer"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -225,11 +668,34 @@
    "kind": "special",
    "rare": true,
    "pos": "ST",
-   "alt": [],
+   "alt": [
+    "RM",
+    "CM",
+    "LM"
+   ],
    "nation": "Argentine",
    "iso": "ar",
    "league": "Serie A",
    "club": "Como",
+   "stats": [
+    90,
+    87,
+    85,
+    91,
+    61,
+    74
+   ],
+   "wf": 3,
+   "sm": 5,
+   "playstyles": [
+    "Low Driven Shot+",
+    "Finesse Shot",
+    "Incisive Pass",
+    "Pinged Pass",
+    "Technical",
+    "First Touch",
+    "Relentless"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -295,11 +761,34 @@
    "kind": "special",
    "rare": true,
    "pos": "ST",
-   "alt": [],
+   "alt": [
+    "RW",
+    "LW"
+   ],
    "nation": "Nigeria",
    "iso": "ng",
    "league": "Süper Lig",
    "club": "Galatasaray",
+   "stats": [
+    91,
+    88,
+    69,
+    85,
+    53,
+    88
+   ],
+   "wf": 4,
+   "sm": 3,
+   "playstyles": [
+    "Power Shot+",
+    "Finesse Shot",
+    "Chip Shot",
+    "Dead Ball",
+    "Precision Header",
+    "Acrobatic",
+    "Low Driven Shot",
+    "Gamechanger"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -377,8 +866,24 @@
    "iso": "gb-eng",
    "league": "Premier League",
    "club": "Manchester City",
+   "stats": [
+    88,
+    75,
+    83,
+    85,
+    88,
+    86
+   ],
    "wf": 4,
    "sm": 4,
+   "playstyles": [
+    "Pinged Pass+",
+    "Jockey",
+    "Intercept",
+    "Press Proven",
+    "Technical",
+    "Power Shot"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -393,6 +898,24 @@
    "iso": "gb-sct",
    "league": "Premier League",
    "club": "Hull City",
+   "stats": [
+    86,
+    88,
+    82,
+    84,
+    43,
+    90
+   ],
+   "wf": 4,
+   "sm": 4,
+   "playstyles": [
+    "Low Driven Shot+",
+    "Finesse Shot",
+    "Power Shot",
+    "Gamechanger",
+    "Press Proven",
+    "Enforcer"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -538,6 +1061,24 @@
    "iso": "br",
    "league": "ICÔNES",
    "club": "ICÔNES",
+   "stats": [
+    92,
+    87,
+    84,
+    89,
+    45,
+    71
+   ],
+   "wf": 4,
+   "sm": 5,
+   "playstyles": [
+    "Low Driven Shot+",
+    "Gamechanger",
+    "Power Shot",
+    "Rapid",
+    "Quick Step",
+    "Trickster"
+   ],
    "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
@@ -602,6 +1143,7 @@
     48,
     67
    ],
+   "promo": "Winter Wildcards",
    "added": "2026-12-18"
   },
   {
@@ -2095,197 +2637,6 @@
    "club": "HÉROS",
    "promo": "PL Barclaysmen",
    "added": "2026-12-05"
-  },
-  {
-   "name": "Seko Fofana",
-   "ovr": 86,
-   "kind": "special",
-   "rare": true,
-   "pos": "CM",
-   "alt": [],
-   "nation": "Côte d'Ivoire",
-   "iso": "ci",
-   "league": "Ligue 1",
-   "club": "Stade Rennais FC",
-   "promo": "FC Heritage",
-   "added": "2026-12-05"
-  },
-  {
-   "name": "Thierry Henry",
-   "ovr": 92,
-   "kind": "icon",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "France",
-   "iso": "fr",
-   "league": "ICÔNES",
-   "club": "ICÔNES",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Rio Ferdinand",
-   "ovr": 90,
-   "kind": "icon",
-   "rare": true,
-   "pos": "CB",
-   "alt": [],
-   "nation": "Angleterre",
-   "iso": "gb-eng",
-   "league": "ICÔNES",
-   "club": "ICÔNES",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Kolo Touré",
-   "ovr": 88,
-   "kind": "hero",
-   "rare": true,
-   "pos": "CB",
-   "alt": [],
-   "nation": "Côte d'Ivoire",
-   "iso": "ci",
-   "league": "Premier League",
-   "club": "HÉROS",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Daniel Sturridge",
-   "ovr": 89,
-   "kind": "hero",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Angleterre",
-   "iso": "gb-eng",
-   "league": "Premier League",
-   "club": "HÉROS",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Carlos Tévez",
-   "ovr": 89,
-   "kind": "hero",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Argentine",
-   "iso": "ar",
-   "league": "Premier League",
-   "club": "HÉROS",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Morten Gamst Pedersen",
-   "ovr": 89,
-   "kind": "hero",
-   "rare": true,
-   "pos": "LM",
-   "alt": [],
-   "nation": "Norvège",
-   "iso": "no",
-   "league": "Premier League",
-   "club": "HÉROS",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Jermain Defoe",
-   "ovr": 88,
-   "kind": "hero",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Angleterre",
-   "iso": "gb-eng",
-   "league": "Premier League",
-   "club": "HÉROS",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Rafael van der Vaart",
-   "ovr": 88,
-   "kind": "hero",
-   "rare": true,
-   "pos": "CAM",
-   "alt": [],
-   "nation": "Pays-Bas",
-   "iso": "nl",
-   "league": "Premier League",
-   "club": "HÉROS",
-   "promo": "PL Barclaysmen",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "Yassir Zabiri",
-   "ovr": 86,
-   "kind": "special",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Maroc",
-   "iso": "ma",
-   "league": "LaLiga",
-   "club": "R. Racing Club",
-   "promo": "POTM",
-   "added": "2026-12-04"
-  },
-  {
-   "name": "David Alaba",
-   "ovr": 87,
-   "kind": "special",
-   "rare": true,
-   "pos": "CB",
-   "alt": [],
-   "nation": "Autriche",
-   "iso": "at",
-   "league": "Serie A",
-   "club": "Udinese",
-   "stats": [
-    81,
-    75,
-    86,
-    83,
-    88,
-    84
-   ],
-   "wf": 4,
-   "sm": 3,
-   "promo": "Thunderstruck",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "Noa Lang",
-   "ovr": 86,
-   "kind": "special",
-   "rare": true,
-   "pos": "LM",
-   "alt": [],
-   "nation": "Pays-Bas",
-   "iso": "nl",
-   "league": "Serie A",
-   "club": "SSC Napoli",
-   "promo": "Thunderstruck",
-   "added": "2026-12-03"
-  },
-  {
-   "name": "Roman Celentano",
-   "ovr": 82,
-   "kind": "totw",
-   "rare": true,
-   "pos": "GK",
-   "alt": [],
-   "nation": "États-Unis",
-   "iso": "us",
-   "league": "MLS",
-   "club": "FC Cincinnati",
-   "added": "2026-12-02"
   }
  ]
 }
