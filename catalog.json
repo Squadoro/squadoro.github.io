@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Live but not included for lack of reliable requirements: Gallery Milestone (7 challenges, final reward Paula León 84); Winter Wildcards Daily Login Upgrade (number of players and end date unknown). Announced but too vague: Winter Wildcards Team 2 on 25 December and Team 3 on 26 December (confirmed by EA), with new Player, Hero and ICON SBCs without details; other SBC or objective players from the leak (Tonali, Griezmann, Modrić, Aimar, Dumfries, De Paul, De Winter, Snowdon, Éverton Ribeiro…) expected before 25 December, requirements unknown; Foundations Schick, Wilson and Kluivert (dates unknown). TOTY expected around 15 January."
+      "note": "Announced but too vague: Winter Wildcards Team 2 on 25 December and a further release on 26 December (confirmed by EA), possible SBCs without details; El Shaarawy 87 (leak without date, release type unknown); other SBC or objective players from the leak (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), no requirements or date; Foundations Schick, Wilson and Kluivert (dates unknown). December POTMs expected in January, winners unknown. TOTY expected around 15 January."
     },
     "es": {
-      "note": "En juego pero no incluidos por falta de requisitos fiables: Gallery Milestone (7 desafíos, recompensa final Paula León 84); Mejora de conexión diaria Winter Wildcards (número de jugadores y fecha de fin desconocidos). Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre y equipo 3 el 26 de diciembre (confirmado por EA), con nuevos SBC de jugadores, Héroes e ICONOS sin detalles; otros jugadores SBC u objetivos de la filtración (Tonali, Griezmann, Modrić, Aimar, Dumfries, De Paul, De Winter, Snowdon, Éverton Ribeiro…) esperados antes del 25 de diciembre, requisitos desconocidos; Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). TOTY previsto hacia el 15 de enero."
+      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre y nuevo lanzamiento el 26 de diciembre (confirmado por EA), posibles SBC sin detalles; El Shaarawy 87 (filtración sin fecha, tipo de lanzamiento desconocido); otros jugadores SBC u objetivos de la filtración (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha; Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
     },
     "nl": {
-      "note": "Live maar niet opgenomen bij gebrek aan betrouwbare eisen: Gallery Milestone (7 uitdagingen, eindbeloning Paula León 84); Winter Wildcards dagelijkse login-upgrade (aantal spelers en einddatum onbekend). Aangekondigd maar te vaag: Winter Wildcards team 2 op 25 december en team 3 op 26 december (bevestigd door EA), met nieuwe SBC's voor spelers, Heroes en ICONs zonder details; andere SBC- of doelstellingsspelers uit het lek (Tonali, Griezmann, Modrić, Aimar, Dumfries, De Paul, De Winter, Snowdon, Éverton Ribeiro…) verwacht vóór 25 december, eisen onbekend; Basis Schick, Wilson en Kluivert (data onbekend). TOTY verwacht rond 15 januari."
+      "note": "Aangekondigd maar te vaag: Winter Wildcards team 2 op 25 december en een nieuwe release op 26 december (bevestigd door EA), mogelijke SBC's zonder details; El Shaarawy 87 (lek zonder datum, soort release onbekend); andere SBC- of doelstellingsspelers uit het lek (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum; Basis Schick, Wilson en Kluivert (data onbekend). POTM's van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
     }
   },
-  "note": "En ligne mais non inclus faute de conditions fiables : Gallery Milestone (7 défis, récompense finale Paula León 84) ; Amélioration connexion quotidienne Winter Wildcards (nombre de joueurs et date de fin inconnus). Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre et équipe 3 le 26 décembre (confirmé par EA), avec de nouveaux DCE joueurs, Héros et ICÔNES sans détails ; autres joueurs DCE ou objectifs de la fuite (Tonali, Griezmann, Modrić, Aimar, Dumfries, De Paul, De Winter, Snowdon, Éverton Ribeiro…) attendus avant le 25 décembre, sans conditions connues ; Fondations Schick, Wilson et Kluivert (dates inconnues). TOTY prévu vers le 15 janvier.",
+  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre et nouvelle sortie le 26 décembre (confirmé par EA), DCE éventuels sans détails ; El Shaarawy 87 (fuite sans date, type de sortie inconnu) ; autres joueurs DCE ou objectifs de la fuite (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date ; Fondations Schick, Wilson et Kluivert (dates inconnues). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -396,7 +396,6 @@
           "reward": "Pakket met 1 gouden speler 75+ (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration Argent",
       "note": "répétable",
       "permanent": true,
@@ -440,7 +439,6 @@
           "reward": "2 zilveren spelerspakketten (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration Bronze",
       "note": "répétable",
       "permanent": true,
@@ -737,135 +735,6 @@
     },
     {
       "category": "Mises à niveau",
-      "cid": "fc27-80-gold-player-pick",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 2,
-          "op": "min",
-          "t": "quality"
-        }
-      ],
-      "expires": "2026-12-21",
-      "formation": "4-3-3 (2)",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "80+ Gold Player Pick (1 of 3)",
-          "note": "new edition released 14 December; repeatable without limit; 5 Gold players; formation and number of players taken from the futwiz page of the previous edition; estimated cost ~3 000 to 3 300 coins; ends 21 December at 18:00",
-          "reward": "1 Gold 80+ player of your choice out of 3 (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Elección de jugador oro 80+ (1 de 3)",
-          "note": "nueva edición publicada el 14 de diciembre; repetible sin límite; 5 jugadores oro; formación y número de jugadores tomados de la página futwiz de la edición anterior; coste estimado ~3 000 a 3 300 monedas; termina el 21 de diciembre a las 18:00",
-          "reward": "1 jugador oro 80+ a elegir entre 3 (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "Keuze gouden speler 80+ (1 uit 3)",
-          "note": "nieuwe editie uitgekomen op 14 december; onbeperkt herhaalbaar; 5 gouden spelers; formatie en aantal spelers overgenomen van de futwiz-pagina van de vorige editie; geschatte kosten ~3 000 tot 3 300 munten; eindigt op 21 december om 18:00",
-          "reward": "1 gouden speler 80+ naar keuze uit 3 (niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Choix de joueur Or 80+ (1 parmi 3)",
-      "note": "nouvelle édition sortie le 14 décembre ; refaisable sans limite ; 5 joueurs Or ; formation et nombre de joueurs repris de la page futwiz de l'édition précédente ; coût estimé ~3 000 à 3 300 crédits ; fin le 21 décembre à 18:00",
-      "permanent": false,
-      "players": 5,
-      "repeat": 1,
-      "repeatable": true,
-      "reward": "1 joueur Or 80+ au choix parmi 3 (non éch.)",
-      "rewardCount": 1,
-      "rewardMin": 80,
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-vivian-festive-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-21",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Dani Vivian (Festive Showdown)",
-          "note": "released 15 December, not repeatable; score 70 000 (fut.gg, futmind, fodder.gg); card rated 86 (the leak said 87); tied to the Athletic Club – Real Betis match of 21 December; ends 21 December",
-          "reward": "Dani Vivian Festive Showdown card (86, CB, Athletic Club, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Dani Vivian (Festive Showdown)",
-          "note": "publicado el 15 de diciembre, no repetible; puntuación 70 000 (fut.gg, futmind, fodder.gg); carta 86 (la filtración decía 87); ligada al partido Athletic Club – Real Betis del 21 de diciembre; termina el 21 de diciembre",
-          "reward": "Carta Festive Showdown de Dani Vivian (86, DFC, Athletic Club, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Dani Vivian (Festive Showdown)",
-          "note": "uitgekomen op 15 december, niet herhaalbaar; score 70 000 (fut.gg, futmind, fodder.gg); kaart 86 (het lek meldde 87); gekoppeld aan de wedstrijd Athletic Club – Real Betis van 21 december; eindigt op 21 december",
-          "reward": "Festive Showdown-kaart van Dani Vivian (86, CB, Athletic Club, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Dani Vivian (Festive Showdown)",
-      "note": "sorti le 15 décembre, non répétable ; score 70 000 (fut.gg, futmind, fodder.gg) ; carte 86 (la fuite annonçait 87) ; liée au match Athletic Club – Real Betis du 21 décembre ; fin le 21 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Festive Showdown de Dani Vivian (86, DC, Athletic Club, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 70000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-natan-festive-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-21",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Natan (Festive Showdown)",
-          "note": "released 15 December, not repeatable; score 70 000 (fut.gg, futmind, fodder.gg); card rated 86 (the leak said 87); tied to the Athletic Club – Real Betis match of 21 December; ends 21 December",
-          "reward": "Natan Festive Showdown card (86, CB, Real Betis, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Natan (Festive Showdown)",
-          "note": "publicado el 15 de diciembre, no repetible; puntuación 70 000 (fut.gg, futmind, fodder.gg); carta 86 (la filtración decía 87); ligada al partido Athletic Club – Real Betis del 21 de diciembre; termina el 21 de diciembre",
-          "reward": "Carta Festive Showdown de Natan (86, DFC, Real Betis, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Natan (Festive Showdown)",
-          "note": "uitgekomen op 15 december, niet herhaalbaar; score 70 000 (fut.gg, futmind, fodder.gg); kaart 86 (het lek meldde 87); gekoppeld aan de wedstrijd Athletic Club – Real Betis van 21 december; eindigt op 21 december",
-          "reward": "Festive Showdown-kaart van Natan (86, CB, Real Betis, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Natan (Festive Showdown)",
-      "note": "sorti le 15 décembre, non répétable ; score 70 000 (fut.gg, futmind, fodder.gg) ; carte 86 (la fuite annonçait 87) ; liée au match Athletic Club – Real Betis du 21 décembre ; fin le 21 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Festive Showdown de Natan (86, DC, Real Betis, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 70000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
       "cid": "fc27-85-upgrade",
       "communityVerdict": "selon",
       "expires": "2026-12-22",
@@ -873,19 +742,19 @@
         "en": {
           "category": "Upgrades",
           "name": "85+ Upgrade",
-          "note": "released 15 December; can be done once per day (refreshes daily); score 5 000 (fut.gg, futmind, fodder.gg); estimated cost ~5 000 to 8 200 coins; ends 22 December",
+          "note": "released 15 December; can be done 3 times per day (refreshes daily); score 5 000 (fut.gg, futmind, fodder.gg); estimated cost ~5 000 to 8 200 coins; ends 22 December",
           "reward": "Pack of 1 Gold 85+ player (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 85+",
-          "note": "publicado el 15 de diciembre; se puede hacer una vez al día (se renueva cada día); puntuación 5 000 (fut.gg, futmind, fodder.gg); coste estimado ~5 000 a 8 200 monedas; termina el 22 de diciembre",
+          "note": "publicado el 15 de diciembre; se puede hacer 3 veces al día (se renueva cada día); puntuación 5 000 (fut.gg, futmind, fodder.gg); coste estimado ~5 000 a 8 200 monedas; termina el 22 de diciembre",
           "reward": "Sobre de 1 jugador oro 85+ (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "85+ Upgrade",
-          "note": "uitgekomen op 15 december; één keer per dag te doen (wordt dagelijks vernieuwd); score 5 000 (fut.gg, futmind, fodder.gg); geschatte kosten ~5 000 tot 8 200 munten; eindigt op 22 december",
+          "note": "uitgekomen op 15 december; 3 keer per dag te doen (wordt dagelijks vernieuwd); score 5 000 (fut.gg, futmind, fodder.gg); geschatte kosten ~5 000 tot 8 200 munten; eindigt op 22 december",
           "reward": "Pakket met 1 gouden speler 85+ (niet verhandelbaar)"
         }
       },
@@ -893,7 +762,7 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration 85+",
-      "note": "sorti le 15 décembre ; refaisable une fois par jour (se renouvelle chaque jour) ; score 5 000 (fut.gg, futmind, fodder.gg) ; coût estimé ~5 000 à 8 200 crédits ; fin le 22 décembre",
+      "note": "sorti le 15 décembre ; refaisable 3 fois par jour (se renouvelle chaque jour) ; score 5 000 (fut.gg, futmind, fodder.gg) ; coût estimé ~5 000 à 8 200 crédits ; fin le 22 décembre",
       "permanent": false,
       "repeat": 1,
       "reward": "Pack 1 joueur Or 85+ (non éch.)",
@@ -1262,25 +1131,24 @@
         "en": {
           "category": "Upgrades",
           "name": "10x 82+ Upgrade",
-          "note": "released 17 December; can be done 3 times per day (refreshes daily); formation 4-2-3-1 and 11 players taken from the futwiz page of the previous edition; ends 12 January per futmind, 14 January per other sources; estimated cost ~17 000 to 18 000 coins",
+          "note": "released 17 December; can be done 3 times per day (refreshes daily); 4-2-3-1 formation and 11 players (futwiz); ends 12 January; estimated cost ~17 000 to 18 000 coins",
           "reward": "Pack of 10 Gold 82+ players (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 10x 82+",
-          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día (se renueva cada día); formación 4-2-3-1 y 11 jugadores tomados de la página futwiz de la edición anterior; termina el 12 de enero según futmind, el 14 según otras fuentes; coste estimado ~17 000 a 18 000 monedas",
+          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día (se renueva cada día); formación 4-2-3-1 y 11 jugadores (futwiz); termina el 12 de enero; coste estimado ~17 000 a 18 000 monedas",
           "reward": "Sobre de 10 jugadores oro 82+ (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "10x 82+ Upgrade",
-          "note": "uitgekomen op 17 december; 3 keer per dag te doen (wordt dagelijks vernieuwd); formatie 4-2-3-1 en 11 spelers overgenomen van de futwiz-pagina van de vorige editie; eindigt op 12 januari volgens futmind, op 14 januari volgens andere bronnen; geschatte kosten ~17 000 tot 18 000 munten",
+          "note": "uitgekomen op 17 december; 3 keer per dag te doen (wordt dagelijks vernieuwd); formatie 4-2-3-1 en 11 spelers (futwiz); eindigt op 12 januari; geschatte kosten ~17 000 tot 18 000 munten",
           "reward": "Pakket met 10 gouden spelers 82+ (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration 10x 82+",
-      "note": "sorti le 17 décembre ; refaisable 3 fois par jour (se renouvelle chaque jour) ; formation 4-2-3-1 et 11 joueurs repris de la page futwiz de l'édition précédente ; fin le 12 janvier selon futmind, le 14 selon d'autres sources ; coût estimé ~17 000 à 18 000 crédits",
+      "note": "sorti le 17 décembre ; refaisable 3 fois par jour (se renouvelle chaque jour) ; formation 4-2-3-1 et 11 joueurs (futwiz) ; fin le 12 janvier ; coût estimé ~17 000 à 18 000 crédits",
       "permanent": false,
       "players": 11,
       "repeat": 1,
@@ -1289,7 +1157,7 @@
       "rewardMin": 82,
       "rewardTradeable": false,
       "type": "classic",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -1315,25 +1183,24 @@
         "en": {
           "category": "Upgrades",
           "name": "Daily Gold Upgrade",
-          "note": "released 17 December; can be done 3 times per day; requirements per fodder.gg; 10 players and 4-4-2 formation inferred from a published solution (no goalkeeper); ends 14 January",
+          "note": "released 17 December; can be done 3 times per day; 10 players and 4-4-2 formation (futwiz); ends 14 January",
           "reward": "Pack of 10 Gold 75-82 players, no TOTW or campaign items (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora oro diaria",
-          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día; requisitos según fodder.gg; 10 jugadores y formación 4-4-2 deducidos de una solución publicada (sin portero); termina el 14 de enero",
+          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día; 10 jugadores y formación 4-4-2 (futwiz); termina el 14 de enero",
           "reward": "Sobre de 10 jugadores oro 75-82, sin TOTW ni cartas de campaña (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Dagelijkse Goud Upgrade",
-          "note": "uitgekomen op 17 december; 3 keer per dag te doen; eisen volgens fodder.gg; 10 spelers en formatie 4-4-2 afgeleid uit een gepubliceerde oplossing (geen keeper); eindigt op 14 januari",
+          "note": "uitgekomen op 17 december; 3 keer per dag te doen; 10 spelers en formatie 4-4-2 (futwiz); eindigt op 14 januari",
           "reward": "Pakket met 10 gouden spelers 75-82, zonder TOTW of campagnekaarten (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration Or quotidienne",
-      "note": "sorti le 17 décembre ; refaisable 3 fois par jour ; conditions d'après fodder.gg ; 10 joueurs et formation 4-4-2 déduits d'une solution publiée (gardien absent) ; fin le 14 janvier",
+      "note": "sorti le 17 décembre ; refaisable 3 fois par jour ; 10 joueurs et formation 4-4-2 (futwiz) ; fin le 14 janvier",
       "permanent": false,
       "players": 10,
       "repeat": 1,
@@ -1343,7 +1210,7 @@
       "rewardMin": 75,
       "rewardTradeable": false,
       "type": "classic",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -1363,32 +1230,31 @@
         "en": {
           "category": "Upgrades",
           "name": "Daily Silver Upgrade",
-          "note": "released 17 December; can be done every day; requirement: at least 1 Silver player (fodder.gg); number of players (1) and 4-3-3 formation inferred from a single published solution; ends 14 January",
+          "note": "released 17 December; can be done 3 times per day; requirement: at least 1 Silver player; 1 player, 4-3-3 formation (futwiz); ends 14 January",
           "reward": "Large pack of 12 Silver players (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora plata diaria",
-          "note": "publicado el 17 de diciembre; se puede hacer cada día; requisito: al menos 1 jugador de plata (fodder.gg); número de jugadores (1) y formación 4-3-3 deducidos de una sola solución publicada; termina el 14 de enero",
+          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día; requisito: al menos 1 jugador de plata; 1 jugador, formación 4-3-3 (futwiz); termina el 14 de enero",
           "reward": "Sobre grande de 12 jugadores de plata (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Dagelijkse Zilver Upgrade",
-          "note": "uitgekomen op 17 december; elke dag te doen; eis: minstens 1 zilveren speler (fodder.gg); aantal spelers (1) en formatie 4-3-3 afgeleid uit één gepubliceerde oplossing; eindigt op 14 januari",
+          "note": "uitgekomen op 17 december; 3 keer per dag te doen; eis: minstens 1 zilveren speler; 1 speler, formatie 4-3-3 (futwiz); eindigt op 14 januari",
           "reward": "Groot pakket met 12 zilveren spelers (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration Argent quotidienne",
-      "note": "sorti le 17 décembre ; refaisable chaque jour ; condition : au moins 1 joueur Argent (fodder.gg) ; nombre de joueurs (1) et formation 4-3-3 déduits d'une seule solution publiée ; fin le 14 janvier",
+      "note": "sorti le 17 décembre ; refaisable 3 fois par jour ; condition : au moins 1 joueur Argent ; 1 joueur, formation 4-3-3 (futwiz) ; fin le 14 janvier",
       "permanent": false,
       "players": 1,
       "repeat": 1,
       "reward": "Grand pack 12 joueurs Argent (non éch.)",
       "rewardTradeable": false,
       "type": "classic",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -1408,32 +1274,31 @@
         "en": {
           "category": "Upgrades",
           "name": "Daily Bronze Upgrade",
-          "note": "released 17 December; can be done every day; requirement: at least 1 Bronze player (fodder.gg); number of players (1) and 4-3-3 formation inferred from a single published solution; ends 14 January",
+          "note": "released 17 December; can be done 3 times per day; requirement: at least 1 Bronze player; 1 player, 4-3-3 formation (futwiz); ends 14 January",
           "reward": "Large pack of 12 Bronze players (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora bronce diaria",
-          "note": "publicado el 17 de diciembre; se puede hacer cada día; requisito: al menos 1 jugador de bronce (fodder.gg); número de jugadores (1) y formación 4-3-3 deducidos de una sola solución publicada; termina el 14 de enero",
+          "note": "publicado el 17 de diciembre; se puede hacer 3 veces al día; requisito: al menos 1 jugador de bronce; 1 jugador, formación 4-3-3 (futwiz); termina el 14 de enero",
           "reward": "Sobre grande de 12 jugadores de bronce (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Dagelijkse Brons Upgrade",
-          "note": "uitgekomen op 17 december; elke dag te doen; eis: minstens 1 bronzen speler (fodder.gg); aantal spelers (1) en formatie 4-3-3 afgeleid uit één gepubliceerde oplossing; eindigt op 14 januari",
+          "note": "uitgekomen op 17 december; 3 keer per dag te doen; eis: minstens 1 bronzen speler; 1 speler, formatie 4-3-3 (futwiz); eindigt op 14 januari",
           "reward": "Groot pakket met 12 bronzen spelers (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration Bronze quotidienne",
-      "note": "sorti le 17 décembre ; refaisable chaque jour ; condition : au moins 1 joueur Bronze (fodder.gg) ; nombre de joueurs (1) et formation 4-3-3 déduits d'une seule solution publiée ; fin le 14 janvier",
+      "note": "sorti le 17 décembre ; refaisable 3 fois par jour ; condition : au moins 1 joueur Bronze ; 1 joueur, formation 4-3-3 (futwiz) ; fin le 14 janvier",
       "permanent": false,
       "players": 1,
       "repeat": 1,
       "reward": "Grand pack 12 joueurs Bronze (non éch.)",
       "rewardTradeable": false,
       "type": "classic",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Défis",
@@ -1475,28 +1340,27 @@
         "en": {
           "category": "Challenges",
           "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 4-3-3 formation inferred from a published solution (fodder.gg); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 4-3-3 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
           "reward": "Large pack of 12 Silver players (tradeable)",
           "set": "Marquee Matchups"
         },
         "es": {
           "category": "Desafíos",
           "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 4-3-3 deducida de una solución publicada (fodder.gg); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 4-3-3 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
           "reward": "Sobre grande de 12 jugadores de plata (transferible)",
           "set": "Marquee Matchups"
         },
         "nl": {
           "category": "Uitdagingen",
           "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 4-3-3 afgeleid uit een gepubliceerde oplossing (fodder.gg); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 4-3-3 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
           "reward": "Groot pakket met 12 zilveren spelers (verhandelbaar)",
           "set": "Marquee Matchups"
         }
       },
-      "layoutVerify": true,
       "name": "Marquee Matchups : RB Leipzig - Borussia Dortmund",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-3-3 déduite d'une solution publiée (fodder.gg) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-3-3 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
       "permanent": false,
       "players": 11,
       "repeat": 1,
@@ -1547,33 +1411,32 @@
         }
       ],
       "expires": "2026-12-24",
-      "formation": "any",
+      "formation": "3-5-2",
       "i18n": {
         "en": {
           "category": "Challenges",
           "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; formation not published by the sources checked (11 players assumed); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 3-5-2 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
           "reward": "Small pack of 6 Gold players (tradeable)",
           "set": "Marquee Matchups"
         },
         "es": {
           "category": "Desafíos",
           "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación no publicada por las fuentes consultadas (11 jugadores supuestos); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 3-5-2 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
           "reward": "Sobre pequeño de 6 jugadores oro (transferible)",
           "set": "Marquee Matchups"
         },
         "nl": {
           "category": "Uitdagingen",
           "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie niet gepubliceerd door de geraadpleegde bronnen (11 spelers aangenomen); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 3-5-2 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
           "reward": "Klein pakket met 6 gouden spelers (verhandelbaar)",
           "set": "Marquee Matchups"
         }
       },
-      "layoutVerify": true,
       "name": "Marquee Matchups : FC Barcelona - Real Sociedad",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation non publiée par les sources consultées (11 joueurs supposés) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 3-5-2 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
       "permanent": false,
       "players": 11,
       "repeat": 1,
@@ -1623,33 +1486,32 @@
         }
       ],
       "expires": "2026-12-24",
-      "formation": "any",
+      "formation": "4-1-4-1",
       "i18n": {
         "en": {
           "category": "Challenges",
           "name": "Marquee Matchups: Milano FC - Como 1907",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; formation not published by the sources checked (11 players assumed); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 4-1-4-1 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
           "reward": "Small Electrum Pack (5 Gold, 5 Silver, 7 consumables; tradeable)",
           "set": "Marquee Matchups"
         },
         "es": {
           "category": "Desafíos",
           "name": "Marquee Matchups: Milano FC - Como 1907",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación no publicada por las fuentes consultadas (11 jugadores supuestos); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 4-1-4-1 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
           "reward": "Sobre electrum pequeño (5 oro, 5 plata, 7 consumibles; transferible)",
           "set": "Marquee Matchups"
         },
         "nl": {
           "category": "Uitdagingen",
           "name": "Marquee Matchups: Milano FC - Como 1907",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie niet gepubliceerd door de geraadpleegde bronnen (11 spelers aangenomen); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 4-1-4-1 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
           "reward": "Klein electrum-pakket (5 goud, 5 zilver, 7 verbruiksartikelen; verhandelbaar)",
           "set": "Marquee Matchups"
         }
       },
-      "layoutVerify": true,
       "name": "Marquee Matchups : Milano FC - Como 1907",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation non publiée par les sources consultées (11 joueurs supposés) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-1-4-1 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
       "permanent": false,
       "players": 11,
       "repeat": 1,
@@ -1700,33 +1562,32 @@
         }
       ],
       "expires": "2026-12-24",
-      "formation": "any",
+      "formation": "3-4-3",
       "i18n": {
         "en": {
           "category": "Challenges",
           "name": "Marquee Matchups: Arsenal - Manchester United",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; formation not published by the sources checked (11 players assumed); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
+          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 3-4-3 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
           "reward": "Large Mixed Electrum Players Pack (4 Bronze, 6 Silver, 6 Gold; tradeable)",
           "set": "Marquee Matchups"
         },
         "es": {
           "category": "Desafíos",
           "name": "Marquee Matchups: Arsenal - Manchester United",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación no publicada por las fuentes consultadas (11 jugadores supuestos); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
+          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 3-4-3 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
           "reward": "Sobre electrum mixto grande de jugadores (4 bronce, 6 plata, 6 oro; transferible)",
           "set": "Marquee Matchups"
         },
         "nl": {
           "category": "Uitdagingen",
           "name": "Marquee Matchups: Arsenal - Manchester United",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie niet gepubliceerd door de geraadpleegde bronnen (11 spelers aangenomen); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
+          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 3-4-3 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
           "reward": "Groot gemengd electrum-spelerspakket (4 brons, 6 zilver, 6 goud; verhandelbaar)",
           "set": "Marquee Matchups"
         }
       },
-      "layoutVerify": true,
       "name": "Marquee Matchups : Arsenal - Manchester United",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation non publiée par les sources consultées (11 joueurs supposés) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
+      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 3-4-3 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
       "permanent": false,
       "players": 11,
       "repeat": 1,
@@ -2058,19 +1919,19 @@
         "en": {
           "category": "Upgrades",
           "name": "86+ Campaign Mix Upgrade",
-          "note": "released 18 December; repeatable; estimated cost ~31 500 coins; ends 25 December",
+          "note": "released 18 December; can be done 3 times per day; estimated cost ~31 500 coins; ends 25 December",
           "reward": "1 Campaign Mix player 86+ (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora 86+ Campaign Mix",
-          "note": "publicado el 18 de diciembre; repetible; coste estimado ~31 500 monedas; termina el 25 de diciembre",
+          "note": "publicado el 18 de diciembre; se puede hacer 3 veces al día; coste estimado ~31 500 monedas; termina el 25 de diciembre",
           "reward": "1 jugador Campaign Mix 86+ (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "86+ Campaign Mix-upgrade",
-          "note": "uitgekomen op 18 december; herhaalbaar; geschatte kosten ~31 500 munten; eindigt op 25 december",
+          "note": "uitgekomen op 18 december; 3 keer per dag te doen; geschatte kosten ~31 500 munten; eindigt op 25 december",
           "reward": "1 Campaign Mix-speler 86+ (niet verhandelbaar)"
         }
       },
@@ -2078,10 +1939,9 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Amélioration 86+ Campaign Mix",
-      "note": "sorti le 18 décembre ; refaisable ; coût estimé ~31 500 crédits ; fin le 25 décembre",
+      "note": "sorti le 18 décembre ; refaisable 3 fois par jour ; coût estimé ~31 500 crédits ; fin le 25 décembre",
       "permanent": false,
       "repeat": 1,
-      "repeatable": true,
       "reward": "1 joueur 86+ Campaign Mix (non éch.)",
       "rewardCount": 1,
       "rewardMin": 86,
@@ -2139,19 +1999,19 @@
         "en": {
           "category": "Upgrades",
           "name": "Campaign Mix Player Pick (1 of 4)",
-          "note": "released 18 December; repeatable; minimum rating of the offered players not given by the source; estimated cost ~60 000 to 65 000 coins; ends 25 December",
+          "note": "released 18 December; can be done once per day; minimum rating of the offered players not given by the source; estimated cost ~60 000 to 65 000 coins; ends 25 December",
           "reward": "1 Campaign Mix player of your choice out of 4 (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Elección de jugador Campaign Mix (1 de 4)",
-          "note": "publicado el 18 de diciembre; repetible; la fuente no indica la media mínima de los jugadores ofrecidos; coste estimado ~60 000 a 65 000 monedas; termina el 25 de diciembre",
+          "note": "publicado el 18 de diciembre; se puede hacer una vez al día; la fuente no indica la media mínima de los jugadores ofrecidos; coste estimado ~60 000 a 65 000 monedas; termina el 25 de diciembre",
           "reward": "1 jugador Campaign Mix a elegir entre 4 (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Keuze Campaign Mix-speler (1 uit 4)",
-          "note": "uitgekomen op 18 december; herhaalbaar; minimale rating van de aangeboden spelers niet vermeld door de bron; geschatte kosten ~60 000 tot 65 000 munten; eindigt op 25 december",
+          "note": "uitgekomen op 18 december; één keer per dag te doen; minimale rating van de aangeboden spelers niet vermeld door de bron; geschatte kosten ~60 000 tot 65 000 munten; eindigt op 25 december",
           "reward": "1 Campaign Mix-speler naar keuze uit 4 (niet verhandelbaar)"
         }
       },
@@ -2159,83 +2019,14 @@
       "maxOvr": 0,
       "minOvr": 45,
       "name": "Choix de joueur Campaign Mix (1 parmi 4)",
-      "note": "sorti le 18 décembre ; refaisable ; note minimale des joueurs proposés non précisée par la source ; coût estimé ~60 000 à 65 000 crédits ; fin le 25 décembre",
+      "note": "sorti le 18 décembre ; refaisable une fois par jour ; note minimale des joueurs proposés non précisée par la source ; coût estimé ~60 000 à 65 000 crédits ; fin le 25 décembre",
       "permanent": false,
       "repeat": 1,
-      "repeatable": true,
       "reward": "1 joueur Campaign Mix au choix parmi 4 (non éch.)",
       "rewardTradeable": false,
       "target": 75000,
       "type": "score",
       "verify": true
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-ww-challenge-1",
-      "conds": [
-        {
-          "field": "club",
-          "n": 4,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "nation",
-          "n": 3,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "n": 9,
-          "op": "min",
-          "q": 1,
-          "t": "qcount"
-        },
-        {
-          "n": 0,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 14,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-21",
-      "formation": "4-4-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Winter Wildcards Challenge 1",
-          "note": "released 18 December, not repeatable; formation deduced from a published solution (fodder.gg); estimated cost ~3 000 coins; ends 21 December at 19:00",
-          "reward": "Gold Pack (9 Gold items incl. at least 2 players 75-82, untradeable)"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío Winter Wildcards 1",
-          "note": "publicado el 18 de diciembre, no repetible; formación deducida de una solución publicada (fodder.gg); coste estimado ~3 000 monedas; termina el 21 de diciembre a las 19:00",
-          "reward": "Sobre oro (9 objetos oro con al menos 2 jugadores 75-82, intransferible)"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Winter Wildcards-uitdaging 1",
-          "note": "uitgekomen op 18 december, niet herhaalbaar; formatie afgeleid uit een gepubliceerde oplossing (fodder.gg); geschatte kosten ~3 000 munten; eindigt op 21 december om 19:00",
-          "reward": "Goud pakket (9 gouden items waarvan minstens 2 spelers 75-82, niet verhandelbaar)"
-        }
-      },
-      "layoutVerify": true,
-      "name": "Défi Winter Wildcards 1",
-      "note": "sorti le 18 décembre, non répétable ; formation déduite d'une solution publiée (fodder.gg) ; coût estimé ~3 000 crédits ; fin le 21 décembre à 19:00",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Pack Or (9 objets Or dont au moins 2 joueurs 75-82, non éch.)",
-      "rewardCount": 2,
-      "rewardMax": 82,
-      "rewardMin": 75,
-      "rewardTradeable": false,
-      "type": "classic",
-      "verify": false
     },
     {
       "category": "Mises à niveau",
@@ -2248,30 +2039,29 @@
         }
       ],
       "expires": "2027-01-29",
-      "formation": "3-4-1-2",
+      "formation": "3-5-2",
       "i18n": {
         "en": {
           "category": "Upgrades",
           "name": "Winter Wildcards Crafting Upgrade",
-          "note": "released 18 December; repeatable without limit, progresses the Crafting objective (100 times: 2x 85+ pack); 7 Gold players; formation deduced from a published solution (fodder.gg), to be checked; estimated cost ~4 500 coins; ends 29 January",
+          "note": "released 18 December; repeatable without limit, progresses the Crafting objective (100 times: 2x 85+ pack); 7 Gold players; 3-5-2 formation (futwiz); estimated cost ~4 500 coins; ends 29 January",
           "reward": "5x 79+ Players Pack (untradeable)"
         },
         "es": {
           "category": "Mejoras",
           "name": "Mejora Crafting Winter Wildcards",
-          "note": "publicado el 18 de diciembre; repetible sin límite, hace avanzar el objetivo Crafting (100 veces: sobre 2x 85+); 7 jugadores oro; formación deducida de una solución publicada (fodder.gg), por verificar; coste estimado ~4 500 monedas; termina el 29 de enero",
+          "note": "publicado el 18 de diciembre; repetible sin límite, hace avanzar el objetivo Crafting (100 veces: sobre 2x 85+); 7 jugadores oro; formación 3-5-2 (futwiz); coste estimado ~4 500 monedas; termina el 29 de enero",
           "reward": "Sobre 5x 79+ jugadores (intransferible)"
         },
         "nl": {
           "category": "Upgrades",
           "name": "Winter Wildcards Crafting-upgrade",
-          "note": "uitgekomen op 18 december; onbeperkt herhaalbaar, telt mee voor de Crafting-doelstelling (100 keer: 2x 85+ pakket); 7 gouden spelers; formatie afgeleid uit een gepubliceerde oplossing (fodder.gg), te controleren; geschatte kosten ~4 500 munten; eindigt op 29 januari",
+          "note": "uitgekomen op 18 december; onbeperkt herhaalbaar, telt mee voor de Crafting-doelstelling (100 keer: 2x 85+ pakket); 7 gouden spelers; formatie 3-5-2 (futwiz); geschatte kosten ~4 500 munten; eindigt op 29 januari",
           "reward": "5x 79+ spelerspakket (niet verhandelbaar)"
         }
       },
-      "layoutVerify": true,
       "name": "Amélioration Crafting Winter Wildcards",
-      "note": "sorti le 18 décembre ; refaisable sans limite, fait progresser l'objectif Crafting (100 fois : pack 2x 85+) ; 7 joueurs Or ; formation déduite d'une solution publiée (fodder.gg), à vérifier ; coût estimé ~4 500 crédits ; fin le 29 janvier",
+      "note": "sorti le 18 décembre ; refaisable sans limite, fait progresser l'objectif Crafting (100 fois : pack 2x 85+) ; 7 joueurs Or ; formation 3-5-2 (futwiz) ; coût estimé ~4 500 crédits ; fin le 29 janvier",
       "permanent": false,
       "players": 7,
       "repeat": 1,
@@ -2281,7 +2071,7 @@
       "rewardMin": 79,
       "rewardTradeable": false,
       "type": "classic",
-      "verify": true
+      "verify": false
     },
     {
       "category": "Joueurs",
@@ -2544,6 +2334,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-quenda-winter-wildcards",
+      "communityVerdict": "oui",
       "expires": "2026-12-27",
       "i18n": {
         "en": {
@@ -2584,6 +2375,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-hamsik-winter-wildcards",
+      "communityVerdict": "selon",
       "expires": "2027-01-03",
       "i18n": {
         "en": {
@@ -2628,6 +2420,7 @@
     {
       "category": "Joueurs",
       "cid": "fc27-hamsik-winter-wildcards-2",
+      "communityVerdict": "selon",
       "expires": "2027-01-03",
       "i18n": {
         "en": {
@@ -2840,7 +2633,573 @@
       "target": 120000,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-modric-winter-wildcards",
+      "communityVerdict": "selon",
+      "expires": "2026-12-28",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Luka Modrić (Winter Wildcards)",
+          "note": "released 21 December, not repeatable; score 75 000 (futmind, futwiz, fut.gg); estimated cost ~47 000 to 61 000 coins; ends 28 December at 19:00",
+          "reward": "Luka Modrić Winter Wildcards card (89, CM, Milano FC, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Luka Modrić (Winter Wildcards)",
+          "note": "publicado el 21 de diciembre, no repetible; puntuación 75 000 (futmind, futwiz, fut.gg); coste estimado ~47 000 a 61 000 monedas; termina el 28 de diciembre a las 19:00",
+          "reward": "Carta Winter Wildcards de Luka Modrić (89, MC, Milano FC, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Luka Modrić (Winter Wildcards)",
+          "note": "uitgekomen op 21 december, niet herhaalbaar; score 75 000 (futmind, futwiz, fut.gg); geschatte kosten ~47 000 tot 61 000 munten; eindigt op 28 december om 19:00",
+          "reward": "Winter Wildcards-kaart van Luka Modrić (89, CM, Milano FC, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Luka Modrić (Winter Wildcards)",
+      "note": "sorti le 21 décembre, non répétable ; score 75 000 (futmind, futwiz, fut.gg) ; coût estimé ~47 000 à 61 000 crédits ; fin le 28 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Winter Wildcards de Luka Modrić (89, MC, Milano FC, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 89,
+      "rewardMin": 89,
+      "rewardTradeable": false,
+      "target": 75000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-3x-80-upgrade",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-28",
+      "formation": "3-5-2",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "3x 80+ Upgrade",
+          "note": "new edition released 21 December; repeatable without limit; 5 Gold players, 3-5-2 formation (futwiz); estimated cost ~3 300 coins; ends 28 December at 19:00",
+          "reward": "Pack of 3 Gold 80+ players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 3x 80+",
+          "note": "nueva edición publicada el 21 de diciembre; repetible sin límite; 5 jugadores oro, formación 3-5-2 (futwiz); coste estimado ~3 300 monedas; termina el 28 de diciembre a las 19:00",
+          "reward": "Sobre de 3 jugadores oro 80+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "3x 80+ Upgrade",
+          "note": "nieuwe editie uitgekomen op 21 december; onbeperkt herhaalbaar; 5 gouden spelers, formatie 3-5-2 (futwiz); geschatte kosten ~3 300 munten; eindigt op 28 december om 19:00",
+          "reward": "Pakket met 3 gouden spelers 80+ (niet verhandelbaar)"
+        }
+      },
+      "name": "Amélioration 3x 80+",
+      "note": "nouvelle édition sortie le 21 décembre ; refaisable sans limite ; 5 joueurs Or, formation 3-5-2 (futwiz) ; coût estimé ~3 300 crédits ; fin le 28 décembre à 19:00",
+      "permanent": false,
+      "players": 5,
+      "repeat": 1,
+      "repeatable": true,
+      "reward": "Pack 3 joueurs Or 80+ (non éch.)",
+      "rewardCount": 3,
+      "rewardMin": 80,
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-ww-challenge-2",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "field": "league",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 5,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 16,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-24",
+      "formation": "4-5-1",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Winter Wildcards Challenge 2",
+          "note": "released 21 December, not repeatable; requirements per fut.gg and futmind; 4-5-1 formation and 11 players (futwiz); estimated cost ~2 400 coins; ends 24 December at 19:00",
+          "reward": "Small Gold Pack (6 Gold items incl. at least 1 player 75-82, tradeable)"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío Winter Wildcards 2",
+          "note": "publicado el 21 de diciembre, no repetible; requisitos según fut.gg y futmind; formación 4-5-1 y 11 jugadores (futwiz); coste estimado ~2 400 monedas; termina el 24 de diciembre a las 19:00",
+          "reward": "Sobre oro pequeño (6 objetos oro con al menos 1 jugador 75-82, transferible)"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Winter Wildcards-uitdaging 2",
+          "note": "uitgekomen op 21 december, niet herhaalbaar; eisen volgens fut.gg en futmind; formatie 4-5-1 en 11 spelers (futwiz); geschatte kosten ~2 400 munten; eindigt op 24 december om 19:00",
+          "reward": "Klein goud pakket (6 gouden items waarvan minstens 1 speler 75-82, verhandelbaar)"
+        }
+      },
+      "name": "Défi Winter Wildcards 2",
+      "note": "sorti le 21 décembre, non répétable ; conditions d'après fut.gg et futmind ; formation 4-5-1 et 11 joueurs (futwiz) ; coût estimé ~2 400 crédits ; fin le 24 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack Or (6 objets Or dont au moins 1 joueur 75-82, éch.)",
+      "rewardCount": 1,
+      "rewardMax": 82,
+      "rewardMin": 75,
+      "rewardTradeable": true,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-1",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-2-3-1",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Miku Kojima",
+          "note": "challenge 1 of 7; 11 Gold players, 4-2-3-1 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Miku Kojima Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Miku Kojima",
+          "note": "desafío 1 de 7; 11 jugadores oro, formación 4-2-3-1 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Miku Kojima (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Miku Kojima",
+          "note": "uitdaging 1 van 7; 11 gouden spelers, formatie 4-2-3-1 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Miku Kojima (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Miku Kojima",
+      "note": "défi 1 sur 7 ; 11 joueurs Or, formation 4-2-3-1 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Miku Kojima (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-2",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-1-4-1",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Raiderlin Carrasco",
+          "note": "challenge 2 of 7; 11 Gold players, 4-1-4-1 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Raiderlin Carrasco Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Raiderlin Carrasco",
+          "note": "desafío 2 de 7; 11 jugadores oro, formación 4-1-4-1 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Raiderlin Carrasco (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Raiderlin Carrasco",
+          "note": "uitdaging 2 van 7; 11 gouden spelers, formatie 4-1-4-1 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Raiderlin Carrasco (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Raiderlin Carrasco",
+      "note": "défi 2 sur 7 ; 11 joueurs Or, formation 4-1-4-1 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Raiderlin Carrasco (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-3",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-2-4",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Ana González",
+          "note": "challenge 3 of 7; 11 Gold players, 4-2-4 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Ana González Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Ana González",
+          "note": "desafío 3 de 7; 11 jugadores oro, formación 4-2-4 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Ana González (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Ana González",
+          "note": "uitdaging 3 van 7; 11 gouden spelers, formatie 4-2-4 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Ana González (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Ana González",
+      "note": "défi 3 sur 7 ; 11 joueurs Or, formation 4-2-4 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Ana González (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-4",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-2-2-2",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Claire Lelarge",
+          "note": "challenge 4 of 7; 11 Gold players, 4-2-2-2 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Claire Lelarge Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Claire Lelarge",
+          "note": "desafío 4 de 7; 11 jugadores oro, formación 4-2-2-2 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Claire Lelarge (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Claire Lelarge",
+          "note": "uitdaging 4 van 7; 11 gouden spelers, formatie 4-2-2-2 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Claire Lelarge (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Claire Lelarge",
+      "note": "défi 4 sur 7 ; 11 joueurs Or, formation 4-2-2-2 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Claire Lelarge (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-5",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-5-1",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Thirsa De Meester",
+          "note": "challenge 5 of 7; 11 Gold players, 4-5-1 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Thirsa De Meester Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Thirsa De Meester",
+          "note": "desafío 5 de 7; 11 jugadores oro, formación 4-5-1 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Thirsa De Meester (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Thirsa De Meester",
+          "note": "uitdaging 5 van 7; 11 gouden spelers, formatie 4-5-1 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Thirsa De Meester (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Thirsa De Meester",
+      "note": "défi 5 sur 7 ; 11 joueurs Or, formation 4-5-1 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Thirsa De Meester (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-6",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-3-3",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Aitana Zumárraga",
+          "note": "challenge 6 of 7; 11 Gold players, 4-3-3 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Aitana Zumárraga Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Aitana Zumárraga",
+          "note": "desafío 6 de 7; 11 jugadores oro, formación 4-3-3 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Aitana Zumárraga (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Aitana Zumárraga",
+          "note": "uitdaging 6 van 7; 11 gouden spelers, formatie 4-3-3 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Aitana Zumárraga (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Aitana Zumárraga",
+      "note": "défi 6 sur 7 ; 11 joueurs Or, formation 4-3-3 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Aitana Zumárraga (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Fondamentaux",
+      "cid": "fc27-gallery-milestone-7",
+      "communityVerdict": "selon",
+      "conds": [
+        {
+          "n": 2,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": null,
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Foundations",
+          "name": "Gallery Milestone: Simona Botero",
+          "note": "challenge 7 of 7; 11 Gold players, 4-4-2 formation (futwiz); not repeatable; estimated cost ~51 000 coins for the set (futfc.gg)",
+          "reward": "Simona Botero Squad Foundations card (84, untradeable); Full set: Paula León (84, untradeable)",
+          "set": "Gallery Milestone"
+        },
+        "es": {
+          "category": "Fundamentos",
+          "name": "Gallery Milestone: Simona Botero",
+          "note": "desafío 7 de 7; 11 jugadores oro, formación 4-4-2 (futwiz); no repetible; coste estimado ~51 000 monedas para el set (futfc.gg)",
+          "reward": "Carta Squad Foundations de Simona Botero (84, intransferible); Set completo: Paula León (84, intransferible)",
+          "set": "Gallery Milestone"
+        },
+        "nl": {
+          "category": "Basis",
+          "name": "Gallery Milestone: Simona Botero",
+          "note": "uitdaging 7 van 7; 11 gouden spelers, formatie 4-4-2 (futwiz); niet herhaalbaar; geschatte kosten ~51 000 munten voor de set (futfc.gg)",
+          "reward": "Squad Foundations-kaart van Simona Botero (84, niet verhandelbaar); Volledige set: Paula León (84, niet verhandelbaar)",
+          "set": "Gallery Milestone"
+        }
+      },
+      "name": "Gallery Milestone : Simona Botero",
+      "note": "défi 7 sur 7 ; 11 joueurs Or, formation 4-4-2 (futwiz) ; non répétable ; coût estimé ~51 000 crédits pour le set (futfc.gg)",
+      "permanent": true,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Carte Squad Foundations de Simona Botero (84, non éch.) ; Set complet : Paula León (84, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 84,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "set": "Gallery Milestone",
+      "setRewardCount": 1,
+      "setRewardMax": 84,
+      "setRewardMin": 84,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "announced": true,
+      "category": "Joueurs",
+      "cid": "fc27-joao-pedro-winter-wildcards",
+      "expectedBy": "2027-01-01",
+      "expires": null,
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "João Pedro (Winter Wildcards)",
+          "note": "leak relayed by futfc.gg, not confirmed by EA; no date given, expected by the end of the campaign on 1 January at the latest; score unknown (the campaign's 88 cards require 70 000 to 180 000)",
+          "reward": "João Pedro Winter Wildcards card (88 per the leak, ST, Chelsea)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "João Pedro (Winter Wildcards)",
+          "note": "filtración recogida por futfc.gg, no confirmada por EA; sin fecha, previsto como muy tarde al final de la campaña el 1 de enero; puntuación desconocida (las cartas 88 de la campaña piden de 70 000 a 180 000)",
+          "reward": "Carta Winter Wildcards de João Pedro (88 según la filtración, DC, Chelsea)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "João Pedro (Winter Wildcards)",
+          "note": "lek gemeld door futfc.gg, niet bevestigd door EA; geen datum gegeven, uiterlijk verwacht tegen het einde van de campagne op 1 januari; score onbekend (de 88-kaarten van de campagne vragen 70 000 tot 180 000)",
+          "reward": "Winter Wildcards-kaart van João Pedro (88 volgens het lek, ST, Chelsea)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "João Pedro (Winter Wildcards)",
+      "note": "fuite relayée par futfc.gg, non confirmée par EA ; aucune date donnée, attendu au plus tard à la fin de la campagne le 1er janvier ; score inconnu (les cartes 88 de la campagne demandent de 70 000 à 180 000)",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Winter Wildcards de João Pedro (88 selon la fuite, BU, Chelsea)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "type": "score",
+      "verify": true
     }
   ],
-  "updatedAt": "2026-12-20T18:50:00Z"
+  "updatedAt": "2026-12-21T19:36:41+01:00"
 }
