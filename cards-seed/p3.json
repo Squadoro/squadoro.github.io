@@ -1720,82 +1720,54 @@
    "added": "2026-11-07"
   },
   {
-   "name": "Morgan Rogers",
-   "ovr": 85,
-   "kind": "totw",
+   "name": "David De Gea",
+   "ovr": 87,
+   "kind": "special",
    "rare": true,
-   "pos": "LM",
+   "pos": "GK",
    "alt": [],
-   "nation": "Angleterre",
-   "iso": "gb-eng",
-   "league": "Premier League",
-   "club": "Chelsea",
-   "added": "2026-11-06"
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Serie A",
+   "club": "Fiorentina",
+   "stats": [
+    88,
+    84,
+    80,
+    91,
+    55,
+    88
+   ],
+   "wf": 3,
+   "sm": 1,
+   "promo": "Star Performer",
+   "added": "2026-12-22"
   },
   {
-   "name": "Yasin Ayari",
-   "ovr": 81,
-   "kind": "totw",
+   "name": "Denzel Dumfries",
+   "ovr": 87,
+   "kind": "special",
    "rare": true,
-   "pos": "CAM",
-   "alt": [],
-   "nation": "Suède",
-   "iso": "se",
-   "league": "Premier League",
-   "club": "Brighton",
-   "added": "2026-11-06"
-  },
-  {
-   "name": "Bartosz Nowak",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LW",
-   "alt": [],
-   "nation": "Pologne",
-   "iso": "pl",
-   "league": "Ekstraklasa",
-   "club": "GKS Katowice",
-   "added": "2026-11-06"
-  },
-  {
-   "name": "Selen Altunkulak",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LM",
-   "alt": [],
-   "nation": "Turquie",
-   "iso": "tr",
-   "league": "Arkema Première Ligue",
-   "club": "Toulouse FC",
-   "added": "2026-11-06"
-  },
-  {
-   "name": "Samuel Mbangula",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "LW",
-   "alt": [],
-   "nation": "Belgique",
-   "iso": "be",
-   "league": "Bundesliga",
-   "club": "SV Werder Bremen",
-   "added": "2026-11-06"
-  },
-  {
-   "name": "Gessime Yassine",
-   "ovr": 80,
-   "kind": "totw",
-   "rare": true,
-   "pos": "RW",
-   "alt": [],
-   "nation": "Maroc",
-   "iso": "ma",
-   "league": "Ligue 1",
-   "club": "Strasbourg",
-   "added": "2026-11-06"
+   "pos": "CB",
+   "alt": [
+    "RB",
+    "RM"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "stats": [
+    85,
+    74,
+    77,
+    83,
+    84,
+    91
+   ],
+   "sm": 2,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-22"
   }
  ]
 }
