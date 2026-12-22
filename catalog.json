@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Announced but too vague: Winter Wildcards Team 2 on 25 December and a further release on 26 December (confirmed by EA), possible SBCs without details; El Shaarawy 87 (leak without date, release type unknown); other SBC or objective players from the leak (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), no requirements or date; Foundations Schick, Wilson and Kluivert (dates unknown). December POTMs expected in January, winners unknown. TOTY expected around 15 January."
+      "note": "Announced but too vague: Winter Wildcards Team 2 on 25 December (SBCs and objectives relayed by moddingway: Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz; type and date of each unknown); other players named in leaks (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), without requirements or date; Foundations Schick, Wilson and Kluivert (dates unknown). December POTMs expected in January, winners unknown. TOTY expected around 15 January."
     },
     "es": {
-      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre y nuevo lanzamiento el 26 de diciembre (confirmado por EA), posibles SBC sin detalles; El Shaarawy 87 (filtración sin fecha, tipo de lanzamiento desconocido); otros jugadores SBC u objetivos de la filtración (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha; Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre (SBC y objetivos recogidos por moddingway: Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz; tipo y fecha de cada uno desconocidos); otros jugadores citados en filtraciones (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha; Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
     },
     "nl": {
-      "note": "Aangekondigd maar te vaag: Winter Wildcards team 2 op 25 december en een nieuwe release op 26 december (bevestigd door EA), mogelijke SBC's zonder details; El Shaarawy 87 (lek zonder datum, soort release onbekend); andere SBC- of doelstellingsspelers uit het lek (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum; Basis Schick, Wilson en Kluivert (data onbekend). POTM's van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+      "note": "Aangekondigd maar te vaag: Winter Wildcards team 2 op 25 december (SBC's en doelen gemeld door moddingway: Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz; type en datum van elk onbekend); andere spelers genoemd in lekken (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum; Basis Schick, Wilson en Kluivert (datums onbekend). POTM's van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
     }
   },
-  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre et nouvelle sortie le 26 décembre (confirmé par EA), DCE éventuels sans détails ; El Shaarawy 87 (fuite sans date, type de sortie inconnu) ; autres joueurs DCE ou objectifs de la fuite (Tonali, Griezmann, Aimar, Dumfries, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date ; Fondations Schick, Wilson et Kluivert (dates inconnues). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre (DCE et objectifs relayés par moddingway : Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz ; type et date de chacun inconnus) ; autres joueurs cités par des fuites (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date ; Fondations Schick, Wilson et Kluivert (dates inconnues). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -490,47 +490,6 @@
     },
     {
       "category": "Joueurs",
-      "cid": "fc27-potm-ligue1-oct",
-      "communityVerdict": "selon",
-      "expires": "2026-12-22",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Ligue 1 POTM (October): Sinayoko",
-          "note": "released 24 November; estimated cost ~16 000 to 17 000 coins",
-          "reward": "Sinayoko Ligue 1 POTM card (86, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "POTM Ligue 1 (octubre): Sinayoko",
-          "note": "publicado el 24 de noviembre; coste estimado ~16 000 a 17 000 monedas",
-          "reward": "Carta POTM Ligue 1 de Sinayoko (86, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "POTM Ligue 1 (oktober): Sinayoko",
-          "note": "uitgekomen op 24 november; geschatte kosten ~16 000 tot 17 000 munten",
-          "reward": "POTM Ligue 1-kaart van Sinayoko (86, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "POTM Ligue 1 (octobre) : Sinayoko",
-      "note": "sorti le 24 novembre ; coût estimé ~16 000 à 17 000 crédits",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte POTM Ligue 1 de Sinayoko (86, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 86,
-      "rewardMin": 86,
-      "rewardTradeable": false,
-      "target": 12000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
       "cid": "fc27-potm-laliga-nov",
       "communityVerdict": "selon",
       "expires": "2027-01-01",
@@ -730,128 +689,6 @@
       "rewardMin": 88,
       "rewardTradeable": false,
       "target": 70000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Mises à niveau",
-      "cid": "fc27-85-upgrade",
-      "communityVerdict": "selon",
-      "expires": "2026-12-22",
-      "i18n": {
-        "en": {
-          "category": "Upgrades",
-          "name": "85+ Upgrade",
-          "note": "released 15 December; can be done 3 times per day (refreshes daily); score 5 000 (fut.gg, futmind, fodder.gg); estimated cost ~5 000 to 8 200 coins; ends 22 December",
-          "reward": "Pack of 1 Gold 85+ player (untradeable)"
-        },
-        "es": {
-          "category": "Mejoras",
-          "name": "Mejora 85+",
-          "note": "publicado el 15 de diciembre; se puede hacer 3 veces al día (se renueva cada día); puntuación 5 000 (fut.gg, futmind, fodder.gg); coste estimado ~5 000 a 8 200 monedas; termina el 22 de diciembre",
-          "reward": "Sobre de 1 jugador oro 85+ (intransferible)"
-        },
-        "nl": {
-          "category": "Upgrades",
-          "name": "85+ Upgrade",
-          "note": "uitgekomen op 15 december; 3 keer per dag te doen (wordt dagelijks vernieuwd); score 5 000 (fut.gg, futmind, fodder.gg); geschatte kosten ~5 000 tot 8 200 munten; eindigt op 22 december",
-          "reward": "Pakket met 1 gouden speler 85+ (niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Amélioration 85+",
-      "note": "sorti le 15 décembre ; refaisable 3 fois par jour (se renouvelle chaque jour) ; score 5 000 (fut.gg, futmind, fodder.gg) ; coût estimé ~5 000 à 8 200 crédits ; fin le 22 décembre",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Pack 1 joueur Or 85+ (non éch.)",
-      "rewardCount": 1,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 5000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-diouf-festive-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-22",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Andy Diouf (Festive Showdown)",
-          "note": "released 17 December, not repeatable; score 27 000 (futmind, fodder.gg, fut.gg); Inter – Lazio match of 22 December (Italian Super Cup); ends 22 December at 18:00",
-          "reward": "Andy Diouf Festive Showdown card (85, RM, Inter, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Andy Diouf (Festive Showdown)",
-          "note": "publicado el 17 de diciembre, no repetible; puntuación 27 000 (futmind, fodder.gg, fut.gg); partido Inter – Lazio del 22 de diciembre (Supercopa de Italia); termina el 22 de diciembre a las 18:00",
-          "reward": "Carta Festive Showdown de Andy Diouf (85, MD, Inter, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Andy Diouf (Festive Showdown)",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; score 27 000 (futmind, fodder.gg, fut.gg); wedstrijd Inter – Lazio van 22 december (Italiaanse Supercup); eindigt op 22 december om 18:00",
-          "reward": "Festive Showdown-kaart van Andy Diouf (85, RM, Inter, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Andy Diouf (Festive Showdown)",
-      "note": "sorti le 17 décembre, non répétable ; score 27 000 (futmind, fodder.gg, fut.gg) ; match Inter – Lazio du 22 décembre (Supercoupe d'Italie) ; fin le 22 décembre à 18:00",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Festive Showdown de Andy Diouf (85, MD, Inter, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 27000,
-      "type": "score",
-      "verify": false
-    },
-    {
-      "category": "Joueurs",
-      "cid": "fc27-rovella-festive-showdown",
-      "communityVerdict": "selon",
-      "expires": "2026-12-22",
-      "i18n": {
-        "en": {
-          "category": "Players",
-          "name": "Nicolò Rovella (Festive Showdown)",
-          "note": "released 17 December, not repeatable; score 27 000 (futmind, fodder.gg, fut.gg); Inter – Lazio match of 22 December (Italian Super Cup); ends 22 December at 18:00",
-          "reward": "Nicolò Rovella Festive Showdown card (85, CDM, Lazio, untradeable)"
-        },
-        "es": {
-          "category": "Jugadores",
-          "name": "Nicolò Rovella (Festive Showdown)",
-          "note": "publicado el 17 de diciembre, no repetible; puntuación 27 000 (futmind, fodder.gg, fut.gg); partido Inter – Lazio del 22 de diciembre (Supercopa de Italia); termina el 22 de diciembre a las 18:00",
-          "reward": "Carta Festive Showdown de Nicolò Rovella (85, MCD, Lazio, intransferible)"
-        },
-        "nl": {
-          "category": "Spelers",
-          "name": "Nicolò Rovella (Festive Showdown)",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; score 27 000 (futmind, fodder.gg, fut.gg); wedstrijd Inter – Lazio van 22 december (Italiaanse Supercup); eindigt op 22 december om 18:00",
-          "reward": "Festive Showdown-kaart van Nicolò Rovella (85, CDM, Lazio, niet verhandelbaar)"
-        }
-      },
-      "kinds": "all",
-      "maxOvr": 0,
-      "minOvr": 45,
-      "name": "Nicolò Rovella (Festive Showdown)",
-      "note": "sorti le 17 décembre, non répétable ; score 27 000 (futmind, fodder.gg, fut.gg) ; match Inter – Lazio du 22 décembre (Supercoupe d'Italie) ; fin le 22 décembre à 18:00",
-      "permanent": false,
-      "repeat": 1,
-      "reward": "Carte Festive Showdown de Nicolò Rovella (85, MDC, Lazio, non éch.)",
-      "rewardCount": 1,
-      "rewardMax": 85,
-      "rewardMin": 85,
-      "rewardTradeable": false,
-      "target": 27000,
       "type": "score",
       "verify": false
     },
@@ -3199,7 +3036,163 @@
       "rewardMin": 88,
       "type": "score",
       "verify": true
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-de-gea-star-performer",
+      "expires": "2026-12-29",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "David De Gea (Star Performer)",
+          "note": "released 22 December, not repeatable; score 20 000 (futwiz, futmind, fodder.gg); estimated cost ~16 400 to 18 500 coins; ends 29 December at 19:00",
+          "reward": "De Gea Star Performer card (87, GK, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "David De Gea (Star Performer)",
+          "note": "publicado el 22 de diciembre, no repetible; puntuación 20 000 (futwiz, futmind, fodder.gg); coste estimado ~16 400 a 18 500 monedas; termina el 29 de diciembre a las 19:00",
+          "reward": "Carta Star Performer de De Gea (87, POR, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "David De Gea (Star Performer)",
+          "note": "uitgekomen op 22 december, niet herhaalbaar; score 20 000 (futwiz, futmind, fodder.gg); geschatte kosten ~16 400 tot 18 500 munten; eindigt op 29 december om 19:00",
+          "reward": "Star Performer-kaart van De Gea (87, DM, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "David De Gea (Star Performer)",
+      "note": "sorti le 22 décembre, non répétable ; score 20 000 (futwiz, futmind, fodder.gg) ; coût estimé ~16 400 à 18 500 crédits ; fin le 29 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Star Performer de De Gea (87, GB, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "target": 20000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-dumfries-winter-wildcards",
+      "expires": "2026-12-29",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Denzel Dumfries (Winter Wildcards)",
+          "note": "released 22 December, not repeatable; score 67 500 (futmind, fodder.gg, fut.gg); estimated cost ~55 000 to 62 500 coins; ends 29 December at 19:00",
+          "reward": "Dumfries Winter Wildcards card (87, CB, Real Madrid, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Denzel Dumfries (Winter Wildcards)",
+          "note": "publicado el 22 de diciembre, no repetible; puntuación 67 500 (futmind, fodder.gg, fut.gg); coste estimado ~55 000 a 62 500 monedas; termina el 29 de diciembre a las 19:00",
+          "reward": "Carta Winter Wildcards de Dumfries (87, DFC, Real Madrid, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Denzel Dumfries (Winter Wildcards)",
+          "note": "uitgekomen op 22 december, niet herhaalbaar; score 67 500 (futmind, fodder.gg, fut.gg); geschatte kosten ~55 000 tot 62 500 munten; eindigt op 29 december om 19:00",
+          "reward": "Winter Wildcards-kaart van Dumfries (87, CV, Real Madrid, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Denzel Dumfries (Winter Wildcards)",
+      "note": "sorti le 22 décembre, non répétable ; score 67 500 (futmind, fodder.gg, fut.gg) ; coût estimé ~55 000 à 62 500 crédits ; fin le 29 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Winter Wildcards de Dumfries (87, DC, Real Madrid, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 87,
+      "rewardMin": 87,
+      "rewardTradeable": false,
+      "target": 67500,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-3x-84-upgrade",
+      "expires": "2026-12-29",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "3x 84+ Upgrade",
+          "note": "released 22 December; can be done 2 times per day (refreshes daily); score 6 000 (fut.gg, futmind); estimated cost ~4 000 to 5 500 coins; mainly worth it with untradeable duplicates; ends 29 December at 19:00",
+          "reward": "Pack of 3 Gold 84+ players (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora 3x 84+",
+          "note": "publicado el 22 de diciembre; se puede hacer 2 veces al día (se renueva cada día); puntuación 6 000 (fut.gg, futmind); coste estimado ~4 000 a 5 500 monedas; útil sobre todo con duplicados intransferibles; termina el 29 de diciembre a las 19:00",
+          "reward": "Sobre de 3 jugadores oro 84+ (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "3x 84+ Upgrade",
+          "note": "uitgekomen op 22 december; 2 keer per dag te doen (wordt dagelijks vernieuwd); score 6 000 (fut.gg, futmind); geschatte kosten ~4 000 tot 5 500 munten; vooral nuttig met niet-verhandelbare dubbele kaarten; eindigt op 29 december om 19:00",
+          "reward": "Pakket met 3 gouden spelers 84+ (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration 3x 84+",
+      "note": "sorti le 22 décembre ; refaisable 2 fois par jour (se renouvelle chaque jour) ; score 6 000 (fut.gg, futmind) ; coût estimé ~4 000 à 5 500 crédits ; utile surtout avec des doublons non échangeables ; fin le 29 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 3 joueurs Or 84+ (non éch.)",
+      "rewardCount": 3,
+      "rewardMin": 84,
+      "rewardTradeable": false,
+      "target": 6000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-thunderstruck-upgrade-dec22",
+      "expires": "2027-01-06",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "Thunderstruck Upgrade",
+          "note": "released 22 December; can be done 2 times, refreshes every 3 days; score 35 000 (fut.gg, futwiz, futmind, fodder.gg); estimated cost ~28 600 to 31 200 coins; ends 6 January at 19:00",
+          "reward": "Pack of 1 Thunderstruck player, Icons excluded (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora Thunderstruck",
+          "note": "publicado el 22 de diciembre; se puede hacer 2 veces, se renueva cada 3 días; puntuación 35 000 (fut.gg, futwiz, futmind, fodder.gg); coste estimado ~28 600 a 31 200 monedas; termina el 6 de enero a las 19:00",
+          "reward": "Sobre de 1 jugador Thunderstruck, Iconos excluidos (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "Thunderstruck Upgrade",
+          "note": "uitgekomen op 22 december; 2 keer te doen, wordt elke 3 dagen vernieuwd; score 35 000 (fut.gg, futwiz, futmind, fodder.gg); geschatte kosten ~28 600 tot 31 200 munten; eindigt op 6 januari om 19:00",
+          "reward": "Pakket met 1 Thunderstruck-speler, Iconen uitgesloten (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration Thunderstruck",
+      "note": "sorti le 22 décembre ; refaisable 2 fois, se renouvelle tous les 3 jours ; score 35 000 (fut.gg, futwiz, futmind, fodder.gg) ; coût estimé ~28 600 à 31 200 crédits ; fin le 6 janvier à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 1 joueur Thunderstruck, ICÔNES exclues (non éch.)",
+      "rewardTradeable": false,
+      "target": 35000,
+      "type": "score",
+      "verify": false
     }
   ],
-  "updatedAt": "2026-12-21T19:36:41+01:00"
+  "updatedAt": "2026-12-22T19:45:00+01:00"
 }
