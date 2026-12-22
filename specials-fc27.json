@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-21T19:39:30Z",
+ "updatedAt": "2026-12-22T19:24:10Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -53,7 +53,9 @@
   "Squad Foundations DCE (Cristian Espinoza)",
   "Ones to Watch (Rodrigo Mora)",
   "Squad Foundations",
-  "ICÔNES (base) 90 et plus"
+  "ICÔNES (base) 90 et plus",
+  "Star Performer (8 décembre, sans Fellipe Jack)",
+  "Star Performer (12 décembre)"
  ],
  "cards": [
   {
@@ -15089,6 +15091,234 @@
    "wf": 3,
    "sm": 4,
    "added": "2026-12-21"
+  },
+  {
+   "name": "David De Gea",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Serie A",
+   "club": "Fiorentina",
+   "stats": [
+    88,
+    84,
+    80,
+    91,
+    55,
+    88
+   ],
+   "wf": 3,
+   "sm": 1,
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Denzel Dumfries",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "RB",
+    "RM"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "stats": [
+    85,
+    74,
+    77,
+    83,
+    84,
+    91
+   ],
+   "sm": 2,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Antonio Nusa",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Norvège",
+   "iso": "no",
+   "league": "Bundesliga",
+   "club": "RB Leipzig",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Youssoufa Moukoko",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Süper Lig",
+   "club": "Çorum FK",
+   "stats": [
+    86,
+    85,
+    76,
+    87,
+    47,
+    82
+   ],
+   "wf": 4,
+   "sm": 4,
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Younes Ebnoutalib",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Bundesliga",
+   "club": "Frankfurt",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Gyan de Regt",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Bundesliga 2",
+   "club": "Holstein Kiel",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Kylian Mbappé",
+   "ovr": 92,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Florian Thauvin",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "RM",
+    "CAM",
+    "ST"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "RC Lens",
+   "stats": [
+    85,
+    88,
+    90,
+    89,
+    54,
+    75
+   ],
+   "wf": 3,
+   "sm": 4,
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Barış Alper Yılmaz",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Turquie",
+   "iso": "tr",
+   "league": "Süper Lig",
+   "club": "Galatasaray",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Georges Mikautadze",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Géorgie",
+   "iso": "ge",
+   "league": "LaLiga",
+   "club": "Villarreal CF",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Pepê",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "RW",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Liga Portugal",
+   "club": "FC Porto",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Oskar Kubiak",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Pologne",
+   "iso": "pl",
+   "league": "Česká Liga",
+   "club": "Slavia Praha",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
+  },
+  {
+   "name": "David Jurásek",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Tchéquie",
+   "iso": "cz",
+   "league": "Česká Liga",
+   "club": "Slavia Praha",
+   "promo": "Star Performer",
+   "added": "2026-12-22"
   }
  ]
 }
