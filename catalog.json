@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Announced but too vague: Winter Wildcards Team 2 on 25 December (SBCs and objectives relayed by moddingway: Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz; type and date of each unknown); other players named in leaks (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), without requirements or date; Foundations Schick, Wilson and Kluivert (dates unknown). December POTMs expected in January, winners unknown. TOTY expected around 15 January."
+      "note": "Announced but too vague: Winter Wildcards team 2 on 25 December, then another release on the 26th; leak of 15 SBC/objective cards (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; predicted ratings, type and date of each unknown); team 1 players still expected (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), with no requirements or date. December POTM expected in January, winners unknown. TOTY expected around 15 January."
     },
     "es": {
-      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre (SBC y objetivos recogidos por moddingway: Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz; tipo y fecha de cada uno desconocidos); otros jugadores citados en filtraciones (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha; Fundamentos Schick, Wilson y Kluivert (fechas desconocidas). POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre, y otro lanzamiento el 26; filtración de 15 cartas SBC/objetivos (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; valoraciones previstas, tipo y fecha de cada una desconocidos); jugadores del equipo 1 aún esperados (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha. POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
     },
     "nl": {
-      "note": "Aangekondigd maar te vaag: Winter Wildcards team 2 op 25 december (SBC's en doelen gemeld door moddingway: Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz; type en datum van elk onbekend); andere spelers genoemd in lekken (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum; Basis Schick, Wilson en Kluivert (datums onbekend). POTM's van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+      "note": "Aangekondigd maar te vaag: Winter Wildcards-team 2 op 25 december, daarna nog een release op de 26e; lek van 15 SBC-/doelstellingskaarten (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; voorspelde ratings, type en datum van elk onbekend); spelers van team 1 nog verwacht (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum. POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
     }
   },
-  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre (DCE et objectifs relayés par moddingway : Saka, Hoeneß, Marchisio, Koundé, João Pedro, Sullivan, El Shaarawy, Víctor Muñoz ; type et date de chacun inconnus) ; autres joueurs cités par des fuites (Tonali, Griezmann, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date ; Fondations Schick, Wilson et Kluivert (dates inconnues). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre, puis une autre sortie le 26 ; fuite de 15 cartes DCE/objectifs (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85 ; notes prédites, type et date de chacun inconnus) ; joueurs de l'équipe 1 encore attendus (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date. POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -3192,7 +3192,47 @@
       "target": 35000,
       "type": "score",
       "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-griezmann-winter-wildcards",
+      "expires": "2026-12-30",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Antoine Griezmann (Winter Wildcards)",
+          "note": "released 23 December, not repeatable; score 50 000, players 45+ (futwiz, futmind, fodder.gg); estimated cost ~33 600 to 43 700 coins; ends 30 December at 19:00",
+          "reward": "Griezmann Winter Wildcards card (88, CAM, Orlando City, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Antoine Griezmann (Winter Wildcards)",
+          "note": "publicado el 23 de diciembre, no repetible; puntuación 50 000, jugadores 45+ (futwiz, futmind, fodder.gg); coste estimado ~33 600 a 43 700 monedas; termina el 30 de diciembre a las 19:00",
+          "reward": "Carta Winter Wildcards de Griezmann (88, MCO, Orlando City, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Antoine Griezmann (Winter Wildcards)",
+          "note": "uitgekomen op 23 december, niet herhaalbaar; score 50 000, spelers 45+ (futwiz, futmind, fodder.gg); geschatte kosten ~33 600 tot 43 700 munten; eindigt op 30 december om 19:00",
+          "reward": "Winter Wildcards-kaart van Griezmann (88, CAM, Orlando City, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Antoine Griezmann (Winter Wildcards)",
+      "note": "sorti le 23 décembre, non répétable ; score 50 000, joueurs 45+ (futwiz, futmind, fodder.gg) ; coût estimé ~33 600 à 43 700 crédits ; fin le 30 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Winter Wildcards de Griezmann (88, MOC, Orlando City, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "rewardTradeable": false,
+      "target": 50000,
+      "type": "score",
+      "verify": false
     }
   ],
-  "updatedAt": "2026-12-22T19:45:00+01:00"
+  "updatedAt": "2026-12-23T19:33:00+01:00"
 }
