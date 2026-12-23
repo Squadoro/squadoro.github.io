@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T19:24:10Z",
+ "updatedAt": "2026-12-23T19:22:46Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -55,7 +55,9 @@
   "Squad Foundations",
   "ICÔNES (base) 90 et plus",
   "Star Performer (8 décembre, sans Fellipe Jack)",
-  "Star Performer (12 décembre)"
+  "Star Performer (12 décembre)",
+  "TOTW 15",
+  "Winter Wildcards équipe 1"
  ],
  "cards": [
   {
@@ -15319,6 +15321,352 @@
    "club": "Slavia Praha",
    "promo": "Star Performer",
    "added": "2026-12-22"
+  },
+  {
+   "name": "Federico Dimarco",
+   "ovr": 87,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "LM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "Lombardia FC",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Marcos Llorente",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "RM",
+    "CM"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "Atlético de Madrid",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Julián Quiñones",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "LW",
+    "CAM",
+    "LM"
+   ],
+   "nation": "Mexique",
+   "iso": "mx",
+   "league": "ROSHN Saudi League",
+   "club": "Al Qadsiah",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Benjamin White",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "RM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Arsenal",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Mary Earps",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Barclays WSL",
+   "club": "London City",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Cody Gakpo",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "ST",
+    "LW"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Premier League",
+   "club": "Liverpool",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Aoba Fujino",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Japon",
+   "iso": "jp",
+   "league": "Barclays WSL",
+   "club": "Manchester City",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Darwin Núñez",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "LW",
+    "LM"
+   ],
+   "nation": "Uruguay",
+   "iso": "uy",
+   "league": "ROSHN Saudi League",
+   "club": "Al Diriyah",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Harvey Barnes",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "LW",
+    "RW",
+    "RM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Newcastle Utd",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Konstantinos Mavropanos",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Grèce",
+   "iso": "gr",
+   "league": "EFL Championship",
+   "club": "West Ham",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Georges Mikautadze",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Géorgie",
+   "iso": "ge",
+   "league": "LaLiga",
+   "club": "Villarreal CF",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Samu",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga Portugal",
+   "club": "FC Porto",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Alysson",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RM",
+   "alt": [
+    "RW"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Premier League",
+   "club": "Aston Villa",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Arnu",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga Hypermotion",
+   "club": "R. Valladolid CF",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Alexis Claude-Maurice",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "ST"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Bundesliga",
+   "club": "FC Augsburg",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Gustav Isaksen",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "RM"
+   ],
+   "nation": "Danemark",
+   "iso": "dk",
+   "league": "Serie A",
+   "club": "Latium",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Giorgi Kochorashvili",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM",
+    "CAM",
+    "CB"
+   ],
+   "nation": "Géorgie",
+   "iso": "ge",
+   "league": "LaLiga",
+   "club": "Sevilla FC",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Kaja Korošec",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "Slovénie",
+   "iso": "si",
+   "league": "Arkema Première Ligue",
+   "club": "Paris FC",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Randal Kolo Muani",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Serie A",
+   "club": "Juventus",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Sophie Proost",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RM",
+   "alt": [
+    "LM",
+    "CAM",
+    "LW"
+   ],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Frauen-Bundesliga",
+   "club": "FC Bayern München",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Robert Navarro",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RM",
+   "alt": [
+    "RW",
+    "LW",
+    "LM"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "Athletic Club",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Daouda Weidmann",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [
+    "CM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Eredivisie",
+   "club": "FC Twente",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Antoine Griezmann",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [
+    "ST",
+    "CM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "MLS",
+   "club": "Orlando City",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-23"
   }
  ]
 }
