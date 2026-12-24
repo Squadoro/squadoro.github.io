@@ -1946,6 +1946,64 @@
    "club": "Orlando City",
    "promo": "Winter Wildcards",
    "added": "2026-12-23"
+  },
+  {
+   "name": "Sandro Tonali",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Premier League",
+   "club": "Spurs",
+   "stats": [
+    90,
+    76,
+    84,
+    85,
+    83,
+    86
+   ],
+   "playstyles": [
+    "Jockey+",
+    "Bruiser",
+    "Enforcer",
+    "Intercept",
+    "Pinged Pass",
+    "Press Proven"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Rodrigo De Paul",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "MLS",
+   "club": "Inter Miami CF",
+   "stats": [
+    86,
+    85,
+    85,
+    88,
+    78,
+    86
+   ],
+   "wf": 3,
+   "sm": 4,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-24"
   }
  ]
 }
