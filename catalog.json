@@ -1,16 +1,16 @@
 {
   "i18n": {
     "en": {
-      "note": "Announced but too vague: Winter Wildcards team 2 on 25 December, then another release on the 26th; leak of 15 SBC/objective cards (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; predicted ratings, type and date of each unknown); team 1 players still expected (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), with no requirements or date. December POTM expected in January, winners unknown. TOTY expected around 15 January."
+      "note": "Announced but too vague: Winter Wildcards team 2 on 25 December, then another release on the 26th; leak of 15 week 2 SBC/objective cards (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; predicted ratings, type and date of each unknown); team 1 players still expected (Aimar, De Paul, Snowdon, Éverton Ribeiro…), with no requirements or date. December POTM expected in January, winners unknown. TOTY expected around 15 January."
     },
     "es": {
-      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre, y otro lanzamiento el 26; filtración de 15 cartas SBC/objetivos (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; valoraciones previstas, tipo y fecha de cada una desconocidos); jugadores del equipo 1 aún esperados (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha. POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+      "note": "Anunciados pero demasiado vagos: equipo 2 de Winter Wildcards el 25 de diciembre, y otro lanzamiento el 26; filtración de 15 cartas SBC/objetivos de la semana 2 (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; valoraciones previstas, tipo y fecha de cada una desconocidos); jugadores del equipo 1 aún esperados (Aimar, De Paul, Snowdon, Éverton Ribeiro…), sin requisitos ni fecha. POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
     },
     "nl": {
-      "note": "Aangekondigd maar te vaag: Winter Wildcards-team 2 op 25 december, daarna nog een release op de 26e; lek van 15 SBC-/doelstellingskaarten (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; voorspelde ratings, type en datum van elk onbekend); spelers van team 1 nog verwacht (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum. POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+      "note": "Aangekondigd maar te vaag: Winter Wildcards-team 2 op 25 december, daarna nog een release op de 26e; lek van 15 SBC-/doelstellingskaarten van week 2 (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; voorspelde ratings, type en datum van elk onbekend); spelers van team 1 nog verwacht (Aimar, De Paul, Snowdon, Éverton Ribeiro…), zonder eisen of datum. POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
     }
   },
-  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre, puis une autre sortie le 26 ; fuite de 15 cartes DCE/objectifs (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85 ; notes prédites, type et date de chacun inconnus) ; joueurs de l'équipe 1 encore attendus (Tonali, Aimar, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date. POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+  "note": "Annoncés mais trop vagues : équipe 2 Winter Wildcards le 25 décembre, puis une autre sortie le 26 ; fuite de 15 cartes DCE/objectifs de la semaine 2 (Hoeneß 89, Marchisio 88, João Pedro 88, James Rodríguez 88, Saka 88, El Shaarawy 87, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85 ; notes prédites, type et date de chacun inconnus) ; joueurs de l'équipe 1 encore attendus (Aimar, De Paul, Snowdon, Éverton Ribeiro…), sans conditions ni date. POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
   "sbcs": [
     {
       "category": "Permanents",
@@ -1134,303 +1134,6 @@
       "repeat": 1,
       "reward": "Grand pack 12 joueurs Bronze (non éch.)",
       "rewardTradeable": false,
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-leipzig-dortmund",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "field": "club",
-          "n": 1,
-          "op": "min",
-          "t": "from",
-          "value": "RB Leipzig, Leipzig, Borussia Dortmund, Dortmund"
-        },
-        {
-          "field": "nation",
-          "n": 6,
-          "op": "max",
-          "t": "distinct"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "q": 2,
-          "t": "qcount"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 14,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-24",
-      "formation": "4-3-3",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 4-3-3 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
-          "reward": "Large pack of 12 Silver players (tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 4-3-3 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
-          "reward": "Sobre grande de 12 jugadores de plata (transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: RB Leipzig - Borussia Dortmund",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 4-3-3 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
-          "reward": "Groot pakket met 12 zilveren spelers (verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : RB Leipzig - Borussia Dortmund",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-3-3 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Grand pack 12 joueurs Argent (éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-barcelona-realsociedad",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "field": "club",
-          "n": 1,
-          "op": "min",
-          "t": "from",
-          "value": "FC Barcelona, Barcelona, Barça, Real Sociedad"
-        },
-        {
-          "field": "club",
-          "n": 3,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 3,
-          "op": "min",
-          "t": "distinct"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "q": 2,
-          "t": "qcount"
-        },
-        {
-          "n": 1,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 18,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-24",
-      "formation": "3-5-2",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 3-5-2 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
-          "reward": "Small pack of 6 Gold players (tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 3-5-2 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
-          "reward": "Sobre pequeño de 6 jugadores oro (transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: FC Barcelona - Real Sociedad",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 3-5-2 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
-          "reward": "Klein pakket met 6 gouden spelers (verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : FC Barcelona - Real Sociedad",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 3-5-2 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack 6 joueurs Or (éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-milano-como",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 75,
-          "t": "rating"
-        },
-        {
-          "n": 22,
-          "t": "chem"
-        },
-        {
-          "field": "club",
-          "n": 2,
-          "op": "min",
-          "t": "from",
-          "value": "Milano FC, AC Milan, Milan, Como 1907, Como"
-        },
-        {
-          "field": "club",
-          "n": 2,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 4,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "nation",
-          "n": 5,
-          "op": "max",
-          "t": "distinct"
-        }
-      ],
-      "expires": "2026-12-24",
-      "formation": "4-1-4-1",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: Milano FC - Como 1907",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 4-1-4-1 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
-          "reward": "Small Electrum Pack (5 Gold, 5 Silver, 7 consumables; tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: Milano FC - Como 1907",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 4-1-4-1 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
-          "reward": "Sobre electrum pequeño (5 oro, 5 plata, 7 consumibles; transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: Milano FC - Como 1907",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 4-1-4-1 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
-          "reward": "Klein electrum-pakket (5 goud, 5 zilver, 7 verbruiksartikelen; verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : Milano FC - Como 1907",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-1-4-1 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack Électrum (5 Or, 5 Argent, 7 consommables ; éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
-      "type": "classic",
-      "verify": false
-    },
-    {
-      "category": "Défis",
-      "cid": "fc27-marquee-arsenal-manutd",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "n": 76,
-          "t": "rating"
-        },
-        {
-          "n": 26,
-          "t": "chem"
-        },
-        {
-          "field": "club",
-          "n": 2,
-          "op": "min",
-          "t": "from",
-          "value": "Arsenal, Manchester United, Manchester Utd, Man Utd"
-        },
-        {
-          "field": "nation",
-          "n": 3,
-          "op": "min",
-          "t": "from",
-          "value": "Angleterre, England"
-        },
-        {
-          "field": "club",
-          "n": 4,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "league",
-          "n": 2,
-          "op": "min",
-          "t": "distinct"
-        }
-      ],
-      "expires": "2026-12-24",
-      "formation": "3-4-3",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Marquee Matchups: Arsenal - Manchester United",
-          "note": "released 17 December, not repeatable; requirements per futmind and fodder.gg; 3-4-3 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Mixed Electrum Pack (tradeable); ends 24 December at 18:00",
-          "reward": "Large Mixed Electrum Players Pack (4 Bronze, 6 Silver, 6 Gold; tradeable)",
-          "set": "Marquee Matchups"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Marquee Matchups: Arsenal - Manchester United",
-          "note": "publicado el 17 de diciembre, no repetible; requisitos según futmind y fodder.gg; formación 3-4-3 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum mixto gigante (transferible); termina el 24 de diciembre a las 18:00",
-          "reward": "Sobre electrum mixto grande de jugadores (4 bronce, 6 plata, 6 oro; transferible)",
-          "set": "Marquee Matchups"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Marquee Matchups: Arsenal - Manchester United",
-          "note": "uitgekomen op 17 december, niet herhaalbaar; eisen volgens futmind en fodder.gg; formatie 3-4-3 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo gemengd electrum-pakket (verhandelbaar); eindigt op 24 december om 18:00",
-          "reward": "Groot gemengd electrum-spelerspakket (4 brons, 6 zilver, 6 goud; verhandelbaar)",
-          "set": "Marquee Matchups"
-        }
-      },
-      "name": "Marquee Matchups : Arsenal - Manchester United",
-      "note": "sorti le 17 décembre, non répétable ; conditions d'après futmind et fodder.gg ; formation 3-4-3 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum mixte géant (éch.) ; fin le 24 décembre à 18:00",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Grand pack Électrum mixte (4 Bronze, 6 Argent, 6 Or ; éch.)",
-      "rewardTradeable": true,
-      "set": "Marquee Matchups",
       "type": "classic",
       "verify": false
     },
@@ -2559,74 +2262,6 @@
       "verify": false
     },
     {
-      "category": "Défis",
-      "cid": "fc27-ww-challenge-2",
-      "communityVerdict": "selon",
-      "conds": [
-        {
-          "field": "league",
-          "n": 3,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "field": "nation",
-          "n": 5,
-          "op": "min",
-          "t": "same"
-        },
-        {
-          "field": "club",
-          "n": 3,
-          "op": "max",
-          "t": "same"
-        },
-        {
-          "n": 0,
-          "op": "min",
-          "t": "quality"
-        },
-        {
-          "n": 16,
-          "t": "chem"
-        }
-      ],
-      "expires": "2026-12-24",
-      "formation": "4-5-1",
-      "i18n": {
-        "en": {
-          "category": "Challenges",
-          "name": "Winter Wildcards Challenge 2",
-          "note": "released 21 December, not repeatable; requirements per fut.gg and futmind; 4-5-1 formation and 11 players (futwiz); estimated cost ~2 400 coins; ends 24 December at 19:00",
-          "reward": "Small Gold Pack (6 Gold items incl. at least 1 player 75-82, tradeable)"
-        },
-        "es": {
-          "category": "Desafíos",
-          "name": "Desafío Winter Wildcards 2",
-          "note": "publicado el 21 de diciembre, no repetible; requisitos según fut.gg y futmind; formación 4-5-1 y 11 jugadores (futwiz); coste estimado ~2 400 monedas; termina el 24 de diciembre a las 19:00",
-          "reward": "Sobre oro pequeño (6 objetos oro con al menos 1 jugador 75-82, transferible)"
-        },
-        "nl": {
-          "category": "Uitdagingen",
-          "name": "Winter Wildcards-uitdaging 2",
-          "note": "uitgekomen op 21 december, niet herhaalbaar; eisen volgens fut.gg en futmind; formatie 4-5-1 en 11 spelers (futwiz); geschatte kosten ~2 400 munten; eindigt op 24 december om 19:00",
-          "reward": "Klein goud pakket (6 gouden items waarvan minstens 1 speler 75-82, verhandelbaar)"
-        }
-      },
-      "name": "Défi Winter Wildcards 2",
-      "note": "sorti le 21 décembre, non répétable ; conditions d'après fut.gg et futmind ; formation 4-5-1 et 11 joueurs (futwiz) ; coût estimé ~2 400 crédits ; fin le 24 décembre à 19:00",
-      "permanent": false,
-      "players": 11,
-      "repeat": 1,
-      "reward": "Petit pack Or (6 objets Or dont au moins 1 joueur 75-82, éch.)",
-      "rewardCount": 1,
-      "rewardMax": 82,
-      "rewardMin": 75,
-      "rewardTradeable": true,
-      "type": "classic",
-      "verify": false
-    },
-    {
       "category": "Fondamentaux",
       "cid": "fc27-gallery-milestone-1",
       "communityVerdict": "selon",
@@ -3232,7 +2867,447 @@
       "target": 50000,
       "type": "score",
       "verify": false
+    },
+    {
+      "category": "Joueurs",
+      "cid": "fc27-tonali-winter-wildcards",
+      "expires": "2026-12-31",
+      "i18n": {
+        "en": {
+          "category": "Players",
+          "name": "Sandro Tonali (Winter Wildcards)",
+          "note": "released 24 December, not repeatable; score 100 000, players 45+ (futwiz, futmind, fodder.gg); estimated cost ~48 000 to 76 000 coins; ends 31 December at 19:00",
+          "reward": "Tonali Winter Wildcards card (88, RB/CDM/CM, untradeable)"
+        },
+        "es": {
+          "category": "Jugadores",
+          "name": "Sandro Tonali (Winter Wildcards)",
+          "note": "publicado el 24 de diciembre, no repetible; puntuación 100 000, jugadores 45+ (futwiz, futmind, fodder.gg); coste estimado ~48 000 a 76 000 monedas; termina el 31 de diciembre a las 19:00",
+          "reward": "Carta Winter Wildcards de Tonali (88, LD/MCD/MC, intransferible)"
+        },
+        "nl": {
+          "category": "Spelers",
+          "name": "Sandro Tonali (Winter Wildcards)",
+          "note": "uitgekomen op 24 december, niet herhaalbaar; score 100 000, spelers 45+ (futwiz, futmind, fodder.gg); geschatte kosten ~48 000 tot 76 000 munten; eindigt op 31 december om 19:00",
+          "reward": "Winter Wildcards-kaart van Tonali (88, RB/CDM/CM, niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Sandro Tonali (Winter Wildcards)",
+      "note": "sorti le 24 décembre, non répétable ; score 100 000, joueurs 45+ (futwiz, futmind, fodder.gg) ; coût estimé ~48 000 à 76 000 crédits ; fin le 31 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Carte Winter Wildcards de Tonali (88, DD/MDC/MC, non éch.)",
+      "rewardCount": 1,
+      "rewardMax": 88,
+      "rewardMin": 88,
+      "rewardTradeable": false,
+      "target": 100000,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Mises à niveau",
+      "cid": "fc27-fc-pro-live-upgrade",
+      "expires": "2026-12-29",
+      "i18n": {
+        "en": {
+          "category": "Upgrades",
+          "name": "FC Pro Live Upgrade",
+          "note": "released 24 December; repeatable (limit not given by sources); score 7 500 (futwiz, futmind); estimated cost ~4 000 coins; rating of the card not guaranteed; ends 29 December at 19:00",
+          "reward": "Pack of 1 FC Pro Live player (untradeable)"
+        },
+        "es": {
+          "category": "Mejoras",
+          "name": "Mejora FC Pro Live",
+          "note": "publicado el 24 de diciembre; repetible (límite no indicado por las fuentes); puntuación 7 500 (futwiz, futmind); coste estimado ~4 000 monedas; valoración de la carta no garantizada; termina el 29 de diciembre a las 19:00",
+          "reward": "Sobre de 1 jugador FC Pro Live (intransferible)"
+        },
+        "nl": {
+          "category": "Upgrades",
+          "name": "FC Pro Live Upgrade",
+          "note": "uitgekomen op 24 december; herhaalbaar (limiet niet vermeld door de bronnen); score 7 500 (futwiz, futmind); geschatte kosten ~4 000 munten; rating van de kaart niet gegarandeerd; eindigt op 29 december om 19:00",
+          "reward": "Pakket met 1 FC Pro Live-speler (niet verhandelbaar)"
+        }
+      },
+      "kinds": "all",
+      "maxOvr": 0,
+      "minOvr": 45,
+      "name": "Amélioration FC Pro Live",
+      "note": "sorti le 24 décembre ; refaisable (limite non précisée par les sources) ; score 7 500 (futwiz, futmind) ; coût estimé ~4 000 crédits ; note de la carte reçue non garantie ; fin le 29 décembre à 19:00",
+      "permanent": false,
+      "repeat": 1,
+      "reward": "Pack 1 joueur FC Pro Live (non éch.)",
+      "rewardTradeable": false,
+      "target": 7500,
+      "type": "score",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-ww-challenge-3",
+      "conds": [
+        {
+          "field": "league",
+          "n": 3,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 4,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "n": 10,
+          "op": "min",
+          "q": 1,
+          "t": "qcount"
+        },
+        {
+          "n": 0,
+          "op": "min",
+          "t": "quality"
+        },
+        {
+          "n": 24,
+          "t": "chem"
+        }
+      ],
+      "expires": "2026-12-27",
+      "formation": "5-3-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Winter Wildcards Challenge 3",
+          "note": "released 24 December, not repeatable; requirements per futwiz and fodder.gg; 5-3-2 formation and 11 players (futwiz); estimated cost ~3 000 coins; ends 27 December at 19:00",
+          "reward": "Mixed Players Pack (untradeable)"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Desafío Winter Wildcards 3",
+          "note": "publicado el 24 de diciembre, no repetible; requisitos según futwiz y fodder.gg; formación 5-3-2 y 11 jugadores (futwiz); coste estimado ~3 000 monedas; termina el 27 de diciembre a las 19:00",
+          "reward": "Sobre mixto de jugadores (intransferible)"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Winter Wildcards-uitdaging 3",
+          "note": "uitgekomen op 24 december, niet herhaalbaar; eisen volgens futwiz en fodder.gg; formatie 5-3-2 en 11 spelers (futwiz); geschatte kosten ~3 000 munten; eindigt op 27 december om 19:00",
+          "reward": "Gemengd spelerspakket (niet verhandelbaar)"
+        }
+      },
+      "name": "Défi Winter Wildcards 3",
+      "note": "sorti le 24 décembre, non répétable ; conditions d'après futwiz et fodder.gg ; formation 5-3-2 et 11 joueurs (futwiz) ; coût estimé ~3 000 crédits ; fin le 27 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack de joueurs mixte (non éch.)",
+      "rewardTradeable": false,
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-mancity-newcastle",
+      "conds": [
+        {
+          "n": 76,
+          "t": "rating"
+        },
+        {
+          "n": 26,
+          "t": "chem"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "from",
+          "value": "Manchester City, Man City, Newcastle United, Newcastle"
+        },
+        {
+          "field": "nation",
+          "n": 3,
+          "op": "min",
+          "t": "from",
+          "value": "Angleterre, England"
+        },
+        {
+          "field": "club",
+          "n": 4,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "league",
+          "n": 2,
+          "op": "min",
+          "t": "distinct"
+        }
+      ],
+      "expires": "2026-12-31",
+      "formation": "4-4-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Manchester City - Newcastle United",
+          "note": "released 24 December, not repeatable; requirements per futwiz and futmind; 4-4-2 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Electrum Pack (10 Silver players, 10 Gold players, 10 Gold consumables; tradeable); ends 31 December at 19:00",
+          "reward": "Small Electrum Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Manchester City - Newcastle United",
+          "note": "publicado el 24 de diciembre, no repetible; requisitos según futwiz y futmind; formación 4-4-2 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum gigante (10 jugadores plata, 10 jugadores oro, 10 consumibles oro; transferible); termina el 31 de diciembre a las 19:00",
+          "reward": "Sobre electrum pequeño (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Manchester City - Newcastle United",
+          "note": "uitgekomen op 24 december, niet herhaalbaar; eisen volgens futwiz en futmind; formatie 4-4-2 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo electrum-pakket (10 zilveren spelers, 10 gouden spelers, 10 gouden verbruiksitems; verhandelbaar); eindigt op 31 december om 19:00",
+          "reward": "Klein electrum-pakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : Manchester City - Newcastle United",
+      "note": "sorti le 24 décembre, non répétable ; conditions d'après futwiz et futmind ; formation 4-4-2 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum géant (10 joueurs Argent, 10 joueurs Or, 10 consommables Or ; éch.) ; fin le 31 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack Électrum (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-benfica-sporting",
+      "conds": [
+        {
+          "n": 75,
+          "t": "rating"
+        },
+        {
+          "n": 22,
+          "t": "chem"
+        },
+        {
+          "field": "club",
+          "n": 2,
+          "op": "min",
+          "t": "from",
+          "value": "SL Benfica, Benfica, Sporting CP, Sporting"
+        },
+        {
+          "field": "league",
+          "n": 5,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "max",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 4,
+          "op": "min",
+          "t": "distinct"
+        }
+      ],
+      "expires": "2026-12-31",
+      "formation": "4-5-1",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: SL Benfica - Sporting CP",
+          "note": "released 24 December, not repeatable; requirements per futwiz and futmind (futwiz: min. 5 players from the same league; futmind: min. 5 leagues); 4-5-1 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Electrum Pack (10 Silver players, 10 Gold players, 10 Gold consumables; tradeable); ends 31 December at 19:00",
+          "reward": "Large Electrum Players Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: SL Benfica - Sporting CP",
+          "note": "publicado el 24 de diciembre, no repetible; requisitos según futwiz y futmind (futwiz: mín. 5 jugadores de la misma liga; futmind: mín. 5 ligas); formación 4-5-1 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum gigante (10 jugadores plata, 10 jugadores oro, 10 consumibles oro; transferible); termina el 31 de diciembre a las 19:00",
+          "reward": "Sobre electrum grande de jugadores (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: SL Benfica - Sporting CP",
+          "note": "uitgekomen op 24 december, niet herhaalbaar; eisen volgens futwiz en futmind (futwiz: min. 5 spelers uit dezelfde competitie; futmind: min. 5 competities); formatie 4-5-1 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo electrum-pakket (10 zilveren spelers, 10 gouden spelers, 10 gouden verbruiksitems; verhandelbaar); eindigt op 31 december om 19:00",
+          "reward": "Groot electrum-spelerspakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : SL Benfica - Sporting CP",
+      "note": "sorti le 24 décembre, non répétable ; conditions d'après futwiz et futmind (futwiz : 5 joueurs min. d'une même ligue ; futmind : 5 ligues min.) ; formation 4-5-1 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum géant (10 joueurs Argent, 10 joueurs Or, 10 consommables Or ; éch.) ; fin le 31 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Grand pack de joueurs Électrum (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": true
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-standard-union",
+      "conds": [
+        {
+          "n": 18,
+          "t": "chem"
+        },
+        {
+          "field": "league",
+          "n": 5,
+          "op": "max",
+          "t": "distinct"
+        },
+        {
+          "field": "club",
+          "n": 3,
+          "op": "min",
+          "t": "same"
+        },
+        {
+          "field": "nation",
+          "n": 1,
+          "op": "min",
+          "t": "from",
+          "value": "Belgique, Belgium"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-31",
+      "formation": "5-3-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Standard Liège - Union SG",
+          "note": "released 24 December, not repeatable; requirements per futwiz and futmind; 5-3-2 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Electrum Pack (10 Silver players, 10 Gold players, 10 Gold consumables; tradeable); ends 31 December at 19:00",
+          "reward": "Small Mixed Electrum Players Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Standard Liège - Union SG",
+          "note": "publicado el 24 de diciembre, no repetible; requisitos según futwiz y futmind; formación 5-3-2 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum gigante (10 jugadores plata, 10 jugadores oro, 10 consumibles oro; transferible); termina el 31 de diciembre a las 19:00",
+          "reward": "Sobre electrum mixto pequeño de jugadores (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Standard Liège - Union SG",
+          "note": "uitgekomen op 24 december, niet herhaalbaar; eisen volgens futwiz en futmind; formatie 5-3-2 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo electrum-pakket (10 zilveren spelers, 10 gouden spelers, 10 gouden verbruiksitems; verhandelbaar); eindigt op 31 december om 19:00",
+          "reward": "Klein gemengd electrum-spelerspakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : Standard Liège - Union SG",
+      "note": "sorti le 24 décembre, non répétable ; conditions d'après futwiz et futmind ; formation 5-3-2 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum géant (10 joueurs Argent, 10 joueurs Or, 10 consommables Or ; éch.) ; fin le 31 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Petit pack de joueurs Électrum mixte (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
+    },
+    {
+      "category": "Défis",
+      "cid": "fc27-marquee-falkirk-dundeeutd",
+      "conds": [
+        {
+          "n": 14,
+          "t": "chem"
+        },
+        {
+          "field": "club",
+          "n": 5,
+          "op": "min",
+          "t": "distinct"
+        },
+        {
+          "field": "nation",
+          "n": 1,
+          "op": "min",
+          "t": "from",
+          "value": "Écosse, Scotland"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "q": 2,
+          "t": "qcount"
+        },
+        {
+          "n": 1,
+          "op": "min",
+          "t": "quality"
+        }
+      ],
+      "expires": "2026-12-31",
+      "formation": "5-2-1-2",
+      "i18n": {
+        "en": {
+          "category": "Challenges",
+          "name": "Marquee Matchups: Falkirk - Dundee United",
+          "note": "released 24 December, not repeatable; requirements per futwiz and futmind; 5-2-1-2 formation and 11 players (futwiz); Full set (4 challenges): Jumbo Electrum Pack (10 Silver players, 10 Gold players, 10 Gold consumables; tradeable); ends 31 December at 19:00",
+          "reward": "Gold Pack (tradeable)",
+          "set": "Marquee Matchups"
+        },
+        "es": {
+          "category": "Desafíos",
+          "name": "Marquee Matchups: Falkirk - Dundee United",
+          "note": "publicado el 24 de diciembre, no repetible; requisitos según futwiz y futmind; formación 5-2-1-2 y 11 jugadores (futwiz); Set completo (4 desafíos): sobre electrum gigante (10 jugadores plata, 10 jugadores oro, 10 consumibles oro; transferible); termina el 31 de diciembre a las 19:00",
+          "reward": "Sobre oro (transferible)",
+          "set": "Marquee Matchups"
+        },
+        "nl": {
+          "category": "Uitdagingen",
+          "name": "Marquee Matchups: Falkirk - Dundee United",
+          "note": "uitgekomen op 24 december, niet herhaalbaar; eisen volgens futwiz en futmind; formatie 5-2-1-2 en 11 spelers (futwiz); Volledige set (4 uitdagingen): jumbo electrum-pakket (10 zilveren spelers, 10 gouden spelers, 10 gouden verbruiksitems; verhandelbaar); eindigt op 31 december om 19:00",
+          "reward": "Goud pakket (verhandelbaar)",
+          "set": "Marquee Matchups"
+        }
+      },
+      "name": "Marquee Matchups : Falkirk - Dundee United",
+      "note": "sorti le 24 décembre, non répétable ; conditions d'après futwiz et futmind ; formation 5-2-1-2 et 11 joueurs (futwiz) ; Set complet (4 défis) : pack Électrum géant (10 joueurs Argent, 10 joueurs Or, 10 consommables Or ; éch.) ; fin le 31 décembre à 19:00",
+      "permanent": false,
+      "players": 11,
+      "repeat": 1,
+      "reward": "Pack Or (éch.)",
+      "rewardTradeable": true,
+      "set": "Marquee Matchups",
+      "type": "classic",
+      "verify": false
     }
   ],
-  "updatedAt": "2026-12-23T19:33:00+01:00"
+  "updatedAt": "2026-12-24T19:55:00+01:00"
 }
