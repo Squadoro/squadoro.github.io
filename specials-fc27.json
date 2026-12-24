@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-23T19:22:46Z",
+ "updatedAt": "2026-12-24T19:23:50Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -57,7 +57,8 @@
   "Star Performer (8 décembre, sans Fellipe Jack)",
   "Star Performer (12 décembre)",
   "TOTW 15",
-  "Winter Wildcards équipe 1"
+  "Winter Wildcards équipe 1",
+  "ICÔNES Debut International (versions Champion)"
  ],
  "cards": [
   {
@@ -15667,6 +15668,162 @@
    "club": "Orlando City",
    "promo": "Winter Wildcards",
    "added": "2026-12-23"
+  },
+  {
+   "name": "Sandro Tonali",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Premier League",
+   "club": "Spurs",
+   "stats": [
+    90,
+    76,
+    84,
+    85,
+    83,
+    86
+   ],
+   "playstyles": [
+    "Jockey+",
+    "Bruiser",
+    "Enforcer",
+    "Intercept",
+    "Pinged Pass",
+    "Press Proven"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Rodrigo De Paul",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "MLS",
+   "club": "Inter Miami CF",
+   "stats": [
+    86,
+    85,
+    85,
+    88,
+    78,
+    86
+   ],
+   "wf": 3,
+   "sm": 4,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Christine Sinclair",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Canada",
+   "iso": "ca",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Sergio Agüero",
+   "ovr": 90,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Raphaël Varane",
+   "ovr": 90,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Yūki Nagasato",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Japon",
+   "iso": "jp",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Pepe",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Ellen White",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "Zinedine Zidane",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Debut",
+   "added": "2026-12-24"
   }
  ]
 }
