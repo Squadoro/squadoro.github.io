@@ -1,0 +1,71 @@
+{
+ "cards": [
+  {
+   "name": "Soriba Diaoune",
+   "ovr": 80,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "LOSC Lille",
+   "added": "2026-11-11"
+  },
+  {
+   "name": "Kylian Mbappé",
+   "ovr": 92,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "LaLiga",
+   "club": "Real Madrid",
+   "promo": "POTM",
+   "added": "2026-11-11"
+  },
+  {
+   "name": "Brian Brobbey",
+   "ovr": 85,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Premier League",
+   "club": "Sunderland",
+   "promo": "Road to the Knockouts",
+   "added": "2026-11-11"
+  },
+  {
+   "name": "Riccardo Calafiori",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [
+    "CB",
+    "CDM",
+    "CM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Premier League",
+   "club": "Arsenal",
+   "stats": [
+    82,
+    74,
+    80,
+    82,
+    85,
+    86
+   ],
+   "promo": "Road to the Knockouts",
+   "added": "2026-11-11"
+  }
+ ]
+}
