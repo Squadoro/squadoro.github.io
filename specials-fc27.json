@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-24T19:23:50Z",
+ "updatedAt": "2026-12-25T19:31:37Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -15824,6 +15824,837 @@
    "club": "ICÔNES",
    "promo": "Debut",
    "added": "2026-12-24"
+  },
+  {
+   "name": "William Saliba",
+   "ovr": 90,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Premier League",
+   "club": "Arsenal",
+   "stats": [
+    85,
+    43,
+    70,
+    80,
+    91,
+    86
+   ],
+   "playstyles": [
+    "Intercept+",
+    "Aerial Fortress",
+    "Anticipate",
+    "Block",
+    "Bruiser",
+    "Jockey",
+    "Slide Tackle"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "N'Golo Kanté",
+   "ovr": 90,
+   "kind": "special",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Süper Lig",
+   "club": "Fenerbahçe",
+   "stats": [
+    83,
+    73,
+    82,
+    87,
+    90,
+    85
+   ],
+   "playstyles": [
+    "Intercept+",
+    "Anticipate",
+    "Bruiser",
+    "Jockey",
+    "Pinged Pass",
+    "Press Proven",
+    "Relentless"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Adrien Rabiot",
+   "ovr": 89,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Serie A",
+   "club": "Milano FC",
+   "stats": [
+    83,
+    82,
+    85,
+    86,
+    88,
+    89
+   ],
+   "playstyles": [
+    "Anticipate+",
+    "Aerial Fortress",
+    "Block",
+    "Enforcer",
+    "Intercept",
+    "Pinged Pass",
+    "Press Proven"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Khvicha Kvaratskhelia",
+   "ovr": 91,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Géorgie",
+   "iso": "ge",
+   "league": "Ligue 1",
+   "club": "Paris SG",
+   "stats": [
+    90,
+    89,
+    85,
+    94,
+    60,
+    83
+   ],
+   "playstyles": [
+    "Finesse Shot+",
+    "First Touch",
+    "Gamechanger",
+    "Inventive",
+    "Low Driven Shot",
+    "Power Shot",
+    "Rapid"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Debinha",
+   "ovr": 90,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "NWSL",
+   "club": "KC Current",
+   "stats": [
+    87,
+    82,
+    87,
+    91,
+    50,
+    72
+   ],
+   "playstyles": [
+    "Quick Step+",
+    "First Touch",
+    "Gamechanger",
+    "Inventive",
+    "Low Driven Shot",
+    "Press Proven",
+    "Technical",
+    "Trickster"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Lauren Hemp",
+   "ovr": 89,
+   "kind": "special",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Barclays WSL",
+   "club": "Manchester City",
+   "stats": [
+    96,
+    82,
+    85,
+    89,
+    66,
+    74
+   ],
+   "playstyles": [
+    "Rapid+",
+    "Finesse Shot",
+    "First Touch",
+    "Quick Step",
+    "Whipped Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Nicolò Barella",
+   "ovr": 89,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "Lombardia FC",
+   "stats": [
+    84,
+    87,
+    91,
+    89,
+    83,
+    75
+   ],
+   "playstyles": [
+    "Incisive Pass+",
+    "Finesse Shot",
+    "Inventive",
+    "Long Ball Pass",
+    "Pinged Pass",
+    "Press Proven",
+    "Tiki Taka",
+    "Whipped Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Dan Burn",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Newcastle Utd",
+   "stats": [
+    87,
+    90,
+    80,
+    81,
+    82,
+    88
+   ],
+   "playstyles": [
+    "Precision Header+",
+    "Aerial Fortress",
+    "Chip Shot",
+    "Enforcer",
+    "Finesse Shot",
+    "Gamechanger",
+    "Low Driven Shot",
+    "Power Shot"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Guro Reiten",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Norvège",
+   "iso": "no",
+   "league": "NWSL",
+   "club": "Gotham FC",
+   "stats": [
+    90,
+    82,
+    87,
+    88,
+    82,
+    77
+   ],
+   "playstyles": [
+    "Incisive Pass+",
+    "Dead Ball",
+    "Finesse Shot",
+    "Quick Step",
+    "Rapid",
+    "Relentless",
+    "Whipped Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Zion Suzuki",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Japon",
+   "iso": "jp",
+   "league": "Premier League",
+   "club": "Aston Villa",
+   "stats": [
+    86,
+    86,
+    84,
+    87,
+    83,
+    86
+   ],
+   "playstyles": [
+    "Footwork+",
+    "Cross Claimer",
+    "Deflector",
+    "Long Ball Pass",
+    "Pinged Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Marcos Acuña",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "LPF",
+   "club": "River Plate",
+   "stats": [
+    82,
+    82,
+    86,
+    85,
+    84,
+    90
+   ],
+   "playstyles": [
+    "Bruiser+",
+    "Anticipate",
+    "Inventive",
+    "Jockey",
+    "Power Shot",
+    "Relentless"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Rosa Márquez",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "Liga F",
+   "club": "Sevilla FC",
+   "stats": [
+    88,
+    80,
+    84,
+    86,
+    80,
+    81
+   ],
+   "playstyles": [
+    "Long Ball Pass+",
+    "Bruiser",
+    "Finesse Shot",
+    "Jockey",
+    "Press Proven",
+    "Technical",
+    "Tiki Taka"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Hakim Ziyech",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "RM",
+   "alt": [],
+   "nation": "Maroc",
+   "iso": "ma",
+   "league": "CONMEBOL Sudamericana",
+   "club": "Botafogo",
+   "stats": [
+    82,
+    83,
+    86,
+    88,
+    57,
+    74
+   ],
+   "playstyles": [
+    "Technical+",
+    "Finesse Shot",
+    "First Touch",
+    "Long Ball Pass",
+    "Power Shot",
+    "Tiki Taka",
+    "Trickster"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "João Pedro",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Premier League",
+   "club": "Chelsea",
+   "stats": [
+    85,
+    90,
+    80,
+    88,
+    45,
+    80
+   ],
+   "playstyles": [
+    "Finesse Shot+",
+    "Chip Shot",
+    "First Touch",
+    "Power Shot",
+    "Press Proven",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Stephan El Shaarawy",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie A",
+   "club": "Genoa",
+   "stats": [
+    87,
+    85,
+    85,
+    88,
+    60,
+    70
+   ],
+   "playstyles": [
+    "Trickster+",
+    "Chip Shot",
+    "Finesse Shot",
+    "Inventive",
+    "Quick Step",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Pelé",
+   "ovr": 96,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    94,
+    96,
+    92,
+    95,
+    59,
+    75
+   ],
+   "playstyles": [
+    "Quick Step+",
+    "Finesse Shot",
+    "Incisive Pass",
+    "Power Shot",
+    "Precision Header",
+    "Technical",
+    "Trickster"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Franz Beckenbauer",
+   "ovr": 94,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    84,
+    80,
+    90,
+    88,
+    94,
+    85
+   ],
+   "playstyles": [
+    "Anticipate+",
+    "Incisive Pass",
+    "Intercept",
+    "Inventive",
+    "Jockey",
+    "Long Ball Pass",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Ruud Gullit",
+   "ovr": 93,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    87,
+    93,
+    91,
+    88,
+    83,
+    93
+   ],
+   "playstyles": [
+    "Power Shot+",
+    "Enforcer",
+    "Long Ball Pass",
+    "Pinged Pass",
+    "Precision Header",
+    "Quick Step",
+    "Rapid"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Kelly Smith",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    90,
+    94,
+    86,
+    90,
+    48,
+    80
+   ],
+   "playstyles": [
+    "Finesse Shot+",
+    "Dead Ball",
+    "First Touch",
+    "Low Driven Shot",
+    "Precision Header",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Iker Casillas",
+   "ovr": 91,
+   "kind": "icon",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    91,
+    90,
+    85,
+    99,
+    61,
+    90
+   ],
+   "playstyles": [
+    "Footwork+",
+    "1v1 Close Down",
+    "Deflector",
+    "Far Reach",
+    "Long Ball Pass",
+    "Pinged Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Iker Casillas",
+   "ovr": 87,
+   "kind": "icon",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    88,
+    86,
+    82,
+    91,
+    73,
+    86
+   ],
+   "playstyles": [
+    "1v1 Close Down+",
+    "Deflector",
+    "Far Reach",
+    "Footwork",
+    "Pinged Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Franck Ribéry",
+   "ovr": 87,
+   "kind": "icon",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    93,
+    84,
+    84,
+    89,
+    36,
+    73
+   ],
+   "playstyles": [
+    "Trickster+",
+    "First Touch",
+    "Incisive Pass",
+    "Press Proven",
+    "Quick Step",
+    "Rapid",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Eusébio",
+   "ovr": 87,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "stats": [
+    90,
+    87,
+    80,
+    86,
+    42,
+    76
+   ],
+   "playstyles": [
+    "Quick Step+",
+    "Acrobatic",
+    "Gamechanger",
+    "Low Driven Shot",
+    "Pinged Pass",
+    "Power Shot",
+    "Rapid"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Enzo Francescoli",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Uruguay",
+   "iso": "uy",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "stats": [
+    87,
+    89,
+    84,
+    91,
+    46,
+    74
+   ],
+   "playstyles": [
+    "Technical+",
+    "Dead Ball",
+    "Finesse Shot",
+    "First Touch",
+    "Incisive Pass",
+    "Precision Header",
+    "Tiki Taka"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Enzo Francescoli",
+   "ovr": 86,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Uruguay",
+   "iso": "uy",
+   "league": "LPF",
+   "club": "HÉROS",
+   "stats": [
+    90,
+    86,
+    81,
+    89,
+    42,
+    80
+   ],
+   "playstyles": [
+    "First Touch+",
+    "Acrobatic",
+    "Dead Ball",
+    "Finesse Shot",
+    "Incisive Pass",
+    "Precision Header",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Blaise Matuidi",
+   "ovr": 89,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CDM",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Ligue 1",
+   "club": "HÉROS",
+   "stats": [
+    86,
+    75,
+    82,
+    82,
+    90,
+    88
+   ],
+   "playstyles": [
+    "Intercept+",
+    "Anticipate",
+    "Pinged Pass",
+    "Press Proven",
+    "Quick Step",
+    "Relentless"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Guti",
+   "ovr": 87,
+   "kind": "hero",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "stats": [
+    83,
+    84,
+    90,
+    87,
+    70,
+    76
+   ],
+   "playstyles": [
+    "Pinged Pass+",
+    "Finesse Shot",
+    "Incisive Pass",
+    "Inventive",
+    "Long Ball Pass",
+    "Press Proven",
+    "Tiki Taka",
+    "Whipped Pass"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-25"
   }
  ]
 }
