@@ -1,16 +1,16 @@
 {
  "i18n": {
   "en": {
-   "note": "Announced but too vague: another Winter Wildcards release on 26 December; week 2 SBC/objective cards still expected (Marchisio 88, James Rodríguez 88, Saka 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; predicted ratings, type and date of each unknown). December POTM expected in January, winners unknown. TOTY expected around 15 January."
+   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; predicted ratings, type and date of each unknown). December POTM expected in January, winners unknown. TOTY expected around 15 January."
   },
   "es": {
-   "note": "Anunciados pero demasiado vagos: otro lanzamiento de Winter Wildcards el 26 de diciembre; cartas SBC/objetivos de la semana 2 aún esperadas (Marchisio 88, James Rodríguez 88, Saka 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; valoraciones previstas, tipo y fecha de cada una desconocidos). POTM de diciembre previstos en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; valoraciones previstas, tipo y fecha de cada una desconocidos). POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
   },
   "nl": {
-   "note": "Aangekondigd maar te vaag: nog een Winter Wildcards-release op 26 december; SBC-/doelstellingskaarten van week 2 nog verwacht (Marchisio 88, James Rodríguez 88, Saka 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; voorspelde ratings, type en datum van elk onbekend). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+   "note": "Aangekondigd maar te vaag: Winter Wildcards SBC-/doelstellingskaarten van week 2 nog verwacht (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; voorspelde ratings, type en datum van elk onbekend). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
   }
  },
- "note": "Annoncés mais trop vagues : autre sortie Winter Wildcards le 26 décembre ; cartes DCE/objectifs de la semaine 2 encore attendues (Marchisio 88, James Rodríguez 88, Saka 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Sullivan 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85 ; notes prédites, type et date de chacun inconnus). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+ "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85 ; notes prédites, type et date de chacun inconnus). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
  "sbcs": [
   {
    "category": "Permanents",
@@ -1492,47 +1492,6 @@
    "rewardMin": 79,
    "rewardTradeable": false,
    "type": "classic",
-   "verify": false
-  },
-  {
-   "category": "Joueurs",
-   "cid": "fc27-adama-traore-winter-wildcards",
-   "communityVerdict": "oui",
-   "expires": "2026-12-26",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Adama Traoré (Winter Wildcards)",
-     "note": "released 19 December; 1 score challenge; estimated cost ~19 000 to 40 000 coins (futmind); ends 26 December at 19:00",
-     "reward": "Adama Traoré Winter Wildcards card (88, ST, untradeable)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "Adama Traoré (Winter Wildcards)",
-     "note": "publicado el 19 de diciembre; 1 desafío por puntuación; coste estimado ~19 000 a 40 000 monedas (futmind); termina el 26 de diciembre a las 19:00",
-     "reward": "Carta Winter Wildcards de Adama Traoré (88, DC, intransferible)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Adama Traoré (Winter Wildcards)",
-     "note": "uitgekomen op 19 december; 1 score-uitdaging; geschatte kosten ~19 000 tot 40 000 munten (futmind); eindigt op 26 december om 19:00",
-     "reward": "Winter Wildcards-kaart van Adama Traoré (88, SP, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Adama Traoré (Winter Wildcards)",
-   "note": "sorti le 19 décembre ; 1 défi au score ; coût estimé ~19 000 à 40 000 crédits (futmind) ; fin le 26 décembre à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Carte Winter Wildcards d'Adama Traoré (88, BU, non éch.)",
-   "rewardCount": 1,
-   "rewardMax": 88,
-   "rewardMin": 88,
-   "rewardTradeable": false,
-   "target": 70000,
-   "type": "score",
    "verify": false
   },
   {
@@ -3480,75 +3439,6 @@
    "verify": false
   },
   {
-   "category": "Défis",
-   "cid": "fc27-ww-christmas-flash",
-   "conds": [
-    {
-     "n": 76,
-     "t": "rating"
-    },
-    {
-     "n": 24,
-     "t": "chem"
-    },
-    {
-     "field": "league",
-     "n": 4,
-     "op": "max",
-     "t": "same"
-    },
-    {
-     "field": "club",
-     "n": 2,
-     "op": "min",
-     "t": "same"
-    },
-    {
-     "field": "club",
-     "n": 3,
-     "op": "min",
-     "t": "distinct"
-    },
-    {
-     "field": "nation",
-     "n": 6,
-     "op": "max",
-     "t": "distinct"
-    }
-   ],
-   "expires": "2026-12-26",
-   "formation": "3-5-2",
-   "i18n": {
-    "en": {
-     "category": "Challenges",
-     "name": "Winter Wildcards Christmas Flash Challenge",
-     "note": "released 25 December, not repeatable; requirements, 3-5-2 formation and 11 players per futwiz; ends 26 December at 19:00",
-     "reward": "Jumbo Gold Players Pack (tradeable)"
-    },
-    "es": {
-     "category": "Desafíos",
-     "name": "Desafío relámpago navideño Winter Wildcards",
-     "note": "publicado el 25 de diciembre, no repetible; requisitos, formación 3-5-2 y 11 jugadores según futwiz; termina el 26 de diciembre a las 19:00",
-     "reward": "Sobre jumbo de jugadores oro (transferible)"
-    },
-    "nl": {
-     "category": "Uitdagingen",
-     "name": "Winter Wildcards-kerstflitsuitdaging",
-     "note": "uitgekomen op 25 december, niet herhaalbaar; eisen, formatie 3-5-2 en 11 spelers volgens futwiz; eindigt op 26 december om 19:00",
-     "reward": "Jumbo gouden spelerspakket (verhandelbaar)"
-    }
-   },
-   "name": "Défi flash de Noël Winter Wildcards",
-   "note": "sorti le 25 décembre, non répétable ; conditions, formation 3-5-2 et 11 joueurs d'après futwiz ; fin le 26 décembre à 19:00",
-   "permanent": false,
-   "players": 11,
-   "repeat": 1,
-   "reward": "Jumbo pack de joueurs Or (échangeable)",
-   "rewardTradeable": true,
-   "type": "classic",
-   "verify": false
-  },
-  {
    "category": "Mises à niveau",
    "cid": "fc27-ww-daily-login-upgrade",
    "conds": [
@@ -3591,7 +3481,218 @@
    "rewardTradeable": false,
    "type": "classic",
    "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-saka-winter-wildcards",
+   "expires": "2027-01-09",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Bukayo Saka (Winter Wildcards): 45 OVR Challenge 1",
+     "note": "released 26 December, not repeatable; 3 challenges of 100 000 score each (futmind, fodder.gg); estimated total cost ~103 000 to 163 000 coins depending on the site; ends 9 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Bukayo Saka Winter Wildcards card (89, Arsenal, untradeable)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Bukayo Saka (Winter Wildcards): Desafío 45 OVR 1",
+     "note": "publicado el 26 de diciembre, no repetible; 3 desafíos de 100 000 de puntuación cada uno (futmind, fodder.gg); coste total estimado ~103 000 a 163 000 monedas según la web; termina el 9 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Bukayo Saka (89, Arsenal, intransferible)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Bukayo Saka (Winter Wildcards): 45 OVR-uitdaging 1",
+     "note": "uitgekomen op 26 december, niet herhaalbaar; 3 uitdagingen van elk 100 000 score (futmind, fodder.gg); geschatte totale kosten ~103 000 tot 163 000 munten afhankelijk van de site; eindigt op 9 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Bukayo Saka (89, Arsenal, niet verhandelbaar)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Bukayo Saka (Winter Wildcards) : Défi 45 OVR 1",
+   "note": "sorti le 26 décembre, non répétable ; 3 défis de 100 000 de score chacun (futmind, fodder.gg) ; coût total estimé ~103 000 à 163 000 crédits selon les sites ; fin le 9 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Bukayo Saka (89, Arsenal, non éch.)",
+   "rewardTradeable": true,
+   "set": "Bukayo Saka (Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 89,
+   "setRewardMin": 89,
+   "target": 100000,
+   "type": "score",
+   "verify": true
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-saka-winter-wildcards-2",
+   "expires": "2027-01-09",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Bukayo Saka (Winter Wildcards): 45 OVR Challenge 2",
+     "note": "released 26 December, not repeatable; 3 challenges of 100 000 score each (futmind, fodder.gg); estimated total cost ~103 000 to 163 000 coins depending on the site; ends 9 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Bukayo Saka Winter Wildcards card (89, Arsenal, untradeable)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Bukayo Saka (Winter Wildcards): Desafío 45 OVR 2",
+     "note": "publicado el 26 de diciembre, no repetible; 3 desafíos de 100 000 de puntuación cada uno (futmind, fodder.gg); coste total estimado ~103 000 a 163 000 monedas según la web; termina el 9 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Bukayo Saka (89, Arsenal, intransferible)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Bukayo Saka (Winter Wildcards): 45 OVR-uitdaging 2",
+     "note": "uitgekomen op 26 december, niet herhaalbaar; 3 uitdagingen van elk 100 000 score (futmind, fodder.gg); geschatte totale kosten ~103 000 tot 163 000 munten afhankelijk van de site; eindigt op 9 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Bukayo Saka (89, Arsenal, niet verhandelbaar)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Bukayo Saka (Winter Wildcards) : Défi 45 OVR 2",
+   "note": "sorti le 26 décembre, non répétable ; 3 défis de 100 000 de score chacun (futmind, fodder.gg) ; coût total estimé ~103 000 à 163 000 crédits selon les sites ; fin le 9 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Bukayo Saka (89, Arsenal, non éch.)",
+   "rewardTradeable": true,
+   "set": "Bukayo Saka (Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 89,
+   "setRewardMin": 89,
+   "target": 100000,
+   "type": "score",
+   "verify": true
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-saka-winter-wildcards-3",
+   "expires": "2027-01-09",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Bukayo Saka (Winter Wildcards): 45 OVR Challenge 3",
+     "note": "released 26 December, not repeatable; 3 challenges of 100 000 score each (futmind, fodder.gg); estimated total cost ~103 000 to 163 000 coins depending on the site; ends 9 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Bukayo Saka Winter Wildcards card (89, Arsenal, untradeable)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Bukayo Saka (Winter Wildcards): Desafío 45 OVR 3",
+     "note": "publicado el 26 de diciembre, no repetible; 3 desafíos de 100 000 de puntuación cada uno (futmind, fodder.gg); coste total estimado ~103 000 a 163 000 monedas según la web; termina el 9 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Bukayo Saka (89, Arsenal, intransferible)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Bukayo Saka (Winter Wildcards): 45 OVR-uitdaging 3",
+     "note": "uitgekomen op 26 december, niet herhaalbaar; 3 uitdagingen van elk 100 000 score (futmind, fodder.gg); geschatte totale kosten ~103 000 tot 163 000 munten afhankelijk van de site; eindigt op 9 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Bukayo Saka (89, Arsenal, niet verhandelbaar)",
+     "set": "Bukayo Saka (Winter Wildcards)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Bukayo Saka (Winter Wildcards) : Défi 45 OVR 3",
+   "note": "sorti le 26 décembre, non répétable ; 3 défis de 100 000 de score chacun (futmind, fodder.gg) ; coût total estimé ~103 000 à 163 000 crédits selon les sites ; fin le 9 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Bukayo Saka (89, Arsenal, non éch.)",
+   "rewardTradeable": true,
+   "set": "Bukayo Saka (Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 89,
+   "setRewardMin": 89,
+   "target": 100000,
+   "type": "score",
+   "verify": true
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-sullivan-winter-wildcards",
+   "expires": "2027-01-02",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Cavan Sullivan (Winter Wildcards)",
+     "note": "released 26 December; score 70 000 (futmind); estimated cost ~33 700 coins (futwiz); ends 2 January at 19:00",
+     "reward": "Cavan Sullivan Winter Wildcards card (87, Philadelphia Union, untradeable)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Cavan Sullivan (Winter Wildcards)",
+     "note": "publicado el 26 de diciembre; puntuación 70 000 (futmind); coste estimado ~33 700 monedas (futwiz); termina el 2 de enero a las 19:00",
+     "reward": "Carta Winter Wildcards de Cavan Sullivan (87, Philadelphia Union, intransferible)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Cavan Sullivan (Winter Wildcards)",
+     "note": "uitgekomen op 26 december; score 70 000 (futmind); geschatte kosten ~33 700 munten (futwiz); eindigt op 2 januari om 19:00",
+     "reward": "Winter Wildcards-kaart van Cavan Sullivan (87, Philadelphia Union, niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Cavan Sullivan (Winter Wildcards)",
+   "note": "sorti le 26 décembre ; score 70 000 (futmind) ; coût estimé ~33 700 crédits (futwiz) ; fin le 2 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Carte Winter Wildcards de Cavan Sullivan (87, Philadelphia Union, non éch.)",
+   "rewardCount": 1,
+   "rewardMax": 87,
+   "rewardMin": 87,
+   "rewardTradeable": false,
+   "target": 70000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Mises à niveau",
+   "cid": "fc27-1of3-86-hero-pick-dec26",
+   "expires": "2027-01-09",
+   "i18n": {
+    "en": {
+     "category": "Upgrades",
+     "name": "1 of 3 86+ Base or Ultimate Scream Hero Player Pick",
+     "note": "back on 26 December; score 80 000 per the previous edition and futmind, to be confirmed; futwiz lists it as repeatable, limit unknown; estimated cost ~38 700 coins (futwiz); ends 9 January at 19:00",
+     "reward": "Pick 1 of 3 Base or Ultimate Scream Heroes 86+ (untradeable)"
+    },
+    "es": {
+     "category": "Mejoras",
+     "name": "Elección de 1 de 3 Héroes Base o Ultimate Scream 86+",
+     "note": "vuelve el 26 de diciembre; puntuación 80 000 según la edición anterior y futmind, por confirmar; futwiz lo indica repetible, límite desconocido; coste estimado ~38 700 monedas (futwiz); termina el 9 de enero a las 19:00",
+     "reward": "Elige 1 de 3 Héroes Base o Ultimate Scream 86+ (intransferible)"
+    },
+    "nl": {
+     "category": "Upgrades",
+     "name": "Keuze uit 3 Basis- of Ultimate Scream-Heroes 86+",
+     "note": "terug op 26 december; score 80 000 volgens de vorige editie en futmind, nog te bevestigen; futwiz noemt hem herhaalbaar, limiet onbekend; geschatte kosten ~38 700 munten (futwiz); eindigt op 9 januari om 19:00",
+     "reward": "Kies 1 van 3 Basis- of Ultimate Scream-Heroes 86+ (niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Choix de HÉROS de base ou Ultimate Scream 86+ (1 parmi 3)",
+   "note": "retour le 26 décembre ; score 80 000 d'après l'édition précédente et futmind, à confirmer ; futwiz l'indique répétable, limite inconnue ; coût estimé ~38 700 crédits (futwiz) ; fin le 9 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Choix de 1 HÉROS de base ou Ultimate Scream 86+ parmi 3 (non éch.)",
+   "rewardCount": 1,
+   "rewardMin": 86,
+   "rewardTradeable": false,
+   "target": 80000,
+   "type": "score",
+   "verify": true
   }
  ],
- "updatedAt": "2026-12-25T19:50:00+01:00"
+ "updatedAt": "2026-12-26T19:33:18+01:00"
 }
