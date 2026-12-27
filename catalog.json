@@ -1,16 +1,16 @@
 {
  "i18n": {
   "en": {
-   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; predicted ratings, type and date of each unknown). December POTM expected in January, winners unknown. TOTY expected around 15 January."
+   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected by 1 January (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; rating, type and date of each unknown). December POTM expected in January, winners unknown. TOTY expected around 15 January."
   },
   "es": {
-   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; valoraciones previstas, tipo y fecha de cada una desconocidos). POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas antes del 1 de enero (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; valoración, tipo y fecha de cada una desconocidos). POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
   },
   "nl": {
-   "note": "Aangekondigd maar te vaag: Winter Wildcards SBC-/doelstellingskaarten van week 2 nog verwacht (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85; voorspelde ratings, type en datum van elk onbekend). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+   "note": "Aangekondigd maar te vaag: Winter Wildcards SBC-/doelstellingskaarten van week 2 nog verwacht vóór 1 januari (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; rating, type en datum van elk onbekend). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
   }
  },
- "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues (Marchisio 88, James Rodríguez 88, Koundé 87, Jobe Bellingham 87, Víctor Muñoz 86, Barry 86, Chilwell 86, Halliday 86, Freese 86, Noel 85 ; notes prédites, type et date de chacun inconnus). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+ "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues d'ici le 1er janvier (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López ; notes, type et date de chacun inconnus). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
  "sbcs": [
   {
    "category": "Permanents",
@@ -3692,7 +3692,297 @@
    "target": 80000,
    "type": "score",
    "verify": true
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-kounde-winter-wildcards",
+   "expires": "2027-01-03",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Jules Koundé (Winter Wildcards): 45 OVR Challenge 1",
+     "note": "released 27 December; 2 score challenges (150 000 in total); Winter Wildcards card rated 88, untradeable; estimated cost ~72 000 coins (futwiz); position not confirmed; ends 3 January at 19:00",
+     "reward": "Gold Pack (tradeable); Full set: Jules Koundé Winter Wildcards card (88, untradeable)",
+     "set": "Jules Koundé (Winter Wildcards)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Jules Koundé (Winter Wildcards): Desafío 45 OVR 1",
+     "note": "publicado el 27 de diciembre; 2 desafíos por puntuación (150 000 en total); carta Winter Wildcards 88, intransferible; coste estimado ~72 000 monedas (futwiz); posición no confirmada; termina el 3 de enero a las 19:00",
+     "reward": "Sobre oro (transferible); Set completo: carta Winter Wildcards de Jules Koundé (88, intransferible)",
+     "set": "Jules Koundé (Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Jules Koundé (Winter Wildcards): 45 OVR-uitdaging 1",
+     "note": "uitgekomen op 27 december; 2 score-uitdagingen (150 000 in totaal); Winter Wildcards-kaart 88, niet verhandelbaar; geschatte kosten ~72 000 munten (futwiz); positie niet bevestigd; eindigt op 3 januari om 19:00",
+     "reward": "Goudpakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Jules Koundé (88, niet verhandelbaar)",
+     "set": "Jules Koundé (Winter Wildcards)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Jules Koundé (Winter Wildcards) : Défi 45 OVR 1",
+   "note": "sorti le 27 décembre ; 2 défis au score (150 000 au total) ; carte Winter Wildcards 88, non éch. ; coût estimé ~72 000 crédits (futwiz) ; poste non confirmé ; fin le 3 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Pack Or (échangeable) ; Set complet : carte Winter Wildcards de Jules Koundé (88, non éch.)",
+   "rewardTradeable": true,
+   "set": "Jules Koundé (Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 88,
+   "setRewardMin": 88,
+   "target": 50000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-kounde-winter-wildcards-2",
+   "expires": "2027-01-03",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Jules Koundé (Winter Wildcards): 45 OVR Challenge 2",
+     "note": "released 27 December; 2 score challenges (150 000 in total); Winter Wildcards card rated 88, untradeable; estimated cost ~72 000 coins (futwiz); position not confirmed; ends 3 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Jules Koundé Winter Wildcards card (88, untradeable)",
+     "set": "Jules Koundé (Winter Wildcards)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Jules Koundé (Winter Wildcards): Desafío 45 OVR 2",
+     "note": "publicado el 27 de diciembre; 2 desafíos por puntuación (150 000 en total); carta Winter Wildcards 88, intransferible; coste estimado ~72 000 monedas (futwiz); posición no confirmada; termina el 3 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Jules Koundé (88, intransferible)",
+     "set": "Jules Koundé (Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Jules Koundé (Winter Wildcards): 45 OVR-uitdaging 2",
+     "note": "uitgekomen op 27 december; 2 score-uitdagingen (150 000 in totaal); Winter Wildcards-kaart 88, niet verhandelbaar; geschatte kosten ~72 000 munten (futwiz); positie niet bevestigd; eindigt op 3 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Jules Koundé (88, niet verhandelbaar)",
+     "set": "Jules Koundé (Winter Wildcards)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Jules Koundé (Winter Wildcards) : Défi 45 OVR 2",
+   "note": "sorti le 27 décembre ; 2 défis au score (150 000 au total) ; carte Winter Wildcards 88, non éch. ; coût estimé ~72 000 crédits (futwiz) ; poste non confirmé ; fin le 3 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Jules Koundé (88, non éch.)",
+   "rewardTradeable": true,
+   "set": "Jules Koundé (Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 88,
+   "setRewardMin": 88,
+   "target": 100000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-marchisio-winter-wildcards",
+   "expires": "2027-01-17",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Claudio Marchisio (Winter Wildcards Hero): 45 OVR Challenge 1",
+     "note": "released 27 December; 3 score challenges (330 000 in total); Hero card rated 89, untradeable; estimated cost ~158 000 coins (futwiz); ends 17 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Claudio Marchisio Winter Wildcards Hero card (89, untradeable)",
+     "set": "Claudio Marchisio (Winter Wildcards Hero)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Claudio Marchisio (Héroe Winter Wildcards): Desafío 45 OVR 1",
+     "note": "publicado el 27 de diciembre; 3 desafíos por puntuación (330 000 en total); carta Héroe 89, intransferible; coste estimado ~158 000 monedas (futwiz); termina el 17 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Héroe Winter Wildcards de Claudio Marchisio (89, intransferible)",
+     "set": "Claudio Marchisio (Héroe Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Claudio Marchisio (Winter Wildcards Hero): 45 OVR-uitdaging 1",
+     "note": "uitgekomen op 27 december; 3 score-uitdagingen (330 000 in totaal); Hero-kaart 89, niet verhandelbaar; geschatte kosten ~158 000 munten (futwiz); eindigt op 17 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards Hero-kaart van Claudio Marchisio (89, niet verhandelbaar)",
+     "set": "Claudio Marchisio (Winter Wildcards Hero)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Claudio Marchisio (Héros Winter Wildcards) : Défi 45 OVR 1",
+   "note": "sorti le 27 décembre ; 3 défis au score (330 000 au total) ; carte Héros 89, non éch. ; coût estimé ~158 000 crédits (futwiz) ; fin le 17 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Héros Winter Wildcards de Claudio Marchisio (89, non éch.)",
+   "rewardTradeable": true,
+   "set": "Claudio Marchisio (Héros Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 89,
+   "setRewardMin": 89,
+   "target": 110000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-marchisio-winter-wildcards-2",
+   "expires": "2027-01-17",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Claudio Marchisio (Winter Wildcards Hero): 45 OVR Challenge 2",
+     "note": "released 27 December; 3 score challenges (330 000 in total); Hero card rated 89, untradeable; estimated cost ~158 000 coins (futwiz); ends 17 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Claudio Marchisio Winter Wildcards Hero card (89, untradeable)",
+     "set": "Claudio Marchisio (Winter Wildcards Hero)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Claudio Marchisio (Héroe Winter Wildcards): Desafío 45 OVR 2",
+     "note": "publicado el 27 de diciembre; 3 desafíos por puntuación (330 000 en total); carta Héroe 89, intransferible; coste estimado ~158 000 monedas (futwiz); termina el 17 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Héroe Winter Wildcards de Claudio Marchisio (89, intransferible)",
+     "set": "Claudio Marchisio (Héroe Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Claudio Marchisio (Winter Wildcards Hero): 45 OVR-uitdaging 2",
+     "note": "uitgekomen op 27 december; 3 score-uitdagingen (330 000 in totaal); Hero-kaart 89, niet verhandelbaar; geschatte kosten ~158 000 munten (futwiz); eindigt op 17 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards Hero-kaart van Claudio Marchisio (89, niet verhandelbaar)",
+     "set": "Claudio Marchisio (Winter Wildcards Hero)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Claudio Marchisio (Héros Winter Wildcards) : Défi 45 OVR 2",
+   "note": "sorti le 27 décembre ; 3 défis au score (330 000 au total) ; carte Héros 89, non éch. ; coût estimé ~158 000 crédits (futwiz) ; fin le 17 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Héros Winter Wildcards de Claudio Marchisio (89, non éch.)",
+   "rewardTradeable": true,
+   "set": "Claudio Marchisio (Héros Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 89,
+   "setRewardMin": 89,
+   "target": 110000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-marchisio-winter-wildcards-3",
+   "expires": "2027-01-17",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Claudio Marchisio (Winter Wildcards Hero): 45 OVR Challenge 3",
+     "note": "released 27 December; 3 score challenges (330 000 in total); Hero card rated 89, untradeable; estimated cost ~158 000 coins (futwiz); ends 17 January at 19:00",
+     "reward": "Large Gold Pack (tradeable); Full set: Claudio Marchisio Winter Wildcards Hero card (89, untradeable)",
+     "set": "Claudio Marchisio (Winter Wildcards Hero)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Claudio Marchisio (Héroe Winter Wildcards): Desafío 45 OVR 3",
+     "note": "publicado el 27 de diciembre; 3 desafíos por puntuación (330 000 en total); carta Héroe 89, intransferible; coste estimado ~158 000 monedas (futwiz); termina el 17 de enero a las 19:00",
+     "reward": "Sobre oro grande (transferible); Set completo: carta Héroe Winter Wildcards de Claudio Marchisio (89, intransferible)",
+     "set": "Claudio Marchisio (Héroe Winter Wildcards)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Claudio Marchisio (Winter Wildcards Hero): 45 OVR-uitdaging 3",
+     "note": "uitgekomen op 27 december; 3 score-uitdagingen (330 000 in totaal); Hero-kaart 89, niet verhandelbaar; geschatte kosten ~158 000 munten (futwiz); eindigt op 17 januari om 19:00",
+     "reward": "Groot goudpakket (verhandelbaar); Volledige set: Winter Wildcards Hero-kaart van Claudio Marchisio (89, niet verhandelbaar)",
+     "set": "Claudio Marchisio (Winter Wildcards Hero)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Claudio Marchisio (Héros Winter Wildcards) : Défi 45 OVR 3",
+   "note": "sorti le 27 décembre ; 3 défis au score (330 000 au total) ; carte Héros 89, non éch. ; coût estimé ~158 000 crédits (futwiz) ; fin le 17 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Grand pack Or (échangeable) ; Set complet : carte Héros Winter Wildcards de Claudio Marchisio (89, non éch.)",
+   "rewardTradeable": true,
+   "set": "Claudio Marchisio (Héros Winter Wildcards)",
+   "setRewardCount": 1,
+   "setRewardMax": 89,
+   "setRewardMin": 89,
+   "target": 110000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Défis",
+   "cid": "fc27-ww-challenge-4",
+   "conds": [
+    {
+     "field": "league",
+     "n": 3,
+     "op": "max",
+     "t": "same"
+    },
+    {
+     "field": "club",
+     "n": 2,
+     "op": "max",
+     "t": "same"
+    },
+    {
+     "field": "nation",
+     "n": 5,
+     "op": "min",
+     "t": "same"
+    },
+    {
+     "n": 4,
+     "op": "min",
+     "q": 1,
+     "t": "qcount"
+    },
+    {
+     "n": 0,
+     "op": "min",
+     "t": "quality"
+    },
+    {
+     "n": 22,
+     "t": "chem"
+    }
+   ],
+   "expires": "2026-12-30",
+   "formation": "4-3-2-1",
+   "i18n": {
+    "en": {
+     "category": "Challenges",
+     "name": "Winter Wildcards Challenge 4",
+     "note": "released 27 December, not repeatable; requirements and 4-3-2-1 formation with 11 players per futwiz; the Bronze requirement shown is ambiguous (read as min. Bronze quality); ends 30 December at 19:00",
+     "reward": "Small Mixed Players Pack (tradeable)"
+    },
+    "es": {
+     "category": "Desafíos",
+     "name": "Desafío Winter Wildcards 4",
+     "note": "publicado el 27 de diciembre, no repetible; requisitos y formación 4-3-2-1 con 11 jugadores según futwiz; el requisito Bronce mostrado es ambiguo (leído como calidad mín. Bronce); termina el 30 de diciembre a las 19:00",
+     "reward": "Sobre mixto pequeño de jugadores (transferible)"
+    },
+    "nl": {
+     "category": "Uitdagingen",
+     "name": "Winter Wildcards-uitdaging 4",
+     "note": "uitgekomen op 27 december, niet herhaalbaar; eisen en formatie 4-3-2-1 met 11 spelers volgens futwiz; de getoonde Brons-eis is onduidelijk (gelezen als min. Brons-kwaliteit); eindigt op 30 december om 19:00",
+     "reward": "Klein gemengd spelerspakket (verhandelbaar)"
+    }
+   },
+   "name": "Défi Winter Wildcards 4",
+   "note": "sorti le 27 décembre, non répétable ; conditions et formation 4-3-2-1 à 11 joueurs d'après futwiz ; la condition Bronze affichée est ambiguë (lue comme qualité min. Bronze) ; fin le 30 décembre à 19:00",
+   "permanent": false,
+   "players": 11,
+   "repeat": 1,
+   "reward": "Petit pack de joueurs mixte (éch.)",
+   "rewardTradeable": true,
+   "type": "classic",
+   "verify": true
   }
  ],
- "updatedAt": "2026-12-26T19:33:18+01:00"
+ "updatedAt": "2026-12-27T19:45:00+01:00"
 }
