@@ -1,16 +1,16 @@
 {
  "i18n": {
   "en": {
-   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected by 1 January (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; rating, type and date of each unknown). December POTM expected in January, winners unknown. TOTY expected around 15 January."
+   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected by 1 January (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; type, date and exact rating of each unconfirmed). December POTM expected in January, winners unknown. TOTY expected around 15 January."
   },
   "es": {
-   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas antes del 1 de enero (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; valoración, tipo y fecha de cada una desconocidos). POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas antes del 1 de enero (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; tipo, fecha y valoración exacta de cada una sin confirmar). POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
   },
   "nl": {
-   "note": "Aangekondigd maar te vaag: Winter Wildcards SBC-/doelstellingskaarten van week 2 nog verwacht vóór 1 januari (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; rating, type en datum van elk onbekend). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+   "note": "Aangekondigd maar te vaag: SBC-/doelstellingskaarten Winter Wildcards van week 2 nog verwacht tegen 1 januari (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; type, datum en exacte rating van elk niet bevestigd). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
   }
  },
- "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues d'ici le 1er janvier (James Rodríguez, Jobe Bellingham, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López ; notes, type et date de chacun inconnus). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+ "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues d'ici le 1er janvier (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López ; type, date et note exacte de chacun non confirmés). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
  "sbcs": [
   {
    "category": "Permanents",
@@ -447,46 +447,6 @@
    "repeatable": true,
    "reward": "2 packs joueurs Argent (non éch.)",
    "type": "classic"
-  },
-  {
-   "category": "Joueurs",
-   "cid": "fc27-potm-ligaf-oct",
-   "communityVerdict": "selon",
-   "expires": "2026-12-28",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Liga F POTM (October)",
-     "note": "estimated cost ~15 000 coins; ends 28 December at 18:00",
-     "reward": "Ainhoa Marín Liga F POTM (85, untradeable)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "JDM Liga F (octubre)",
-     "note": "coste estimado ~15 000 monedas; termina el 28 de diciembre a las 18:00",
-     "reward": "Ainhoa Marín JDM Liga F (85, intransferible)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Liga F POTM (oktober)",
-     "note": "geschatte kosten ~15 000 munten; eindigt op 28 december om 18:00",
-     "reward": "Ainhoa Marín Liga F POTM (85, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "POTM Liga F (octobre)",
-   "note": "coût estimé ~15 000 crédits ; fin le 28 décembre à 18:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Ainhoa Marín POTM Liga F (85, non éch.)",
-   "rewardCount": 1,
-   "rewardMax": 85,
-   "rewardMin": 85,
-   "target": 14000,
-   "type": "score",
-   "verify": false
   },
   {
    "category": "Joueurs",
@@ -1713,47 +1673,6 @@
   },
   {
    "category": "Joueurs",
-   "cid": "fc27-quenda-winter-wildcards",
-   "communityVerdict": "oui",
-   "expires": "2026-12-27",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Geovany Quenda (Winter Wildcards)",
-     "note": "released 20 December, not repeatable; score 40 000 (futmind, fodder.gg, fut.gg); estimated cost ~33 000 to 40 000 coins; ends 27 December at 19:00",
-     "reward": "Geovany Quenda Winter Wildcards card (87, LW, Chelsea, untradeable)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "Geovany Quenda (Winter Wildcards)",
-     "note": "publicado el 20 de diciembre, no repetible; puntuación 40 000 (futmind, fodder.gg, fut.gg); coste estimado ~33 000 a 40 000 monedas; termina el 27 de diciembre a las 19:00",
-     "reward": "Carta Winter Wildcards de Geovany Quenda (87, EI, Chelsea, intransferible)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Geovany Quenda (Winter Wildcards)",
-     "note": "uitgekomen op 20 december, niet herhaalbaar; score 40 000 (futmind, fodder.gg, fut.gg); geschatte kosten ~33 000 tot 40 000 munten; eindigt op 27 december om 19:00",
-     "reward": "Winter Wildcards-kaart van Geovany Quenda (87, LV, Chelsea, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Geovany Quenda (Winter Wildcards)",
-   "note": "sorti le 20 décembre, non répétable ; score 40 000 (futmind, fodder.gg, fut.gg) ; coût estimé ~33 000 à 40 000 crédits ; fin le 27 décembre à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Carte Winter Wildcards de Geovany Quenda (87, AG, Chelsea, non éch.)",
-   "rewardCount": 1,
-   "rewardMax": 87,
-   "rewardMin": 87,
-   "rewardTradeable": false,
-   "target": 40000,
-   "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Joueurs",
    "cid": "fc27-hamsik-winter-wildcards",
    "communityVerdict": "selon",
    "expires": "2027-01-03",
@@ -2013,93 +1932,6 @@
    "target": 120000,
    "type": "score",
    "verify": true
-  },
-  {
-   "category": "Joueurs",
-   "cid": "fc27-modric-winter-wildcards",
-   "communityVerdict": "selon",
-   "expires": "2026-12-28",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Luka Modrić (Winter Wildcards)",
-     "note": "released 21 December, not repeatable; score 75 000 (futmind, futwiz, fut.gg); estimated cost ~47 000 to 61 000 coins; ends 28 December at 19:00",
-     "reward": "Luka Modrić Winter Wildcards card (89, CM, Milano FC, untradeable)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "Luka Modrić (Winter Wildcards)",
-     "note": "publicado el 21 de diciembre, no repetible; puntuación 75 000 (futmind, futwiz, fut.gg); coste estimado ~47 000 a 61 000 monedas; termina el 28 de diciembre a las 19:00",
-     "reward": "Carta Winter Wildcards de Luka Modrić (89, MC, Milano FC, intransferible)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Luka Modrić (Winter Wildcards)",
-     "note": "uitgekomen op 21 december, niet herhaalbaar; score 75 000 (futmind, futwiz, fut.gg); geschatte kosten ~47 000 tot 61 000 munten; eindigt op 28 december om 19:00",
-     "reward": "Winter Wildcards-kaart van Luka Modrić (89, CM, Milano FC, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Luka Modrić (Winter Wildcards)",
-   "note": "sorti le 21 décembre, non répétable ; score 75 000 (futmind, futwiz, fut.gg) ; coût estimé ~47 000 à 61 000 crédits ; fin le 28 décembre à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Carte Winter Wildcards de Luka Modrić (89, MC, Milano FC, non éch.)",
-   "rewardCount": 1,
-   "rewardMax": 89,
-   "rewardMin": 89,
-   "rewardTradeable": false,
-   "target": 75000,
-   "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Mises à niveau",
-   "cid": "fc27-3x-80-upgrade",
-   "communityVerdict": "selon",
-   "conds": [
-    {
-     "n": 2,
-     "op": "min",
-     "t": "quality"
-    }
-   ],
-   "expires": "2026-12-28",
-   "formation": "3-5-2",
-   "i18n": {
-    "en": {
-     "category": "Upgrades",
-     "name": "3x 80+ Upgrade",
-     "note": "new edition released 21 December; repeatable without limit; 5 Gold players, 3-5-2 formation (futwiz); estimated cost ~3 300 coins; ends 28 December at 19:00",
-     "reward": "Pack of 3 Gold 80+ players (untradeable)"
-    },
-    "es": {
-     "category": "Mejoras",
-     "name": "Mejora 3x 80+",
-     "note": "nueva edición publicada el 21 de diciembre; repetible sin límite; 5 jugadores oro, formación 3-5-2 (futwiz); coste estimado ~3 300 monedas; termina el 28 de diciembre a las 19:00",
-     "reward": "Sobre de 3 jugadores oro 80+ (intransferible)"
-    },
-    "nl": {
-     "category": "Upgrades",
-     "name": "3x 80+ Upgrade",
-     "note": "nieuwe editie uitgekomen op 21 december; onbeperkt herhaalbaar; 5 gouden spelers, formatie 3-5-2 (futwiz); geschatte kosten ~3 300 munten; eindigt op 28 december om 19:00",
-     "reward": "Pakket met 3 gouden spelers 80+ (niet verhandelbaar)"
-    }
-   },
-   "name": "Amélioration 3x 80+",
-   "note": "nouvelle édition sortie le 21 décembre ; refaisable sans limite ; 5 joueurs Or, formation 3-5-2 (futwiz) ; coût estimé ~3 300 crédits ; fin le 28 décembre à 19:00",
-   "permanent": false,
-   "players": 5,
-   "repeat": 1,
-   "repeatable": true,
-   "reward": "Pack 3 joueurs Or 80+ (non éch.)",
-   "rewardCount": 3,
-   "rewardMin": 80,
-   "rewardTradeable": false,
-   "type": "classic",
-   "verify": false
   },
   {
    "category": "Fondamentaux",
@@ -2783,76 +2615,6 @@
    "rewardTradeable": false,
    "target": 7500,
    "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Défis",
-   "cid": "fc27-ww-challenge-3",
-   "conds": [
-    {
-     "field": "league",
-     "n": 3,
-     "op": "min",
-     "t": "same"
-    },
-    {
-     "field": "nation",
-     "n": 4,
-     "op": "min",
-     "t": "same"
-    },
-    {
-     "field": "club",
-     "n": 3,
-     "op": "max",
-     "t": "same"
-    },
-    {
-     "n": 10,
-     "op": "min",
-     "q": 1,
-     "t": "qcount"
-    },
-    {
-     "n": 0,
-     "op": "min",
-     "t": "quality"
-    },
-    {
-     "n": 24,
-     "t": "chem"
-    }
-   ],
-   "expires": "2026-12-27",
-   "formation": "5-3-2",
-   "i18n": {
-    "en": {
-     "category": "Challenges",
-     "name": "Winter Wildcards Challenge 3",
-     "note": "released 24 December, not repeatable; requirements per futwiz and fodder.gg; 5-3-2 formation and 11 players (futwiz); estimated cost ~3 000 coins; ends 27 December at 19:00",
-     "reward": "Mixed Players Pack (untradeable)"
-    },
-    "es": {
-     "category": "Desafíos",
-     "name": "Desafío Winter Wildcards 3",
-     "note": "publicado el 24 de diciembre, no repetible; requisitos según futwiz y fodder.gg; formación 5-3-2 y 11 jugadores (futwiz); coste estimado ~3 000 monedas; termina el 27 de diciembre a las 19:00",
-     "reward": "Sobre mixto de jugadores (intransferible)"
-    },
-    "nl": {
-     "category": "Uitdagingen",
-     "name": "Winter Wildcards-uitdaging 3",
-     "note": "uitgekomen op 24 december, niet herhaalbaar; eisen volgens futwiz en fodder.gg; formatie 5-3-2 en 11 spelers (futwiz); geschatte kosten ~3 000 munten; eindigt op 27 december om 19:00",
-     "reward": "Gemengd spelerspakket (niet verhandelbaar)"
-    }
-   },
-   "name": "Défi Winter Wildcards 3",
-   "note": "sorti le 24 décembre, non répétable ; conditions d'après futwiz et fodder.gg ; formation 5-3-2 et 11 joueurs (futwiz) ; coût estimé ~3 000 crédits ; fin le 27 décembre à 19:00",
-   "permanent": false,
-   "players": 11,
-   "repeat": 1,
-   "reward": "Pack de joueurs mixte (non éch.)",
-   "rewardTradeable": false,
-   "type": "classic",
    "verify": false
   },
   {
@@ -3982,7 +3744,92 @@
    "rewardTradeable": true,
    "type": "classic",
    "verify": true
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-jobe-bellingham-winter-wildcards",
+   "expires": "2027-01-04",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Jobe Bellingham (Winter Wildcards)",
+     "note": "released 28 December, not repeatable; score 50 000 (futwiz, futmind, fodder.gg); estimated cost ~23 000 to 44 000 coins; ends 4 January at 19:00",
+     "reward": "Jobe Bellingham Winter Wildcards card (88, CM, Borussia Dortmund, untradeable)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Jobe Bellingham (Winter Wildcards)",
+     "note": "publicado el 28 de diciembre, no repetible; puntuación 50 000 (futwiz, futmind, fodder.gg); coste estimado ~23 000 a 44 000 monedas; termina el 4 de enero a las 19:00",
+     "reward": "Carta Winter Wildcards de Jobe Bellingham (88, MC, Borussia Dortmund, intransferible)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Jobe Bellingham (Winter Wildcards)",
+     "note": "uitgekomen op 28 december, niet herhaalbaar; score 50 000 (futwiz, futmind, fodder.gg); geschatte kosten ~23 000 tot 44 000 munten; eindigt op 4 januari om 19:00",
+     "reward": "Winter Wildcards-kaart van Jobe Bellingham (88, CM, Borussia Dortmund, niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Jobe Bellingham (Winter Wildcards)",
+   "note": "sorti le 28 décembre, non répétable ; score 50 000 (futwiz, futmind, fodder.gg) ; coût estimé ~23 000 à 44 000 crédits ; fin le 4 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Carte Winter Wildcards de Jobe Bellingham (88, MC, Borussia Dortmund, non éch.)",
+   "rewardCount": 1,
+   "rewardMax": 88,
+   "rewardMin": 88,
+   "rewardTradeable": false,
+   "target": 50000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Mises à niveau",
+   "cid": "fc27-1of4-80-gold-pick",
+   "conds": [
+    {
+     "n": 2,
+     "op": "min",
+     "t": "quality"
+    }
+   ],
+   "expires": "2027-01-04",
+   "formation": "4-3-3",
+   "i18n": {
+    "en": {
+     "category": "Upgrades",
+     "name": "1 of 4 80+ Gold Player Pick",
+     "note": "released 28 December; repeatable without limit; 5 players, min. Gold, 4-3-3 formation (futwiz); ends 4 January at 19:00",
+     "reward": "Pick 1 of 4 Gold 80+ players (untradeable)"
+    },
+    "es": {
+     "category": "Mejoras",
+     "name": "Elección de jugador oro 80+ (1 de 4)",
+     "note": "publicado el 28 de diciembre; repetible sin límite; 5 jugadores, mín. oro, formación 4-3-3 (futwiz); termina el 4 de enero a las 19:00",
+     "reward": "Elige 1 de 4 jugadores oro 80+ (intransferible)"
+    },
+    "nl": {
+     "category": "Upgrades",
+     "name": "1 uit 4 80+ gouden spelerskeuze",
+     "note": "uitgekomen op 28 december; onbeperkt herhaalbaar; 5 spelers, min. goud, formatie 4-3-3 (futwiz); eindigt op 4 januari om 19:00",
+     "reward": "Kies 1 uit 4 gouden spelers 80+ (niet verhandelbaar)"
+    }
+   },
+   "name": "Choix de joueur Or 80+ (1 parmi 4)",
+   "note": "sorti le 28 décembre ; refaisable sans limite ; 5 joueurs Or minimum, formation 4-3-3 (futwiz) ; fin le 4 janvier à 19:00",
+   "permanent": false,
+   "players": 5,
+   "repeat": 1,
+   "repeatable": true,
+   "reward": "Choix d'1 joueur Or 80+ parmi 4 (non éch.)",
+   "rewardCount": 1,
+   "rewardMin": 80,
+   "rewardTradeable": false,
+   "type": "classic",
+   "verify": false
   }
  ],
- "updatedAt": "2026-12-27T19:45:00+01:00"
+ "updatedAt": "2026-12-28T19:50:00+01:00"
 }
