@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-27T19:30:38Z",
+ "updatedAt": "2026-12-28T19:22:44Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -60,7 +60,8 @@
   "Winter Wildcards équipe 1",
   "ICÔNES Debut International (versions Champion)",
   "Winter Wildcards équipe 2 (complément, sans Eusébio 93)",
-  "Winter Wildcards ICÔNES équipe 2 et mini-sortie (Eusébio 93, Koeman 90 ; sans Marcelo, Kempes, Völler, Futre, Farías)"
+  "Winter Wildcards ICÔNES équipe 2 et mini-sortie (Eusébio 93, Koeman 90 ; sans Marcelo, Kempes, Völler, Futre, Farías)",
+  "Winter Wildcards ICÔNES et Héros équipe 2 (complément : Marcelo, Kempes, Völler, Futre)"
  ],
  "cards": [
   {
@@ -17250,6 +17251,88 @@
    "sm": 3,
    "promo": "Winter Wildcards",
    "added": "2026-12-27"
+  },
+  {
+   "name": "Jobe Bellingham",
+   "ovr": 88,
+   "kind": "special",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Bundesliga",
+   "club": "Borussia Dortmund",
+   "stats": [
+    81,
+    82,
+    84,
+    87,
+    86,
+    88
+   ],
+   "wf": 5,
+   "sm": 3,
+   "promo": "Winter Wildcards",
+   "added": "2026-12-28"
+  },
+  {
+   "name": "Marcelo",
+   "ovr": 90,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-28"
+  },
+  {
+   "name": "Mario Alberto Kempes",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-28"
+  },
+  {
+   "name": "Rudi Völler",
+   "ovr": 90,
+   "kind": "hero",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "Serie A",
+   "club": "HÉROS",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-28"
+  },
+  {
+   "name": "Paulo Futre",
+   "ovr": 90,
+   "kind": "hero",
+   "rare": true,
+   "pos": "LW",
+   "alt": [],
+   "nation": "Portugal",
+   "iso": "pt",
+   "league": "LaLiga",
+   "club": "HÉROS",
+   "promo": "Winter Wildcards",
+   "added": "2026-12-28"
   }
  ]
 }
