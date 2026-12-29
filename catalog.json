@@ -1,16 +1,16 @@
 {
  "i18n": {
   "en": {
-   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected by 1 January (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; type, date and exact rating of each unconfirmed). December POTM expected in January, winners unknown. TOTY expected around 15 January."
+   "note": "Announced but too vague: week 2 Winter Wildcards SBC/objective cards still expected by 1 January (James Rodríguez, Víctor Muñoz, Chilwell, Halliday, Freese, Noel López; type, date and exact rating of each unconfirmed). Running Riot confirmed for 1 January: leaked SBC/objective cards (Fermín 88, Le Moguédec 88, Ngoy 86…) with no date or requirements. December POTM expected in January, winners unknown. TOTY expected around 15 January."
   },
   "es": {
-   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas antes del 1 de enero (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; tipo, fecha y valoración exacta de cada una sin confirmar). POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+   "note": "Anunciados pero demasiado vagos: cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas antes del 1 de enero (James Rodríguez, Víctor Muñoz, Chilwell, Halliday, Freese, Noel López; tipo, fecha y valoración exacta de cada una sin confirmar). Running Riot confirmado para el 1 de enero: cartas SBC/objetivos filtradas (Fermín 88, Le Moguédec 88, Ngoy 86…) sin fecha ni requisitos. POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
   },
   "nl": {
-   "note": "Aangekondigd maar te vaag: SBC-/doelstellingskaarten Winter Wildcards van week 2 nog verwacht tegen 1 januari (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López; type, datum en exacte rating van elk niet bevestigd). POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+   "note": "Aangekondigd maar te vaag: SBC-/doelstellingskaarten Winter Wildcards van week 2 nog verwacht tegen 1 januari (James Rodríguez, Víctor Muñoz, Chilwell, Halliday, Freese, Noel López; type, datum en exacte rating van elk niet bevestigd). Running Riot bevestigd voor 1 januari: gelekte SBC-/doelstellingskaarten (Fermín 88, Le Moguédec 88, Ngoy 86…) zonder datum of voorwaarden. POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
   }
  },
- "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues d'ici le 1er janvier (James Rodríguez, Víctor Muñoz, Barry, Chilwell, Halliday, Freese, Noel López ; type, date et note exacte de chacun non confirmés). POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+ "note": "Annoncés mais trop vagues : cartes DCE/objectifs Winter Wildcards de la semaine 2 encore attendues d'ici le 1er janvier (James Rodríguez, Víctor Muñoz, Chilwell, Halliday, Freese, Noel López ; type, date et note exacte de chacun non confirmés). Running Riot confirmé pour le 1er janvier : cartes DCE/objectifs fuitées (Fermín 88, Le Moguédec 88, Ngoy 86…) sans date ni conditions. POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
  "sbcs": [
   {
    "category": "Permanents",
@@ -3829,7 +3829,123 @@
    "rewardTradeable": false,
    "type": "classic",
    "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-barry-winter-wildcards",
+   "expires": "2027-01-05",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Thierno Barry (Winter Wildcards)",
+     "note": "released 29 December, not repeatable; score 25 000 (futmind, fodder.gg); estimated cost ~22 000 coins; ends 5 January at 19:00",
+     "reward": "Winter Wildcards card of Thierno Barry (87, ST, Everton, untradeable)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Thierno Barry (Winter Wildcards)",
+     "note": "publicado el 29 de diciembre, no repetible; puntuación 25 000 (futmind, fodder.gg); coste estimado ~22 000 monedas; termina el 5 de enero a las 19:00",
+     "reward": "Carta Winter Wildcards de Thierno Barry (87, DC, Everton, intransferible)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Thierno Barry (Winter Wildcards)",
+     "note": "uitgekomen op 29 december, niet herhaalbaar; score 25 000 (futmind, fodder.gg); geschatte kosten ~22 000 munten; eindigt op 5 januari om 19:00",
+     "reward": "Winter Wildcards-kaart van Thierno Barry (87, SP, Everton, niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Thierno Barry (Winter Wildcards)",
+   "note": "sorti le 29 décembre, non répétable ; score 25 000 (futmind, fodder.gg) ; coût estimé ~22 000 crédits ; fin le 5 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Carte Winter Wildcards de Thierno Barry (87, BU, Everton, non éch.)",
+   "rewardCount": 1,
+   "rewardMax": 87,
+   "rewardMin": 87,
+   "rewardTradeable": false,
+   "target": 25000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Mises à niveau",
+   "cid": "fc27-3of10-80-gold-pick",
+   "expires": "2027-01-05",
+   "i18n": {
+    "en": {
+     "category": "Upgrades",
+     "name": "3 of 10 80+ Gold Player Pick",
+     "note": "released 29 December; repeatable with refresh (exact number per day unconfirmed); score 5 000 (futmind); ends 5 January at 19:00",
+     "reward": "Pick 3 of 10 Gold 80+ players (untradeable)"
+    },
+    "es": {
+     "category": "Mejoras",
+     "name": "Elección de jugadores oro 80+ (3 de 10)",
+     "note": "publicado el 29 de diciembre; repetible con renovación (número exacto por día sin confirmar); puntuación 5 000 (futmind); termina el 5 de enero a las 19:00",
+     "reward": "Elige 3 de 10 jugadores oro 80+ (intransferible)"
+    },
+    "nl": {
+     "category": "Upgrades",
+     "name": "3 uit 10 80+ gouden spelerskeuze",
+     "note": "uitgekomen op 29 december; herhaalbaar met verversing (exact aantal per dag niet bevestigd); score 5 000 (futmind); eindigt op 5 januari om 19:00",
+     "reward": "Kies 3 uit 10 gouden spelers 80+ (niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Choix de joueurs Or 80+ (3 parmi 10)",
+   "note": "sorti le 29 décembre ; refaisable avec rafraîchissement (nombre exact par jour non confirmé) ; score 5 000 (futmind) ; fin le 5 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Choix de 3 joueurs Or 80+ parmi 10 (non éch.)",
+   "rewardCount": 3,
+   "rewardMin": 80,
+   "rewardTradeable": false,
+   "target": 5000,
+   "type": "score",
+   "verify": true
+  },
+  {
+   "category": "Mises à niveau",
+   "cid": "fc27-rttk-star-performer-upgrade",
+   "expires": "2027-01-05",
+   "i18n": {
+    "en": {
+     "category": "Upgrades",
+     "name": "UEFA RTTK & Star Performer Upgrade",
+     "note": "released 29 December; repeatable with refresh (frequency unconfirmed); score 40 000 (futmind); 90 possible cards; ends 5 January at 19:00",
+     "reward": "1 UEFA RTTK or Star Performer player (untradeable)"
+    },
+    "es": {
+     "category": "Mejoras",
+     "name": "Mejora UEFA RTTK & Star Performer",
+     "note": "publicado el 29 de diciembre; repetible con renovación (frecuencia sin confirmar); puntuación 40 000 (futmind); 90 cartas posibles; termina el 5 de enero a las 19:00",
+     "reward": "1 jugador UEFA RTTK o Star Performer (intransferible)"
+    },
+    "nl": {
+     "category": "Upgrades",
+     "name": "UEFA RTTK & Star Performer-upgrade",
+     "note": "uitgekomen op 29 december; herhaalbaar met verversing (frequentie niet bevestigd); score 40 000 (futmind); 90 mogelijke kaarten; eindigt op 5 januari om 19:00",
+     "reward": "1 UEFA RTTK- of Star Performer-speler (niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Amélioration UEFA RTTK & Star Performer",
+   "note": "sorti le 29 décembre ; refaisable avec rafraîchissement (fréquence non confirmée) ; score 40 000 (futmind) ; 90 cartes possibles ; fin le 5 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "1 joueur UEFA RTTK ou Star Performer (non éch.)",
+   "rewardTradeable": false,
+   "target": 40000,
+   "type": "score",
+   "verify": true
   }
  ],
- "updatedAt": "2026-12-28T19:50:00+01:00"
+ "updatedAt": "2026-12-29T19:50:00+01:00"
 }
