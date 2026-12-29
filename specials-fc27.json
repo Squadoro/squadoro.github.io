@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-28T19:22:44Z",
+ "updatedAt": "2026-12-29T19:28:30Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -61,7 +61,8 @@
   "ICÔNES Debut International (versions Champion)",
   "Winter Wildcards équipe 2 (complément, sans Eusébio 93)",
   "Winter Wildcards ICÔNES équipe 2 et mini-sortie (Eusébio 93, Koeman 90 ; sans Marcelo, Kempes, Völler, Futre, Farías)",
-  "Winter Wildcards ICÔNES et Héros équipe 2 (complément : Marcelo, Kempes, Völler, Futre)"
+  "Winter Wildcards ICÔNES et Héros équipe 2 (complément : Marcelo, Kempes, Völler, Futre)",
+  "Star Performer (8 décembre, Fellipe Jack)"
  ],
  "cards": [
   {
@@ -17333,6 +17334,44 @@
    "club": "HÉROS",
    "promo": "Winter Wildcards",
    "added": "2026-12-28"
+  },
+  {
+   "name": "Thierno Barry",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Premier League",
+   "club": "Everton",
+   "wf": 5,
+   "sm": 3,
+   "playstyles": [
+    "Power Shot+",
+    "Finesse Shot",
+    "Chip Shot",
+    "Low Driven Shot",
+    "First Touch",
+    "Enforcer"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-29"
+  },
+  {
+   "name": "Fellipe Jack",
+   "ovr": 86,
+   "kind": "special",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie B",
+   "club": "Cremonese",
+   "promo": "Star Performer",
+   "added": "2026-12-29"
   }
  ]
 }
