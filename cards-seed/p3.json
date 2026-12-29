@@ -1677,244 +1677,6 @@
    "added": "2026-11-14"
   },
   {
-   "name": "Nicolas Jackson",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Sénégal",
-   "iso": "sn",
-   "league": "Premier League",
-   "club": "Aston Villa",
-   "stats": [
-    84,
-    85,
-    75,
-    85,
-    46,
-    82
-   ],
-   "wf": 3,
-   "sm": 4,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Niclas Füllkrug",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Allemagne",
-   "iso": "de",
-   "league": "Bundesliga",
-   "club": "SV Werder Bremen",
-   "stats": [
-    74,
-    90,
-    79,
-    86,
-    60,
-    89
-   ],
-   "wf": 4,
-   "sm": 3,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Giacomo Calò",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "CDM",
-   "alt": [
-    "CM"
-   ],
-   "nation": "Italie",
-   "iso": "it",
-   "league": "Serie A",
-   "club": "Frosinone",
-   "stats": [
-    80,
-    67,
-    82,
-    86,
-    82,
-    88
-   ],
-   "wf": 3,
-   "sm": 3,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Ethan Nwaneri",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "CAM",
-   "alt": [
-    "RM",
-    "RW"
-   ],
-   "nation": "Angleterre",
-   "iso": "gb-eng",
-   "league": "Bundesliga",
-   "club": "Borussia Dortmund",
-   "stats": [
-    86,
-    82,
-    85,
-    86,
-    56,
-    70
-   ],
-   "wf": 4,
-   "sm": 4,
-   "promo": "Road to the Knockouts",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Alessandro Florenzi",
-   "ovr": 87,
-   "kind": "special",
-   "rare": true,
-   "pos": "RB",
-   "alt": [
-    "LB",
-    "CDM",
-    "RM",
-    "CM",
-    "LM"
-   ],
-   "nation": "Italie",
-   "iso": "it",
-   "league": "Serie A",
-   "club": "HALL OF FUT",
-   "stats": [
-    90,
-    83,
-    83,
-    85,
-    84,
-    80
-   ],
-   "wf": 4,
-   "sm": 3,
-   "promo": "Hall of FUT Unleashed",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Michael Olise",
-   "ovr": 91,
-   "kind": "special",
-   "rare": true,
-   "pos": "RW",
-   "alt": [
-    "RM",
-    "CAM"
-   ],
-   "nation": "France",
-   "iso": "fr",
-   "league": "Bundesliga",
-   "club": "FC Bayern München",
-   "stats": [
-    84,
-    83,
-    90,
-    92,
-    48,
-    70
-   ],
-   "wf": 3,
-   "sm": 5,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Raphinha",
-   "ovr": 89,
-   "kind": "special",
-   "rare": true,
-   "pos": "ST",
-   "alt": [
-    "RM",
-    "LM",
-    "CAM",
-    "RW",
-    "LW"
-   ],
-   "nation": "Brésil",
-   "iso": "br",
-   "league": "LaLiga",
-   "club": "FC Barcelona",
-   "stats": [
-    92,
-    87,
-    86,
-    88,
-    55,
-    77
-   ],
-   "wf": 4,
-   "sm": 4,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Donyell Malen",
-   "ovr": 85,
-   "kind": "special",
-   "rare": true,
-   "pos": "ST",
-   "alt": [],
-   "nation": "Pays-Bas",
-   "iso": "nl",
-   "league": "Serie A",
-   "club": "AS Roma",
-   "stats": [
-    87,
-    85,
-    75,
-    86,
-    39,
-    70
-   ],
-   "wf": 4,
-   "sm": 4,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
-   "name": "Pascal Groß",
-   "ovr": 84,
-   "kind": "special",
-   "rare": true,
-   "pos": "CDM",
-   "alt": [
-    "CM"
-   ],
-   "nation": "Allemagne",
-   "iso": "de",
-   "league": "Premier League",
-   "club": "Brighton",
-   "stats": [
-    76,
-    79,
-    88,
-    83,
-    77,
-    79
-   ],
-   "wf": 4,
-   "sm": 3,
-   "promo": "POTM",
-   "added": "2026-11-13"
-  },
-  {
    "name": "Melchie Dumornay",
    "ovr": 90,
    "kind": "special",
@@ -2443,6 +2205,30 @@
    "sm": 3,
    "promo": "Winter Wildcards",
    "added": "2026-12-28"
+  },
+  {
+   "name": "Thierno Barry",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "Premier League",
+   "club": "Everton",
+   "wf": 5,
+   "sm": 3,
+   "playstyles": [
+    "Power Shot+",
+    "Finesse Shot",
+    "Chip Shot",
+    "Low Driven Shot",
+    "First Touch",
+    "Enforcer"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-29"
   }
  ]
 }
