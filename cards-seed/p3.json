@@ -1650,33 +1650,6 @@
    "added": "2026-11-15"
   },
   {
-   "name": "Leon Goretzka",
-   "ovr": 86,
-   "kind": "special",
-   "rare": true,
-   "pos": "CDM",
-   "alt": [
-    "CM",
-    "CAM"
-   ],
-   "nation": "Allemagne",
-   "iso": "de",
-   "league": "Premier League",
-   "club": "Aston Villa",
-   "stats": [
-    82,
-    82,
-    85,
-    84,
-    84,
-    86
-   ],
-   "wf": 4,
-   "sm": 3,
-   "promo": "FC Heritage",
-   "added": "2026-11-14"
-  },
-  {
    "name": "Melchie Dumornay",
    "ovr": 90,
    "kind": "special",
@@ -2229,6 +2202,321 @@
    ],
    "promo": "Winter Wildcards",
    "added": "2026-12-29"
+  },
+  {
+   "name": "Erling Haaland",
+   "ovr": 93,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Norvège",
+   "iso": "no",
+   "league": "Premier League",
+   "club": "Manchester City",
+   "stats": [
+    89,
+    94,
+    75,
+    83,
+    50,
+    91
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Cole Palmer",
+   "ovr": 86,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RM",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Chelsea",
+   "stats": [
+    85,
+    84,
+    86,
+    87,
+    52,
+    65
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Luis Guilherme",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "RW",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "Liga Portugal",
+   "club": "Sporting CP",
+   "stats": [
+    88,
+    79,
+    81,
+    89,
+    46,
+    72
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Matt Godden",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "EFL Championship",
+   "club": "Charlton Ath",
+   "stats": [
+    84,
+    86,
+    75,
+    85,
+    48,
+    82
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Jan Bednarek",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Pologne",
+   "iso": "pl",
+   "league": "Liga Portugal",
+   "club": "FC Porto",
+   "stats": [
+    78,
+    25,
+    68,
+    74,
+    87,
+    86
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Marcus Rashford",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Man Utd",
+   "stats": [
+    93,
+    86,
+    82,
+    84,
+    36,
+    72
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Jan Paul van Hecke",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "Premier League",
+   "club": "Spurs",
+   "stats": [
+    80,
+    51,
+    80,
+    78,
+    87,
+    85
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Jack Hinshelwood",
+   "ovr": 85,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "Premier League",
+   "club": "Brighton",
+   "stats": [
+    80,
+    79,
+    85,
+    85,
+    82,
+    80
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Daichi Kamada",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "Japon",
+   "iso": "jp",
+   "league": "Premier League",
+   "club": "Crystal Palace",
+   "stats": [
+    80,
+    79,
+    84,
+    85,
+    76,
+    76
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Noah Sadiki",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CM",
+   "alt": [],
+   "nation": "RD Congo",
+   "iso": "cd",
+   "league": "Premier League",
+   "club": "Sunderland",
+   "stats": [
+    83,
+    72,
+    78,
+    84,
+    80,
+    80
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Johan Manzambi",
+   "ovr": 83,
+   "kind": "totw",
+   "rare": true,
+   "pos": "LM",
+   "alt": [],
+   "nation": "Suisse",
+   "iso": "ch",
+   "league": "Premier League",
+   "club": "Aston Villa",
+   "stats": [
+    83,
+    80,
+    80,
+    86,
+    73,
+    74
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Aydan Hammond",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Australie",
+   "iso": "au",
+   "league": "A-League",
+   "club": "WS Wanderers",
+   "stats": [
+    90,
+    78,
+    78,
+    83,
+    44,
+    72
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Massiré Sylla",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Sénégal",
+   "iso": "sn",
+   "league": "Pro League",
+   "club": "R. Union St.-G.",
+   "stats": [
+    76,
+    61,
+    68,
+    77,
+    80,
+    86
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Kim Min Su",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Corée du Sud",
+   "iso": "kr",
+   "league": "Scottish Premiership",
+   "club": "Rangers",
+   "stats": [
+    88,
+    80,
+    78,
+    86,
+    37,
+    65
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "name": "Tommaso Rubino",
+   "ovr": 82,
+   "kind": "totw",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "Serie B",
+   "club": "Carrarese Calcio",
+   "stats": [
+    86,
+    79,
+    80,
+    86,
+    63,
+    68
+   ],
+   "added": "2026-12-30"
   }
  ]
 }
