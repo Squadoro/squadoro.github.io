@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-30T19:25:02Z",
+ "updatedAt": "2026-12-31T19:29:12Z",
  "note": "Cartes spéciales d'EA SPORTS FC 27 (TOTW, promos, ICÔNES, Héros…) relevées chaque soir par la tâche de publication de Squadoro à partir des annonces publiques.",
  "backfill": [
   "TOTW 1",
@@ -62,7 +62,8 @@
   "Winter Wildcards équipe 2 (complément, sans Eusébio 93)",
   "Winter Wildcards ICÔNES équipe 2 et mini-sortie (Eusébio 93, Koeman 90 ; sans Marcelo, Kempes, Völler, Futre, Farías)",
   "Winter Wildcards ICÔNES et Héros équipe 2 (complément : Marcelo, Kempes, Völler, Futre)",
-  "Star Performer (8 décembre, Fellipe Jack)"
+  "Star Performer (8 décembre, Fellipe Jack)",
+  "ICÔNES (base) 89"
  ],
  "cards": [
   {
@@ -17879,6 +17880,461 @@
    "sm": 4,
    "promo": "Winter Wildcards",
    "added": "2026-12-30"
+  },
+  {
+   "name": "James Rodríguez",
+   "ovr": 87,
+   "kind": "special",
+   "rare": true,
+   "pos": "CAM",
+   "alt": [],
+   "nation": "Colombie",
+   "iso": "co",
+   "league": "Liga Colombia",
+   "club": "Atlético Nacional",
+   "stats": [
+    87,
+    89,
+    92,
+    88,
+    55,
+    72
+   ],
+   "wf": 5,
+   "sm": 4,
+   "playstyles": [
+    "Pinged Pass+",
+    "Incisive Pass",
+    "Inventive",
+    "Low Driven Shot",
+    "Power Shot",
+    "Technical"
+   ],
+   "promo": "Winter Wildcards",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Alessandro Nesta",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Alan Shearer",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Emilio Butragueño",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Carles Puyol",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "RB"
+   ],
+   "nation": "Espagne",
+   "iso": "es",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Fabio Cannavaro",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Didier Drogba",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Côte d'Ivoire",
+   "iso": "ci",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Eric Cantona",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Frank Lampard",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Francesco Totti",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Italie",
+   "iso": "it",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Rio Ferdinand",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Gabriel Batistuta",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Gary Lineker",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Hugo Sánchez",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Mexique",
+   "iso": "mx",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Hristo Stoichkov",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "RW",
+    "LW"
+   ],
+   "nation": "Bulgarie",
+   "iso": "bg",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Javier Zanetti",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "LB",
+    "CM"
+   ],
+   "nation": "Argentine",
+   "iso": "ar",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Jairzinho",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "RW",
+   "alt": [
+    "RM",
+    "ST"
+   ],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Jean-Pierre Papin",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Kelly Smith",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Lilian Thuram",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "CB"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Marcel Desailly",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CB",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "France",
+   "iso": "fr",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Marcelo",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "LB",
+   "alt": [],
+   "nation": "Brésil",
+   "iso": "br",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Ruud van Nistelrooy",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Pays-Bas",
+   "iso": "nl",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Philipp Lahm",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "RB",
+   "alt": [
+    "LB",
+    "CDM"
+   ],
+   "nation": "Allemagne",
+   "iso": "de",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Pavel Nedvěd",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "LM",
+   "alt": [
+    "CAM",
+    "LW"
+   ],
+   "nation": "Tchéquie",
+   "iso": "cz",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Peter Schmeichel",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "GK",
+   "alt": [],
+   "nation": "Danemark",
+   "iso": "dk",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Paul Scholes",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CAM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Roy Keane",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Irlande",
+   "iso": "ie",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Samuel Eto'o",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [],
+   "nation": "Cameroun",
+   "iso": "cm",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Steven Gerrard",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "CM",
+   "alt": [
+    "CDM"
+   ],
+   "nation": "Angleterre",
+   "iso": "gb-eng",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Andriy Shevchenko",
+   "ovr": 89,
+   "kind": "icon",
+   "rare": true,
+   "pos": "ST",
+   "alt": [
+    "RW"
+   ],
+   "nation": "Ukraine",
+   "iso": "ua",
+   "league": "ICÔNES",
+   "club": "ICÔNES",
+   "added": "2026-12-31"
   }
  ]
 }
