@@ -1,16 +1,16 @@
 {
  "i18n": {
   "en": {
-   "note": "Announced but too vague: last week 2 Winter Wildcards SBC/objective cards still expected by 1 January (Chilwell, Halliday, Freese, Noel López; type, date and requirements unconfirmed). Running Riot from 1 January: 10 leaked SBC/objective cards (Fermín López 88, Le Moguédec 88, Evanilson 88, Toney 87, Trossard 87, Ngoy 86…) expected before 8 January, with no requirements or SBC/objective split. December POTM expected in January, winners unknown. TOTY expected around 15 January."
+   "note": "Announced but too vague: 8 more leaked Running Riot SBC/objective cards (Trossard 87 reported as an SBC, Le Moguédec 88, Evanilson 88, Toney 87, Isina Corte 87, Ngoy 86, Sano 86, Trafford 86) expected by 8 January, with no requirements or SBC/objective split. December POTM expected in January, winners unknown. TOTY expected around 15 January."
   },
   "es": {
-   "note": "Anunciados pero demasiado vagos: últimas cartas SBC/objetivos Winter Wildcards de la semana 2 aún esperadas antes del 1 de enero (Chilwell, Halliday, Freese, Noel López; tipo, fecha y requisitos sin confirmar). Running Riot desde el 1 de enero: 10 cartas SBC/objetivos filtradas (Fermín López 88, Le Moguédec 88, Evanilson 88, Toney 87, Trossard 87, Ngoy 86…) esperadas antes del 8 de enero, sin requisitos ni reparto SBC/objetivo. POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
+   "note": "Anunciados pero demasiado vagos: otras 8 cartas SBC/objetivos Running Riot filtradas (Trossard 87 señalado como SBC, Le Moguédec 88, Evanilson 88, Toney 87, Isina Corte 87, Ngoy 86, Sano 86, Trafford 86) esperadas antes del 8 de enero, sin requisitos ni reparto SBC/objetivo. POTM de diciembre esperados en enero, ganadores desconocidos. TOTY previsto hacia el 15 de enero."
   },
   "nl": {
-   "note": "Aangekondigd maar te vaag: laatste SBC-/doelstellingskaarten Winter Wildcards van week 2 nog verwacht tegen 1 januari (Chilwell, Halliday, Freese, Noel López; type, datum en voorwaarden niet bevestigd). Running Riot vanaf 1 januari: 10 gelekte SBC-/doelstellingskaarten (Fermín López 88, Le Moguédec 88, Evanilson 88, Toney 87, Trossard 87, Ngoy 86…) verwacht vóór 8 januari, zonder voorwaarden of verdeling SBC/doelstelling. POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
+   "note": "Aangekondigd maar te vaag: 8 andere gelekte Running Riot-SBC-/doelstellingskaarten (Trossard 87 gemeld als SBC, Le Moguédec 88, Evanilson 88, Toney 87, Isina Corte 87, Ngoy 86, Sano 86, Trafford 86) verwacht tegen 8 januari, zonder voorwaarden of verdeling SBC/doelstelling. POTM van december verwacht in januari, winnaars onbekend. TOTY verwacht rond 15 januari."
   }
  },
- "note": "Annoncés mais trop vagues : derniers DCE/objectifs Winter Wildcards de la semaine 2 encore attendus d'ici le 1er janvier (Chilwell, Halliday, Freese, Noel López ; type, date et conditions non confirmés). Running Riot à partir du 1er janvier : 10 cartes DCE/objectifs fuitées (Fermín López 88, Le Moguédec 88, Evanilson 88, Toney 87, Trossard 87, Ngoy 86…) attendues avant le 8 janvier, sans conditions ni répartition DCE/objectif. POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
+ "note": "Annoncés mais trop vagues : 8 autres cartes DCE/objectifs Running Riot fuitées (Trossard 87 donné comme DCE, Le Moguédec 88, Evanilson 88, Toney 87, Isina Corte 87, Ngoy 86, Sano 86, Trafford 86) attendues d'ici le 8 janvier, sans conditions ni répartition DCE/objectif. POTM de décembre attendus en janvier, gagnants inconnus. TOTY prévu vers le 15 janvier.",
  "sbcs": [
   {
    "category": "Permanents",
@@ -447,46 +447,6 @@
    "repeatable": true,
    "reward": "2 packs joueurs Argent (non éch.)",
    "type": "classic"
-  },
-  {
-   "category": "Joueurs",
-   "cid": "fc27-potm-laliga-nov",
-   "communityVerdict": "selon",
-   "expires": "2027-01-01",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "LALIGA POTM (November): Zabiri",
-     "note": "released 4 December, not repeatable; estimated cost ~18 000 to 25 000 coins",
-     "reward": "Yassir Zabiri LALIGA POTM card (86, ST, R. Racing Club)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "JDM LALIGA (noviembre): Zabiri",
-     "note": "publicado el 4 de diciembre, no repetible; coste estimado ~18 000 a 25 000 monedas",
-     "reward": "Carta JDM LALIGA de Yassir Zabiri (86, DC, R. Racing Club)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "LALIGA POTM (november): Zabiri",
-     "note": "uitgekomen op 4 december, niet herhaalbaar; geschatte kosten ~18 000 tot 25 000 munten",
-     "reward": "LALIGA POTM-kaart van Yassir Zabiri (86, SP, R. Racing Club)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "POTM LALIGA (novembre) : Zabiri",
-   "note": "sorti le 4 décembre, non répétable ; coût estimé ~18 000 à 25 000 crédits",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Carte POTM LALIGA de Yassir Zabiri (86, BU, R. Racing Club)",
-   "rewardCount": 1,
-   "rewardMax": 86,
-   "rewardMin": 86,
-   "target": 24000,
-   "type": "score",
-   "verify": false
   },
   {
    "category": "Joueurs",
@@ -1277,96 +1237,6 @@
    "setRewardMax": 87,
    "setRewardMin": 87,
    "target": 15000,
-   "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Joueurs",
-   "cid": "fc27-oreilly-winter-wildcards",
-   "communityVerdict": "oui",
-   "expires": "2027-01-01",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Nico O'Reilly (Winter Wildcards): 45 OVR Challenge 1",
-     "note": "released 18 December; 2 score challenges (180 000 in total); card rated 88 CDM (Manchester City), untradeable; estimated cost ~86 000 coins; ends 1 January at 19:00",
-     "reward": "Large Gold Pack (tradeable); Full set: Nico O'Reilly Winter Wildcards card (88, CDM, untradeable)",
-     "set": "Nico O'Reilly (Winter Wildcards)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "Nico O'Reilly (Winter Wildcards): Desafío 45 OVR 1",
-     "note": "publicado el 18 de diciembre; 2 desafíos por puntuación (180 000 en total); carta 88 MCD (Manchester City), intransferible; coste estimado ~86 000 monedas; termina el 1 de enero a las 19:00",
-     "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Nico O'Reilly (88, MCD, intransferible)",
-     "set": "Nico O'Reilly (Winter Wildcards)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Nico O'Reilly (Winter Wildcards): 45 OVR-uitdaging 1",
-     "note": "uitgekomen op 18 december; 2 score-uitdagingen (180 000 in totaal); kaart 88 CVM (Manchester City), niet verhandelbaar; geschatte kosten ~86 000 munten; eindigt op 1 januari om 19:00",
-     "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Nico O'Reilly (88, CVM, niet verhandelbaar)",
-     "set": "Nico O'Reilly (Winter Wildcards)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Nico O'Reilly (Winter Wildcards) : Défi 45 OVR 1",
-   "note": "sorti le 18 décembre ; 2 défis au score (180 000 au total) ; carte 88 MDC (Manchester City), non éch. ; coût estimé ~86 000 crédits ; fin le 1er janvier à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Nico O'Reilly (88, MDC, non éch.)",
-   "rewardTradeable": true,
-   "set": "Nico O'Reilly (Winter Wildcards)",
-   "setRewardCount": 1,
-   "setRewardMax": 88,
-   "setRewardMin": 88,
-   "target": 90000,
-   "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Joueurs",
-   "cid": "fc27-oreilly-winter-wildcards-2",
-   "communityVerdict": "oui",
-   "expires": "2027-01-01",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Nico O'Reilly (Winter Wildcards): 45 OVR Challenge 2",
-     "note": "released 18 December; 2 score challenges (180 000 in total); card rated 88 CDM (Manchester City), untradeable; estimated cost ~86 000 coins; ends 1 January at 19:00",
-     "reward": "Large Gold Pack (tradeable); Full set: Nico O'Reilly Winter Wildcards card (88, CDM, untradeable)",
-     "set": "Nico O'Reilly (Winter Wildcards)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "Nico O'Reilly (Winter Wildcards): Desafío 45 OVR 2",
-     "note": "publicado el 18 de diciembre; 2 desafíos por puntuación (180 000 en total); carta 88 MCD (Manchester City), intransferible; coste estimado ~86 000 monedas; termina el 1 de enero a las 19:00",
-     "reward": "Sobre oro grande (transferible); Set completo: carta Winter Wildcards de Nico O'Reilly (88, MCD, intransferible)",
-     "set": "Nico O'Reilly (Winter Wildcards)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Nico O'Reilly (Winter Wildcards): 45 OVR-uitdaging 2",
-     "note": "uitgekomen op 18 december; 2 score-uitdagingen (180 000 in totaal); kaart 88 CVM (Manchester City), niet verhandelbaar; geschatte kosten ~86 000 munten; eindigt op 1 januari om 19:00",
-     "reward": "Groot goud pakket (verhandelbaar); Volledige set: Winter Wildcards-kaart van Nico O'Reilly (88, CVM, niet verhandelbaar)",
-     "set": "Nico O'Reilly (Winter Wildcards)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Nico O'Reilly (Winter Wildcards) : Défi 45 OVR 2",
-   "note": "sorti le 18 décembre ; 2 défis au score (180 000 au total) ; carte 88 MDC (Manchester City), non éch. ; coût estimé ~86 000 crédits ; fin le 1er janvier à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Grand pack Or (échangeable) ; Set complet : carte Winter Wildcards de Nico O'Reilly (88, MDC, non éch.)",
-   "rewardTradeable": true,
-   "set": "Nico O'Reilly (Winter Wildcards)",
-   "setRewardCount": 1,
-   "setRewardMax": 88,
-   "setRewardMin": 88,
-   "target": 90000,
    "type": "score",
    "verify": false
   },
@@ -2305,46 +2175,6 @@
    "verify": false
   },
   {
-   "category": "Joueurs",
-   "cid": "fc27-joao-pedro-winter-wildcards",
-   "expires": "2027-01-01",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "João Pedro (Winter Wildcards)",
-     "note": "released 25 December; 1 score challenge; estimated cost ~23 500 to 50 000 coins (futwiz, fut.gg); ends 1 January at 19:00",
-     "reward": "João Pedro Winter Wildcards card (88, ST, untradeable)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "João Pedro (Winter Wildcards)",
-     "note": "publicado el 25 de diciembre; 1 desafío por puntuación; coste estimado ~23 500 a 50 000 monedas (futwiz, fut.gg); termina el 1 de enero a las 19:00",
-     "reward": "Carta Winter Wildcards de João Pedro (88, DC, intransferible)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "João Pedro (Winter Wildcards)",
-     "note": "uitgekomen op 25 december; 1 score-uitdaging; geschatte kosten ~23 500 tot 50 000 munten (futwiz, fut.gg); eindigt op 1 januari om 19:00",
-     "reward": "Winter Wildcards-kaart van João Pedro (88, SP, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "João Pedro (Winter Wildcards)",
-   "note": "sorti le 25 décembre ; 1 défi au score ; coût estimé ~23 500 à 50 000 crédits (futwiz, fut.gg) ; fin le 1er janvier à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Carte Winter Wildcards de João Pedro (88, BU, non éch.)",
-   "rewardCount": 1,
-   "rewardMax": 88,
-   "rewardMin": 88,
-   "rewardTradeable": false,
-   "target": 50000,
-   "type": "score",
-   "verify": false
-  },
-  {
    "category": "Mises à niveau",
    "cid": "fc27-thunderstruck-upgrade-dec22",
    "expires": "2027-01-06",
@@ -2514,46 +2344,6 @@
    "verify": false
   },
   {
-   "category": "Joueurs",
-   "cid": "fc27-el-shaarawy-winter-wildcards",
-   "expires": "2027-01-01",
-   "i18n": {
-    "en": {
-     "category": "Players",
-     "name": "Stephan El Shaarawy (Winter Wildcards)",
-     "note": "released 25 December; 1 score challenge; estimated cost ~11 800 to 25 000 coins (futwiz, fut.gg); ends 1 January at 19:00",
-     "reward": "El Shaarawy Winter Wildcards card (87, CAM, untradeable)"
-    },
-    "es": {
-     "category": "Jugadores",
-     "name": "Stephan El Shaarawy (Winter Wildcards)",
-     "note": "publicado el 25 de diciembre; 1 desafío por puntuación; coste estimado ~11 800 a 25 000 monedas (futwiz, fut.gg); termina el 1 de enero a las 19:00",
-     "reward": "Carta Winter Wildcards de El Shaarawy (87, MCO, intransferible)"
-    },
-    "nl": {
-     "category": "Spelers",
-     "name": "Stephan El Shaarawy (Winter Wildcards)",
-     "note": "uitgekomen op 25 december; 1 score-uitdaging; geschatte kosten ~11 800 tot 25 000 munten (futwiz, fut.gg); eindigt op 1 januari om 19:00",
-     "reward": "Winter Wildcards-kaart van El Shaarawy (87, CAM, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Stephan El Shaarawy (Winter Wildcards)",
-   "note": "sorti le 25 décembre ; 1 défi au score ; coût estimé ~11 800 à 25 000 crédits (futwiz, fut.gg) ; fin le 1er janvier à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "reward": "Carte Winter Wildcards d'El Shaarawy (87, MOC, non éch.)",
-   "rewardCount": 1,
-   "rewardMax": 87,
-   "rewardMin": 87,
-   "rewardTradeable": false,
-   "target": 25000,
-   "type": "score",
-   "verify": false
-  },
-  {
    "category": "Mises à niveau",
    "cid": "fc27-1of3-86-campaign-mix-pick",
    "expires": "2027-01-21",
@@ -2590,90 +2380,6 @@
    "rewardTradeable": false,
    "target": 75000,
    "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Mises à niveau",
-   "cid": "fc27-83-totw-1-15-upgrade",
-   "expires": "2027-01-01",
-   "i18n": {
-    "en": {
-     "category": "Upgrades",
-     "name": "83+ TOTW 1-15 Upgrade",
-     "note": "released 25 December; repeatable; estimated cost ~7 400 to 15 000 coins; ends 1 January at 19:00",
-     "reward": "1 TOTW player 83+ (TOTW 1 to 15, untradeable)"
-    },
-    "es": {
-     "category": "Mejoras",
-     "name": "Mejora 83+ TOTW 1-15",
-     "note": "publicado el 25 de diciembre; repetible; coste estimado ~7 400 a 15 000 monedas; termina el 1 de enero a las 19:00",
-     "reward": "1 jugador TOTW 83+ (TOTW 1 a 15, intransferible)"
-    },
-    "nl": {
-     "category": "Upgrades",
-     "name": "83+ TOTW 1-15-upgrade",
-     "note": "uitgekomen op 25 december; herhaalbaar; geschatte kosten ~7 400 tot 15 000 munten; eindigt op 1 januari om 19:00",
-     "reward": "1 TOTW-speler 83+ (TOTW 1 tot 15, niet verhandelbaar)"
-    }
-   },
-   "kinds": "all",
-   "maxOvr": 0,
-   "minOvr": 45,
-   "name": "Amélioration 83+ TOTW 1-15",
-   "note": "sorti le 25 décembre ; refaisable ; coût estimé ~7 400 à 15 000 crédits ; fin le 1er janvier à 19:00",
-   "permanent": false,
-   "repeat": 1,
-   "repeatable": true,
-   "reward": "1 joueur TOTW 83+ (TOTW 1 à 15, non éch.)",
-   "rewardCount": 1,
-   "rewardMin": 83,
-   "rewardTradeable": false,
-   "target": 15000,
-   "type": "score",
-   "verify": false
-  },
-  {
-   "category": "Mises à niveau",
-   "cid": "fc27-ww-daily-login-upgrade",
-   "conds": [
-    {
-     "n": 0,
-     "op": "min",
-     "t": "quality"
-    }
-   ],
-   "expires": "2027-01-01",
-   "formation": "4-3-2-1",
-   "i18n": {
-    "en": {
-     "category": "Upgrades",
-     "name": "Winter Wildcards Daily Login Upgrade",
-     "note": "released 25 December; once per day (refreshes daily); 1 Bronze or better player; counts towards the daily login group objective; 4-3-2-1 formation per futwiz; ends 1 January at 19:00",
-     "reward": "Pack of 3 Gold 79+ players (untradeable)"
-    },
-    "es": {
-     "category": "Mejoras",
-     "name": "Mejora de inicio de sesión diario Winter Wildcards",
-     "note": "publicado el 25 de diciembre; una vez al día (se renueva cada día); 1 jugador bronce o superior; cuenta para el objetivo de grupo de inicio de sesión diario; formación 4-3-2-1 según futwiz; termina el 1 de enero a las 19:00",
-     "reward": "Sobre de 3 jugadores oro 79+ (intransferible)"
-    },
-    "nl": {
-     "category": "Upgrades",
-     "name": "Winter Wildcards dagelijkse login-upgrade",
-     "note": "uitgekomen op 25 december; één keer per dag (wordt dagelijks vernieuwd); 1 speler brons of hoger; telt mee voor de groepsdoelstelling dagelijkse login; formatie 4-3-2-1 volgens futwiz; eindigt op 1 januari om 19:00",
-     "reward": "Pakket met 3 gouden spelers 79+ (niet verhandelbaar)"
-    }
-   },
-   "name": "Amélioration connexion quotidienne Winter Wildcards",
-   "note": "sorti le 25 décembre ; une fois par jour (se renouvelle chaque jour) ; 1 joueur Bronze ou mieux ; compte pour l'objectif de groupe connexion quotidienne ; formation 4-3-2-1 d'après futwiz ; fin le 1er janvier à 19:00",
-   "permanent": false,
-   "players": 1,
-   "repeat": 1,
-   "reward": "Pack 3 joueurs Or 79+ (non éch.)",
-   "rewardCount": 3,
-   "rewardMin": 79,
-   "rewardTradeable": false,
-   "type": "classic",
    "verify": false
   },
   {
@@ -3789,7 +3495,199 @@
    "set": "Marquee Matchups",
    "type": "classic",
    "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-fermin-running-riot",
+   "expires": "2027-01-08",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Fermín López (Running Riot)",
+     "note": "released 1 January, not repeatable; score 40 000 (futmind, fodder.gg); estimated cost ~28 000 coins; ends 8 January at 19:00",
+     "reward": "Fermín López Running Riot card (88, CAM, FC Barcelona, untradeable)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Fermín López (Running Riot)",
+     "note": "publicado el 1 de enero, no repetible; puntuación 40 000 (futmind, fodder.gg); coste estimado ~28 000 monedas; termina el 8 de enero a las 19:00",
+     "reward": "Carta Running Riot de Fermín López (88, MCO, FC Barcelona, intransferible)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Fermín López (Running Riot)",
+     "note": "uitgekomen op 1 januari, niet herhaalbaar; score 40 000 (futmind, fodder.gg); geschatte kosten ~28 000 munten; eindigt op 8 januari om 19:00",
+     "reward": "Running Riot-kaart van Fermín López (88, CAM, FC Barcelona, niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Fermín López (Running Riot)",
+   "note": "sorti le 1er janvier, non répétable ; score 40 000 (futmind, fodder.gg) ; coût estimé ~28 000 crédits ; fin le 8 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Carte Running Riot de Fermín López (88, MOC, FC Barcelona, non éch.)",
+   "rewardCount": 1,
+   "rewardMax": 88,
+   "rewardMin": 88,
+   "rewardTradeable": false,
+   "target": 40000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Joueurs",
+   "cid": "fc27-scherhant-running-riot",
+   "expires": "2027-01-08",
+   "i18n": {
+    "en": {
+     "category": "Players",
+     "name": "Derry Scherhant (Running Riot)",
+     "note": "released 1 January, not repeatable; score 14 000 (futmind); estimated cost ~6 600 to 9 000 coins; ends 8 January at 19:00",
+     "reward": "Derry Scherhant Running Riot card (87, LW, untradeable)"
+    },
+    "es": {
+     "category": "Jugadores",
+     "name": "Derry Scherhant (Running Riot)",
+     "note": "publicado el 1 de enero, no repetible; puntuación 14 000 (futmind); coste estimado ~6 600 a 9 000 monedas; termina el 8 de enero a las 19:00",
+     "reward": "Carta Running Riot de Derry Scherhant (87, EI, intransferible)"
+    },
+    "nl": {
+     "category": "Spelers",
+     "name": "Derry Scherhant (Running Riot)",
+     "note": "uitgekomen op 1 januari, niet herhaalbaar; score 14 000 (futmind); geschatte kosten ~6 600 tot 9 000 munten; eindigt op 8 januari om 19:00",
+     "reward": "Running Riot-kaart van Derry Scherhant (87, LV, niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Derry Scherhant (Running Riot)",
+   "note": "sorti le 1er janvier, non répétable ; score 14 000 (futmind) ; coût estimé ~6 600 à 9 000 crédits ; fin le 8 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "reward": "Carte Running Riot de Derry Scherhant (87, AG, non éch.)",
+   "rewardCount": 1,
+   "rewardMax": 87,
+   "rewardMin": 87,
+   "rewardTradeable": false,
+   "target": 14000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Mises à niveau",
+   "cid": "fc27-83-totw-1-16-upgrade",
+   "expires": "2027-01-08",
+   "i18n": {
+    "en": {
+     "category": "Upgrades",
+     "name": "83+ TOTW 1-16 Upgrade",
+     "note": "released 1 January; repeatable; estimated cost ~7 200 to 9 000 coins; ends 8 January at 19:00",
+     "reward": "1 TOTW player 83+ (TOTW 1 to 16, untradeable)"
+    },
+    "es": {
+     "category": "Mejoras",
+     "name": "Mejora 83+ TOTW 1-16",
+     "note": "publicado el 1 de enero; repetible; coste estimado ~7 200 a 9 000 monedas; termina el 8 de enero a las 19:00",
+     "reward": "1 jugador TOTW 83+ (TOTW 1 a 16, intransferible)"
+    },
+    "nl": {
+     "category": "Upgrades",
+     "name": "83+ TOTW 1-16-upgrade",
+     "note": "uitgekomen op 1 januari; herhaalbaar; geschatte kosten ~7 200 tot 9 000 munten; eindigt op 8 januari om 19:00",
+     "reward": "1 TOTW-speler 83+ (TOTW 1 tot 16, niet verhandelbaar)"
+    }
+   },
+   "kinds": "all",
+   "maxOvr": 0,
+   "minOvr": 45,
+   "name": "Amélioration 83+ TOTW 1-16",
+   "note": "sorti le 1er janvier ; refaisable ; coût estimé ~7 200 à 9 000 crédits ; fin le 8 janvier à 19:00",
+   "permanent": false,
+   "repeat": 1,
+   "repeatable": true,
+   "reward": "1 joueur TOTW 83+ (TOTW 1 à 16, non éch.)",
+   "rewardCount": 1,
+   "rewardMin": 83,
+   "rewardTradeable": false,
+   "target": 15000,
+   "type": "score",
+   "verify": false
+  },
+  {
+   "category": "Défis",
+   "cid": "fc27-new-years-day-challenge",
+   "conds": [
+    {
+     "field": "nation",
+     "n": 3,
+     "op": "min",
+     "t": "same"
+    },
+    {
+     "field": "club",
+     "n": 4,
+     "op": "max",
+     "t": "same"
+    },
+    {
+     "field": "nation",
+     "n": 2,
+     "op": "min",
+     "t": "distinct"
+    },
+    {
+     "field": "club",
+     "n": 6,
+     "op": "max",
+     "t": "distinct"
+    },
+    {
+     "n": 76,
+     "t": "rating"
+    },
+    {
+     "n": 24,
+     "t": "chem"
+    }
+   ],
+   "expires": "2027-01-04",
+   "formation": "4-3-3",
+   "i18n": {
+    "en": {
+     "category": "Challenges",
+     "name": "New Year's Day Challenge",
+     "note": "released 1 January, not repeatable; requirements per futmind and fodder.gg; 4-3-3 formation with 11 players inferred from a published solution (to verify); estimated cost ~6 200 coins; ends 4 January at 19:00",
+     "reward": "Tradeable 30-item Giant Gold Pack, with 5 guaranteed players: 1x 82+ and 4x 75-82"
+    },
+    "es": {
+     "category": "Desafíos",
+     "name": "Desafío de Año Nuevo",
+     "note": "publicado el 1 de enero, no repetible; requisitos según futmind y fodder.gg; formación 4-3-3 con 11 jugadores deducida de una solución publicada (por verificar); coste estimado ~6 200 monedas; termina el 4 de enero a las 19:00",
+     "reward": "Sobre Oro gigante de 30 objetos transferible, con 5 jugadores garantizados: 1x 82+ y 4x 75-82"
+    },
+    "nl": {
+     "category": "Uitdagingen",
+     "name": "Nieuwjaarsuitdaging",
+     "note": "uitgekomen op 1 januari, niet herhaalbaar; voorwaarden volgens futmind en fodder.gg; formatie 4-3-3 met 11 spelers afgeleid uit een gepubliceerde oplossing (te controleren); geschatte kosten ~6 200 munten; eindigt op 4 januari om 19:00",
+     "reward": "Verhandelbaar reuzegoudpakket van 30 items, met 5 gegarandeerde spelers: 1x 82+ en 4x 75-82"
+    }
+   },
+   "layoutVerify": true,
+   "name": "Défi du Nouvel An",
+   "note": "sorti le 1er janvier, non répétable ; conditions d'après futmind et fodder.gg ; formation 4-3-3 à 11 joueurs déduite d'une solution publiée (à vérifier) ; coût estimé ~6 200 crédits ; fin le 4 janvier à 19:00",
+   "permanent": false,
+   "players": 11,
+   "repeat": 1,
+   "reward": "Pack Or géant de 30 objets échangeable, dont 5 joueurs garantis : 1x 82+ et 4x 75-82",
+   "rewardCount": 5,
+   "rewardMin": 75,
+   "rewardTradeable": true,
+   "type": "classic",
+   "verify": true
   }
  ],
- "updatedAt": "2026-12-31T19:40:00+01:00"
+ "updatedAt": "2027-01-01T19:40:00+01:00"
 }
